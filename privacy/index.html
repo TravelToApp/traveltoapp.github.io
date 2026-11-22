@@ -22,63 +22,65 @@
 
 <section id="it">
 <h1>Privacy Policy di TravelTo</h1>
-<p class="muted">Ultimo aggiornamento: 5 novembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 22 novembre 2026</p>
 
 <p>TravelTo è un'app per iPhone che ti aiuta a tenere traccia dei paesi che hai visitato e dei voli che hai preso. Questa pagina spiega quali dati usa l'app, dove restano e con chi vengono condivisi.</p>
 
 <h2>In breve</h2>
 <ul>
-  <li>I tuoi dati restano <strong>sul tuo iPhone</strong>. TravelTo non ha un proprio server e non raccoglie dati su di te.</li>
-  <li>Se colleghi Gmail, l'app legge le email <strong>solo in lettura</strong> e le analizza <strong>sul dispositivo</strong>. Le email non vengono inviate a noi né a terzi.</li>
+  <li>I tuoi dati di viaggio restano <strong>sul tuo iPhone</strong> (e nel tuo iCloud Drive personale se attivi il backup automatico con TravelTo Pro).</li>
+  <li>La scansione delle foto e del Calendario iOS avviene <strong>interamente sul dispositivo</strong>.</li>
+  <li>Se usi l'inoltro email (TravelTo Pro), le email inoltrate transitano solo temporaneamente sul nostro relay cifrato fino a quando il tuo iPhone le scarica e le analizza sul dispositivo, dopodiché vengono eliminate immediatamente.</li>
   <li>Niente pubblicità, niente tracciamento, niente profilazione, niente vendita di dati.</li>
 </ul>
 
 <h2>Dati salvati sul dispositivo</h2>
 <p>Paesi e stati visitati, viaggi con date di andata e ritorno, città e regioni visitate, foto, note, profili, amici aggiunti a mano e voli. Questi dati sono salvati solo nella memoria dell'app sul tuo iPhone. Puoi cancellarli in qualsiasi momento dall'app o eliminando l'app.</p>
 
-<h2>Foto (facoltativo)</h2>
-<p>Se aggiungi foto a un paese, TravelTo riceve solo le foto che scegli nella galleria, non l'intera libreria. Ne salva una copia ridotta nella memoria dell'app sul tuo iPhone: non vengono caricate su server. Eliminarle dall'app non le cancella dalla galleria.</p>
+<h2>Foto e scansione automatica dei luoghi (facoltativo)</h2>
+<ul>
+  <li><strong>Foto dei ricordi:</strong> se aggiungi foto a un paese, TravelTo riceve solo le foto che scegli nella galleria e ne salva una copia ridotta sul tuo iPhone. Le immagini non vengono mai caricate su server.</li>
+  <li><strong>Scansione automatica dalle foto (TravelTo Pro):</strong> se scegli di importare i luoghi dalla libreria, TravelTo legge solo i metadati di posizione (coordinate GPS e data) delle foto direttamente sul tuo iPhone, usando Apple Maps per verificare paesi, città e quartieri. Le foto non lasciano mai il dispositivo.</li>
+</ul>
 
-<h2>Backup su iCloud</h2>
-<p>Se iCloud Drive è attivo per TravelTo, l'app salva una copia di ogni profilo nel <strong>tuo</strong> iCloud Drive, nella cartella TravelTo. La copia resta nel tuo account iCloud, gestito da Apple: noi non la riceviamo e non possiamo leggerla. Puoi cancellarla da File › iCloud Drive › TravelTo o disattivare iCloud Drive per l'app nelle Impostazioni.</p>
+<h2>Calendario iOS (TravelTo Pro, facoltativo)</h2>
+<p>Se avvii l'importazione dal Calendario iOS, TravelTo richiede l'accesso in sola lettura agli eventi del calendario sul dispositivo (inclusi gli eventi sincronizzati da Google Calendar o Apple Mail) per individuare eventuali voli. L'analisi avviene interamente sul tuo iPhone, anche quando usa Apple Intelligence sul dispositivo. TravelTo non modifica né elimina eventi del calendario e non invia mai il contenuto del calendario ai nostri server.</p>
+
+<h2>Inoltro email dei voli (TravelTo Pro, facoltativo)</h2>
+<p>Se attivi l'inoltro email per importare le conferme di volo:</p>
+<ul>
+  <li><strong>Identificativo anonimo e verifica email:</strong> l'app genera sul dispositivo un identificativo casuale e anonimo salvato nel Portachiavi (Keychain) iOS. Quando aggiungi un indirizzo email mittente, inviamo un codice di verifica (OTP) tramite <strong>Resend</strong> per confermare che l'indirizzo ti appartenga.</li>
+  <li><strong>Verifica abbonamento Pro:</strong> il nostro relay verifica crittograficamente la ricevuta firmata da Apple (StoreKit 2 JWS) per abilitare il servizio solo agli utenti con TravelTo Pro attivo.</li>
+  <li><strong>Elaborazione e cancellazione immediata:</strong> le conferme di volo che inoltri vengono ricevute tramite <strong>Cloudflare Email Routing / Cloudflare Workers</strong>, conservate temporaneamente in coda cifrata finché il tuo iPhone le scarica (o al massimo per pochi giorni se non ritirate) ed eliminate subito dopo la conferma di ricezione. L'estrazione di aeroporti, date e numeri di volo avviene <strong>sul tuo iPhone</strong>.</li>
+  <li><strong>Cancellazione:</strong> puoi rimuovere qualsiasi indirizzo mittente verificato in ogni momento dall'app; la rimozione elimina subito l'associazione e le eventuali email in coda dal server.</li>
+</ul>
+
+<h2>Backup su iCloud (TravelTo Pro)</h2>
+<p>Con TravelTo Pro, se iCloud Drive è attivo per TravelTo, l'app salva automaticamente una copia di ogni profilo nel <strong>tuo</strong> iCloud Drive, nella cartella TravelTo. La copia resta nel tuo account iCloud gestito da Apple: noi non la riceviamo e non possiamo leggerla. Puoi cancellarla da File › iCloud Drive › TravelTo o disattivare iCloud Drive per l'app nelle Impostazioni.</p>
 
 <h2>Esporta e importa i dati</h2>
-<p>Con «Esporta i miei dati» l'app crea un file con tutti i tuoi dati, foto comprese, e lo salva dove scegli tu (ad esempio File o iCloud Drive). Il file non viene inviato a noi: chi lo possiede può leggerne il contenuto, quindi conservalo con cura. «Importa da un backup» legge solo il file che selezioni.</p>
+<p>Con «Esporta i miei dati» l'app crea un file <code>.travelto</code> con tutti i tuoi dati, foto comprese, e lo salva dove scegli tu (ad esempio File o iCloud Drive). Il file non viene inviato a noi: chi lo possiede può leggerne il contenuto, quindi conservalo con cura. «Importa da un backup» legge solo il file che selezioni.</p>
 
 <h2>Feedback e segnalazioni (facoltativo)</h2>
 <p>Se invii un feedback, il messaggio parte dalla tua app di posta (o dall'app che scegli) verso traveltoapp1@gmail.com e contiene il testo che scrivi, le immagini che alleghi, la versione dell'app, il modello di iPhone, la versione di iOS e la lingua. Lo usiamo solo per risponderti e correggere i problemi; puoi chiederci di cancellarlo in qualsiasi momento.</p>
 
-<h2>Collegamento a Gmail (facoltativo)</h2>
-<p>Se scegli di collegare il tuo account Google, TravelTo chiede il permesso <em>gmail.readonly</em> (sola lettura), oltre al tuo indirizzo email per mostrarti quale account è collegato e al tuo nome e cognome, usati solo sul dispositivo per riconoscere le prenotazioni fatte per altre persone.</p>
-<ul>
-  <li><strong>Cosa legge:</strong> solo le email che sembrano conferme di volo, carte d'imbarco o ricevute di viaggio, con i relativi allegati PDF e immagini (biglietti elettronici, carte d'imbarco).</li>
-  <li><strong>Cosa ricava:</strong> aeroporti, date, orari e numeri di volo, che vengono salvati sul tuo iPhone come voli.</li>
-  <li><strong>Dove avviene l'analisi:</strong> interamente sul dispositivo, anche quando l'app usa Apple Intelligence per capire se un'email è una prenotazione vera. Il testo delle email non lascia mai il tuo iPhone.</li>
-  <li><strong>Completamento online (facoltativo):</strong> per trovare aeroporti e orari l'app può inviare <em>solo</em> numero di volo e data ad adsbdb e AeroDataBox (vedi sotto). Puoi disattivarlo in qualsiasi momento con l'interruttore «Completa i voli online», accanto al pulsante di ricerca: da spento non viene inviato nulla.</li>
-  <li><strong>Cosa non fa:</strong> non invia, modifica o elimina email; non conserva copie delle email; non usa i dati di Gmail per pubblicità né per addestrare modelli di intelligenza artificiale; non condivide i dati di Gmail con nessuno, tranne i numeri di volo e le date descritti in «Completamento online», e non li vende mai.</li>
-  <li><strong>Credenziali:</strong> il token di accesso di Google è conservato nel Portachiavi (Keychain) del tuo iPhone.</li>
-  <li><strong>Come sono protetti:</strong> ciò che l'app legge da Gmail resta nella sua memoria privata sul tuo iPhone, protetta dalla crittografia e dalla protezione dei dati di iOS. Tutte le connessioni con Google, adsbdb e AeroDataBox usano HTTPS cifrato. TravelTo non ha server, quindi nessun dato di Gmail viene conservato fuori dal tuo dispositivo.</li>
-  <li><strong>Conservazione e cancellazione:</strong> il testo delle email viene analizzato in memoria durante la ricerca e non viene conservato. Per riprendere una ricerca interrotta, l'app tiene sul tuo iPhone gli identificativi delle email già controllate e, per i voli in attesa della tua verifica, l'oggetto dell'email; vengono cancellati quando concludi o scarti la ricerca o quando esci da Gmail. I voli che aggiungi restano finché non li elimini (uno alla volta o con «Elimina tutti i voli») o non elimini l'app. Uscendo da Gmail l'app revoca l'accesso di TravelTo presso Google e cancella dal tuo iPhone token, indirizzo email e nome.</li>
-  <li><strong>Revoca:</strong> puoi scollegare Gmail in qualsiasi momento con «Esci» nell'app, oppure da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-</ul>
-<p>L'uso e il trasferimento a qualsiasi altra app delle informazioni ricevute dalle API di Google da parte di TravelTo rispetteranno le <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme sui dati utente dei servizi API di Google</a>, inclusi i requisiti di Uso limitato (Limited Use). L'uso dei dati utente, grezzi o derivati, ricevuti dalle API di Workspace rispetterà le Norme sui dati utente di Google, inclusi i requisiti di Uso limitato: i dati di Gmail non vengono usati per sviluppare, migliorare o addestrare modelli di intelligenza artificiale generici e non vengono trasferiti a servizi di intelligenza artificiale di terze parti (Apple Intelligence funziona sul tuo iPhone).</p>
-
 <h2>Servizi di terze parti</h2>
 <ul>
-  <li><strong>Google</strong> (accesso e Gmail API), solo se colleghi Gmail.</li>
-  <li><strong>adsbdb.com</strong>: se l'interruttore «Completa i voli online» è attivo, per completare gli scali di un viaggio l'app invia solo il <em>numero di volo</em> (ad esempio «MU788») per conoscerne la rotta. Non vengono inviati nomi, email, date o altri dati personali.</li>
-  <li><strong>AeroDataBox</strong> (tramite RapidAPI): se l'interruttore è attivo, per i voli dell'ultimo anno l'app può inviare il <em>numero di volo e la data</em> (ad esempio «MU788, 19/03/2026») per sapere aeroporti e orari di quel giorno. Non vengono inviati nomi, email o altri dati personali.</li>
-  <li><strong>Apple</strong>: Mappe per la cartina e per cercare le città più piccole (Apple riceve il testo che digiti nella ricerca), App Store per gli acquisti in-app, Apple Intelligence sul dispositivo. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
+  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro.</li>
+  <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
+  <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
+  <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
+  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence sul dispositivo. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
 </ul>
 
 <h2>Acquisti</h2>
-<p>Gli acquisti sono gestiti da Apple tramite l'App Store. TravelTo non riceve i tuoi dati di pagamento.</p>
+<p>Gli acquisti e gli abbonamenti di TravelTo Pro sono gestiti interamente da Apple tramite l'App Store. TravelTo non riceve mai i tuoi dati di pagamento.</p>
 
 <h2>Minori</h2>
 <p>TravelTo non è rivolta ai minori di 13 anni e non raccoglie consapevolmente dati che li riguardano.</p>
 
 <h2>I tuoi diritti</h2>
-<p>Poiché i dati restano sul tuo dispositivo, li controlli tu: puoi vederli, modificarli ed eliminarli direttamente nell'app. Per qualsiasi domanda puoi scriverci all'indirizzo qui sotto.</p>
+<p>Poiché i dati restano sul tuo dispositivo (e sul tuo account iCloud), li controlli direttamente tu: puoi vederli, esportarli, modificarli ed eliminarli in qualsiasi momento dall'app. Per qualsiasi richiesta puoi scriverci all'indirizzo qui sotto.</p>
 
 <h2>Modifiche</h2>
 <p>Se questa policy cambia, aggiorneremo la data in cima alla pagina.</p>
