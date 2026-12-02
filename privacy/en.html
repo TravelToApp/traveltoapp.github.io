@@ -22,7 +22,7 @@
 
 <section id="en">
 <h1>TravelTo Privacy Policy</h1>
-<p class="muted">Last updated: November 22, 2026</p>
+<p class="muted">Last updated: December 2, 2026</p>
 
 <p>TravelTo is an iPhone app that helps you keep track of the countries you have visited and the flights you have taken. This page explains which data the app uses, where it stays and who it is shared with.</p>
 
@@ -31,17 +31,36 @@
   <li>Your travel data stays <strong>on your iPhone</strong> (and in your personal iCloud Drive if you enable automatic backup with TravelTo Pro).</li>
   <li>Photo library scanning and iOS Calendar flight scanning happen <strong>entirely on your device</strong>.</li>
   <li>If you use email forwarding (TravelTo Pro), forwarded emails pass temporarily through our encrypted relay only until your iPhone downloads and analyzes them on-device, after which they are deleted immediately.</li>
+  <li>Your location is used only on your iPhone, while the itinerary map is open, and is never sent to our servers.</li>
+  <li>Flight search and travel services send only what you search (airports, dates, a country or city), never your name, email, location or travel history.</li>
   <li>No ads, no tracking, no profiling, no sale of data.</li>
 </ul>
 
 <h2>Data stored on the device</h2>
-<p>Visited countries and states, trips with departure and return dates, visited cities and regions, photos, notes, profiles, friends you add yourself, and flights. This data is stored only in the app's storage on your iPhone. You can delete it at any time from the app or by deleting the app.</p>
+<p>Visited countries and states, trips with departure and return dates, visited cities and regions, routes between cities, itinerary stops, trip expenses, photos, notes, profiles, friends you add yourself, and flights. This data is stored only in the app's storage on your iPhone. You can delete it at any time from the app or by deleting the app.</p>
 
 <h2>Photos and automatic place scanning (optional)</h2>
 <ul>
   <li><strong>Memory photos:</strong> if you add photos to a country, TravelTo receives only the photos you pick in your library and keeps a smaller copy on your iPhone. Photos are never uploaded to any server.</li>
   <li><strong>Automatic photo scanning (TravelTo Pro):</strong> if you choose to import places from your photo library, TravelTo reads only the location metadata (GPS coordinates and date) directly on your iPhone, using Apple Maps to verify countries, cities and neighborhoods. Your photos never leave your device.</li>
 </ul>
+
+<h2>Location (optional)</h2>
+<p>If you allow it, TravelTo uses your location only while the itinerary map is open, to center the map on you and show nearby attractions, restaurants and places ("Around me", TravelTo Pro). The location is used on your iPhone with Apple Maps: TravelTo does not store it and never sends it to our servers. You can turn it off at any time in Settings › Privacy › Location Services.</p>
+
+<h2>Itinerary and expenses</h2>
+<p>Itinerary stops, the booking details you paste and your trip expenses are stored only on your iPhone, like the rest of your travel data. Pasted confirmations are read on your device. To show expenses in another currency, the app downloads public exchange rates from Frankfurter, sending only the two currency codes (for example "EUR, USD").</p>
+
+<h2>Flight search and travel services</h2>
+<ul>
+  <li><strong>Flight search:</strong> the app sends only the search details (departure and destination airports, dates, one way or return, direct flights only) to our server <code>flights.traveltoapp.app</code>, run on Cloudflare Workers, which asks our partner <strong>Travelpayouts</strong> for fares. The server keeps public fare results in a short-lived cache and does not store who searched.</li>
+  <li><strong>Airport and city suggestions:</strong> while you type a departure or destination, the text you type is sent to Travelpayouts to suggest matching airports and cities.</li>
+  <li><strong>Partner links:</strong> when you tap a fare or a travel service (attraction tickets, eSIM data, taxis and transfers, car rental, luggage storage, flight compensation), our server creates a Travelpayouts affiliate link with only the partner, the country or city and your language, and the partner's website opens in Safari. Whatever you book or pay there is handled by that partner under its own privacy policy. TravelTo may earn a commission.</li>
+</ul>
+<p>We never send your name, email, location or travel history to these services. Like any web request, they can see your device's IP address.</p>
+
+<h2>Routes between cities</h2>
+<p>To draw a route by train, bus, car or ship between two cities you add, the app sends only the coordinates of those two cities to public routing services (OSRM, signal.eu.org and Transitous). No personal data is sent.</p>
 
 <h2>iOS Calendar (TravelTo Pro, optional)</h2>
 <p>If you start an iOS Calendar import, TravelTo requests read-only access to calendar events on your device (including events synced from Google Calendar or Apple Mail) to detect flights. All analysis happens on your iPhone, including when using on-device Apple Intelligence. TravelTo never modifies or deletes calendar events and never sends calendar content to our servers.</p>
@@ -66,7 +85,10 @@
 
 <h2>Third-party services</h2>
 <ul>
-  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing and KV): operates the temporary encrypted relay for flight email forwarding, only if you enable this feature with TravelTo Pro.</li>
+  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing and KV): operates the temporary encrypted relay for flight email forwarding, only if you enable this feature with TravelTo Pro, and our flight search server.</li>
+  <li><strong>Travelpayouts</strong> and its partners (for example Aviasales, Tiqets, Airalo, Saily, Kiwitaxi, Welcome Pickups, Economy Bookings, Radical Storage, AirHelp): fares, airport and city suggestions and affiliate links; they receive only your search details and the partner, country or city of the link.</li>
+  <li><strong>Frankfurter:</strong> public exchange rates for trip expenses; it receives only currency codes.</li>
+  <li><strong>OSRM, signal.eu.org and Transitous:</strong> routes between cities; they receive only the coordinates of the two cities.</li>
   <li><strong>Resend:</strong> delivers only the one-time verification code email when you register a sender address for flight forwarding.</li>
   <li><strong>adsbdb.com:</strong> to complete a flight's route or stops, the app may send only a <em>flight number</em> (for example "AZ610"). No names, emails or other personal data are sent.</li>
   <li><strong>AeroDataBox</strong> (through RapidAPI): for recent flights, the app may send only a <em>flight number and date</em> (for example "AZ610, 19/03/2026") to look up airports and schedules. No names, emails or other personal data are sent.</li>

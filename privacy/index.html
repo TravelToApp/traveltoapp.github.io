@@ -22,7 +22,7 @@
 
 <section id="it">
 <h1>Privacy Policy di TravelTo</h1>
-<p class="muted">Ultimo aggiornamento: 22 novembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 2 dicembre 2026</p>
 
 <p>TravelTo è un'app per iPhone che ti aiuta a tenere traccia dei paesi che hai visitato e dei voli che hai preso. Questa pagina spiega quali dati usa l'app, dove restano e con chi vengono condivisi.</p>
 
@@ -31,17 +31,36 @@
   <li>I tuoi dati di viaggio restano <strong>sul tuo iPhone</strong> (e nel tuo iCloud Drive personale se attivi il backup automatico con TravelTo Pro).</li>
   <li>La scansione delle foto e del Calendario iOS avviene <strong>interamente sul dispositivo</strong>.</li>
   <li>Se usi l'inoltro email (TravelTo Pro), le email inoltrate transitano solo temporaneamente sul nostro relay cifrato fino a quando il tuo iPhone le scarica e le analizza sul dispositivo, dopodiché vengono eliminate immediatamente.</li>
+  <li>La tua posizione viene usata solo sul tuo iPhone, mentre è aperta la mappa dell'itinerario, e non arriva mai ai nostri server.</li>
+  <li>La ricerca voli e i servizi di viaggio inviano solo ciò che cerchi (aeroporti, date, un paese o una città), mai il tuo nome, la tua email, la tua posizione o i tuoi viaggi.</li>
   <li>Niente pubblicità, niente tracciamento, niente profilazione, niente vendita di dati.</li>
 </ul>
 
 <h2>Dati salvati sul dispositivo</h2>
-<p>Paesi e stati visitati, viaggi con date di andata e ritorno, città e regioni visitate, foto, note, profili, amici aggiunti a mano e voli. Questi dati sono salvati solo nella memoria dell'app sul tuo iPhone. Puoi cancellarli in qualsiasi momento dall'app o eliminando l'app.</p>
+<p>Paesi e stati visitati, viaggi con date di andata e ritorno, città e regioni visitate, tragitti tra città, tappe dell'itinerario, spese di viaggio, foto, note, profili, amici aggiunti a mano e voli. Questi dati sono salvati solo nella memoria dell'app sul tuo iPhone. Puoi cancellarli in qualsiasi momento dall'app o eliminando l'app.</p>
 
 <h2>Foto e scansione automatica dei luoghi (facoltativo)</h2>
 <ul>
   <li><strong>Foto dei ricordi:</strong> se aggiungi foto a un paese, TravelTo riceve solo le foto che scegli nella galleria e ne salva una copia ridotta sul tuo iPhone. Le immagini non vengono mai caricate su server.</li>
   <li><strong>Scansione automatica dalle foto (TravelTo Pro):</strong> se scegli di importare i luoghi dalla libreria, TravelTo legge solo i metadati di posizione (coordinate GPS e data) delle foto direttamente sul tuo iPhone, usando Apple Maps per verificare paesi, città e quartieri. Le foto non lasciano mai il dispositivo.</li>
 </ul>
+
+<h2>Posizione (facoltativo)</h2>
+<p>Se lo consenti, TravelTo usa la tua posizione solo mentre è aperta la mappa dell'itinerario, per centrarla su di te e mostrarti attrazioni, ristoranti e locali vicini («Intorno a me», TravelTo Pro). La posizione viene usata sul tuo iPhone con Apple Mappe: TravelTo non la salva e non la invia mai ai nostri server. Puoi disattivarla quando vuoi in Impostazioni › Privacy › Localizzazione.</p>
+
+<h2>Itinerario e spese</h2>
+<p>Le tappe dell'itinerario, i dati delle prenotazioni che incolli e le spese di viaggio restano solo sul tuo iPhone, come il resto dei tuoi dati di viaggio. Le conferme incollate vengono lette sul dispositivo. Per mostrare le spese in un'altra valuta, l'app scarica i cambi pubblici da Frankfurter inviando solo i due codici di valuta (ad esempio «EUR, USD»).</p>
+
+<h2>Ricerca voli e servizi di viaggio</h2>
+<ul>
+  <li><strong>Ricerca voli:</strong> l'app invia solo i dati della ricerca (aeroporti di partenza e destinazione, date, solo andata o andata e ritorno, solo voli diretti) al nostro server <code>flights.traveltoapp.app</code>, su Cloudflare Workers, che chiede le tariffe al nostro partner <strong>Travelpayouts</strong>. Il server tiene i risultati pubblici delle tariffe in una cache di breve durata e non registra chi ha cercato.</li>
+  <li><strong>Suggerimenti di aeroporti e città:</strong> mentre scrivi la partenza o la destinazione, il testo che scrivi viene inviato a Travelpayouts per suggerire aeroporti e città.</li>
+  <li><strong>Link ai partner:</strong> quando tocchi una tariffa o un servizio di viaggio (biglietti per le attrazioni, eSIM dati, taxi e transfer, noleggio auto, deposito bagagli, rimborsi per i voli), il nostro server crea un link affiliato Travelpayouts con solo il partner, il paese o la città e la tua lingua, e il sito del partner si apre in Safari. Quello che prenoti o paghi lì è gestito da quel partner secondo la sua informativa privacy. TravelTo può ricevere una commissione.</li>
+</ul>
+<p>Non inviamo mai a questi servizi il tuo nome, la tua email, la tua posizione o i tuoi viaggi. Come per qualsiasi richiesta web, possono vedere l'indirizzo IP del tuo dispositivo.</p>
+
+<h2>Tragitti tra città</h2>
+<p>Per disegnare un tragitto in treno, pullman, auto o nave tra due città che aggiungi, l'app invia solo le coordinate di quelle due città a servizi pubblici di percorso (OSRM, signal.eu.org e Transitous). Non vengono inviati dati personali.</p>
 
 <h2>Calendario iOS (TravelTo Pro, facoltativo)</h2>
 <p>Se avvii l'importazione dal Calendario iOS, TravelTo richiede l'accesso in sola lettura agli eventi del calendario sul dispositivo (inclusi gli eventi sincronizzati da Google Calendar o Apple Mail) per individuare eventuali voli. L'analisi avviene interamente sul tuo iPhone, anche quando usa Apple Intelligence sul dispositivo. TravelTo non modifica né elimina eventi del calendario e non invia mai il contenuto del calendario ai nostri server.</p>
@@ -66,7 +85,10 @@
 
 <h2>Servizi di terze parti</h2>
 <ul>
-  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro.</li>
+  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro, e il nostro server per la ricerca voli.</li>
+  <li><strong>Travelpayouts</strong> e i suoi partner (ad esempio Aviasales, Tiqets, Airalo, Saily, Kiwitaxi, Welcome Pickups, Economy Bookings, Radical Storage, AirHelp): tariffe, suggerimenti di aeroporti e città e link affiliati; ricevono solo i dati della ricerca e il partner, il paese o la città del link.</li>
+  <li><strong>Frankfurter:</strong> cambi pubblici per le spese di viaggio; riceve solo i codici di valuta.</li>
+  <li><strong>OSRM, signal.eu.org e Transitous:</strong> tragitti tra città; ricevono solo le coordinate delle due città.</li>
   <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
   <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
   <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
