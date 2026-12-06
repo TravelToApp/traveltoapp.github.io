@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TravelTo – Invito</title>
+<meta name="description" content="Sei stato invitato su TravelTo: scarica l'app per iPhone dall'App Store e inserisci il codice invito.">
+<meta property="og:title" content="Sei stato invitato su TravelTo">
+<meta property="og:description" content="Tutti i tuoi paesi, città e voli su una mappa del mondo. Scarica TravelTo gratis su App Store.">
+<meta property="og:image" content="https://traveltoapp.app/download/icon.png">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-itunes-app" content="app-id=6825086985">
+<meta name="theme-color" content="#04060d">
+<link rel="icon" href="../download/icon.png">
+<link rel="apple-touch-icon" href="../download/icon.png">
+<style>
+  :root {
+    --bg: #04060d;
+    --navy: #0a1229;
+    --teal: #47d9d9;
+    --violet: #ad5cff;
+    --ink: #ffffff;
+    --muted: rgba(255, 255, 255, 0.72);
+    --line: rgba(255, 255, 255, 0.14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    overflow-x: hidden;
+    position: relative;
+  }
+  .glow {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.34;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .glow.teal { width: 340px; height: 340px; background: var(--teal); top: -90px; left: -80px; }
+  .glow.violet { width: 380px; height: 380px; background: var(--violet); bottom: -120px; right: -90px; }
+
+  .card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    background: rgba(16, 22, 42, 0.78);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 28px 22px 24px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    text-align: center;
+  }
+  .app-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 0 28px rgba(71, 217, 217, 0.32);
+    margin-bottom: 14px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    background: linear-gradient(90deg, var(--teal), var(--violet));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub {
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .code-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(71, 217, 217, 0.38);
+    margin-bottom: 16px;
+  }
+  .code-value {
+    font: 700 22px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.8px;
+    color: var(--ink);
+  }
+  .copy-btn {
+    border: 0;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    color: var(--ink);
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .cta {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #05070f;
+    text-decoration: none;
+    padding: 15px 18px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  .cta-secondary {
+    display: inline-block;
+    color: var(--teal);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+  }
+  .steps {
+    text-align: left;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 10px;
+  }
+  .step {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+  .step-num {
+    flex: 0 0 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: rgba(71, 217, 217, 0.18);
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+  }
+  .hidden { display: none !important; }
+  footer {
+    margin-top: 18px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+  <div class="glow teal" aria-hidden="true"></div>
+  <div class="glow violet" aria-hidden="true"></div>
+
+  <main class="card">
+    <img class="app-icon" src="../download/icon.png" alt="TravelTo">
+    <div id="spots-pill" class="pill hidden"><span class="dot"></span><span id="spots-text"></span></div>
+    <h1 id="title">Sei stato invitato su TravelTo</h1>
+    <p id="subtitle" class="sub">Scarica TravelTo gratis su iPhone, segna almeno 1 paese visitato e inserisci il codice per confermare l'invito.</p>
+
+    <div id="code-box" class="code-box hidden">
+      <span id="code-value" class="code-value"></span>
+      <button id="copy-btn" class="copy-btn" type="button">Copia</button>
+    </div>
+
+    <button id="primary-cta" class="cta" type="button">Copia codice e scarica su App Store</button>
+    <a id="open-app-link" class="cta-secondary hidden" href="#">Hai già TravelTo? Apri nell'app →</a>
+
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span><span id="step1">Scarica TravelTo per la prima volta dall'App Store sul tuo iPhone.</span></div>
+      <div class="step"><span class="step-num">2</span><span id="step2">Apri l'app e segna almeno 1 paese visitato sulla tua mappa.</span></div>
+      <div class="step"><span class="step-num">3</span><span id="step3">Incolla il codice invito nell'onboarding o in Profilo → Invita 3 amici.</span></div>
+    </div>
+
+    <footer><a href="../download/">traveltoapp.app</a> · <a href="../privacy/">Privacy</a></footer>
+  </main>
+
+<script>
+(function () {
+  const APP_STORE_URL = "https://apps.apple.com/app/travelto/id6825086985";
+  const PUBLIC_API = "https://track.traveltoapp.app/referral/public";
+
+  const params = new URLSearchParams(location.search);
+  const langParam = (params.get("lang") || "").toLowerCase();
+  const isItalian = langParam ? langParam === "it" : (navigator.language || "it").toLowerCase().startsWith("it");
+
+  const copy = isItalian ? {
+    title: "Sei stato invitato su TravelTo",
+    subtitle: "Scarica TravelTo gratis su iPhone, segna almeno 1 paese visitato e inserisci il codice per confermare l'invito.",
+    copy: "Copia",
+    copied: "Copiato!",
+    ctaWithCode: "Copia codice e scarica su App Store",
+    ctaNoCode: "Scarica TravelTo su App Store",
+    openApp: "Hai già TravelTo? Apri nell'app →",
+    step1: "Scarica TravelTo per la prima volta dall'App Store sul tuo iPhone.",
+    step2: "Apri l'app e segna almeno 1 paese visitato sulla tua mappa.",
+    step3: "Incolla il codice invito nell'onboarding o in Profilo → Invita 3 amici.",
+    spots: (rem, max) => `${rem} di ${max} posti rimasti`,
+    soldOut: "100 / 100 posti esauriti",
+  } : {
+    title: "You're invited to TravelTo",
+    subtitle: "Download TravelTo free for iPhone, mark at least 1 visited country, and enter the invite code to confirm.",
+    copy: "Copy",
+    copied: "Copied!",
+    ctaWithCode: "Copy code & get on App Store",
+    ctaNoCode: "Download TravelTo on App Store",
+    openApp: "Already have TravelTo? Open in app →",
+    step1: "Download TravelTo for the first time from the App Store on your iPhone.",
+    step2: "Open the app and mark at least 1 visited country on your map.",
+    step3: "Paste the invite code during onboarding or in Profile → Invite 3 friends.",
+    spots: (rem, max) => `${rem} of ${max} spots left`,
+    soldOut: "100 / 100 spots claimed",
+  };
+
+  document.documentElement.lang = isItalian ? "it" : "en";
+  document.getElementById("title").textContent = copy.title;
+  document.getElementById("subtitle").textContent = copy.subtitle;
+  document.getElementById("copy-btn").textContent = copy.copy;
+  document.getElementById("open-app-link").textContent = copy.openApp;
+  document.getElementById("step1").textContent = copy.step1;
+  document.getElementById("step2").textContent = copy.step2;
+  document.getElementById("step3").textContent = copy.step3;
+
+  function normalizeCode(raw) {
+    const clean = (raw || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+    let suffix = "";
+    if (clean.startsWith("TRV") && clean.length === 9) suffix = clean.slice(3);
+    else if (clean.length === 6) suffix = clean;
+    else return null;
+    if (!/^[23456789ABCDEFGHJKLMNPQRSTUVWXYZ]{6}$/.test(suffix)) return null;
+    return "TRV-" + suffix;
+  }
+
+  const rawCode = params.get("code") || location.hash.replace(/^#/, "");
+  const code = normalizeCode(rawCode);
+
+  const cta = document.getElementById("primary-cta");
+  const codeBox = document.getElementById("code-box");
+  const codeEl = document.getElementById("code-value");
+  const copyBtn = document.getElementById("copy-btn");
+  const openAppLink = document.getElementById("open-app-link");
+
+  if (code) {
+    codeEl.textContent = code;
+    codeBox.classList.remove("hidden");
+    cta.textContent = copy.ctaWithCode;
+    openAppLink.href = "travelto://invito/" + encodeURIComponent(code);
+    openAppLink.classList.remove("hidden");
+  } else {
+    cta.textContent = copy.ctaNoCode;
+  }
+
+  async function copyCode() {
+    if (!code) return;
+    try { await navigator.clipboard.writeText(code); } catch (_) {}
+    copyBtn.textContent = copy.copied;
+    setTimeout(() => { copyBtn.textContent = copy.copy; }, 1800);
+  }
+
+  copyBtn.addEventListener("click", copyCode);
+  cta.addEventListener("click", async () => {
+    await copyCode();
+    location.href = APP_STORE_URL;
+  });
+
+  fetch(PUBLIC_API, { cache: "no-store" })
+    .then((r) => r.ok ? r.json() : null)
+    .then((data) => {
+      if (!data || typeof data.spotsRemaining !== "number") return;
+      const pill = document.getElementById("spots-pill");
+      const text = document.getElementById("spots-text");
+      text.textContent = data.spotsRemaining > 0
+        ? copy.spots(data.spotsRemaining, data.maxSpots || 100)
+        : copy.soldOut;
+      pill.classList.remove("hidden");
+    })
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>

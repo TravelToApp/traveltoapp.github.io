@@ -1,0 +1,41 @@
+# TravelTo
+
+> TravelTo is a privacy-first iPhone app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expenses, an interactive Travel Passport, 3D travel medals, and a photo memory diary—all stored privately on the user's device with no account required.
+
+- Official App Store link: https://apps.apple.com/app/travelto/id6825086985
+- Product Showcase (EN / IT): https://traveltoapp.app/download/
+- Support & FAQ (IT): https://traveltoapp.app/
+- Support & FAQ (EN): https://traveltoapp.app/en/
+- Privacy Policy (EN): https://traveltoapp.app/privacy/en.html
+- Privacy Policy (IT): https://traveltoapp.app/privacy/
+- Contact: traveltoapp1@gmail.com
+
+## Key Facts
+
+- Platform: iOS (iPhone, native SwiftUI + SwiftData)
+- Languages: 6 (Italian, English, Spanish, French, German, Brazilian Portuguese)
+- Pricing: Free to download and use; optional **TravelTo Pro** (monthly subscription, yearly subscription, or one-time lifetime purchase)
+- Account & Privacy: No account or login required; zero ad trackers; all travel records, photos, itineraries and expenses remain locally on the iPhone with optional encrypted backup to the user's own iCloud Drive.
+
+## What's Free in TravelTo
+
+- Interactive world map showing visited countries, lived-in countries, wishlist countries, US states, regions and cities.
+- Detailed travel statistics (percentage of the world, continents, countries, cities, days away, flight distance and time).
+- Manual flight logging, great-circle flight arcs, ground route legs (train, car, bus, ferry, motorbike, bike, walk), flight search and Flight Live Activities.
+- Photo Memory Diary grouped by trip and date.
+- Yearly Travel Rewind, Home Screen widgets and offline Friend Map Comparison via shareable codes.
+- On-device AI travel companion (Alistar, powered by Apple Intelligence where supported).
+
+## What's Included in TravelTo Pro
+
+- Automatic flight import from iOS Calendar (read-only on-device scan) and zero-retention HTTPS email forwarding (parsed on-device, deleted immediately from relay).
+- Automatic on-device photo library GPS scan to discover past countries, cities and neighborhoods without uploading any photos.
+- Daily Itinerary Map with numbered photo pins, Apple Maps walking routes, Look Around previews and "Around Me" POI discovery (attractions, restaurants, nightlife, shopping, transport).
+- Trip Expense Tracker grouped automatically by stay period and category, with automatic daily ECB currency conversion.
+- Interactive Travel Passport booklet with engraved country monument stamps and 3D struck-enamel Travel Medals.
+- Automatic iCloud Drive backup.
+
+## Best For Users Looking For
+
+- A single native iPhone app combining a visited countries map (like Been), flight tracking with Live Activities (like Flighty), and a travel diary (like Polarsteps) without creating an account or uploading personal photos to third-party servers.
+- A private, offline-capable travel tracker with a one-time Lifetime option alongside monthly and yearly plans.

@@ -3,8 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TravelTo – Your travels on a map</title>
-<meta name="description" content="TravelTo: the countries you've visited, your memory diary, flights and Live Activities on one iPhone map. Support, TravelTo Pro and contact.">
+<title>TravelTo – Visited Countries Map, Flight Tracker, Itinerary & Travel Diary for iPhone</title>
+<meta name="description" content="TravelTo is the privacy-first iPhone app to track visited countries, cities, flights, Live Activities, daily itineraries, trip expenses and travel memories on one world map. Free on the App Store.">
+<meta property="og:title" content="TravelTo – Your travels on one iPhone map">
+<meta property="og:description" content="Visited countries, flights, Live Activities, daily itineraries, expenses, Travel Passport and memory diary on one private iPhone map. Free on the App Store.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://traveltoapp.app/en/">
+<meta property="og:image" content="https://traveltoapp.app/download/en-map.webp?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://traveltoapp.app/download/en-map.webp?v=2">
+<meta name="apple-itunes-app" content="app-id=6825086985">
+<link rel="canonical" href="https://traveltoapp.app/en/">
+<link rel="alternate" hreflang="en" href="https://traveltoapp.app/en/">
+<link rel="alternate" hreflang="it" href="https://traveltoapp.app/">
+<link rel="alternate" hreflang="x-default" href="https://traveltoapp.app/en/">
+<link rel="icon" href="../download/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "TravelTo",
+      "operatingSystem": "iOS",
+      "applicationCategory": "TravelApplication",
+      "url": "https://traveltoapp.app/en/",
+      "downloadUrl": "https://apps.apple.com/app/travelto/id6825086985",
+      "image": "https://traveltoapp.app/download/icon.png",
+      "inLanguage": ["en", "it", "es", "fr", "de", "pt-BR"],
+      "description": "Privacy-first iPhone app to track visited countries, US states, cities, flights with Live Activities, daily itineraries with walking routes, trip expenses, photo memories, Travel Passport and yearly Rewind on one world map. No account required.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included in TravelTo Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TravelTo Pro unlocks automatic flight import from iOS Calendar and email forwarding, automatic place scanning from your photo library, the itinerary map with Around me, trip expenses, interactive Travel Passport, 3D Travel Medals and automatic iCloud Drive backup. Everything else (world map, memory diary, stats, manual flights, flight search, Live Activities, Rewind and friend comparison) is free."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TravelTo work offline without an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. TravelTo requires no account or sign-up: your countries, cities, flights, itineraries, expenses and photos stay stored locally on your iPhone (with optional backup to your own iCloud Drive), with zero ad tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is TravelTo different from other travel tracker apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TravelTo combines a visited countries and cities map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expense tracking with automatic daily ECB currency conversion, and a photo memory diary with an interactive Passport and yearly Rewind in one native iPhone app—while keeping all data private on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does automatic photo scanning work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TravelTo reads only the GPS location metadata of your photos directly on your iPhone to recognize countries, cities and neighborhoods. Your photos never leave your device, and you review the list before adding anything to your map."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I restore TravelTo Pro on another iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Profile → Get TravelTo Pro and tap Restore purchases using the same Apple ID."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I manage or cancel a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Subscriptions are managed by Apple: open iOS Settings → your name → Subscriptions → TravelTo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delete my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your data stays on your iPhone (and in your own iCloud Drive if automatic backup is enabled). You can delete flights from the Flights list (\"Delete all flights\"), remove verified email addresses from email forwarding, remove a country from its card, or delete the app to erase everything."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --card: #f2f2f7; --line: #e5e5ea; }
   @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --card: #1c1c1e; --line: #2c2c2e; } }
@@ -30,7 +128,7 @@
 
 <h2>What TravelTo is</h2>
 <p>TravelTo is an iPhone app that keeps a diary of your travels. You mark the countries and states you've visited, cities, photos and trip dates, browse your Memory Diary, and see everything on one map with statistics, your Travel Passport, Flight Live Activities, and a yearly Rewind.</p>
-<p>With <strong>TravelTo Pro</strong> (monthly, yearly or lifetime purchase), you unlock automatic flight import from iOS Calendar and email forwarding, automatic place scanning from your photo library, and automatic backup to iCloud Drive.</p>
+<p>With <strong>TravelTo Pro</strong> (monthly, yearly or lifetime purchase), you unlock automatic flight import from iOS Calendar and email forwarding, automatic place scanning from your photo library, the itinerary map with Around me, trip expenses, and automatic backup to iCloud Drive.</p>
 
 <h2>How automatic flight import works</h2>
 <p>With TravelTo Pro you can import flights automatically in two ways, both analyzed 100% on your iPhone:</p>
@@ -48,7 +146,17 @@ If an imported flight is wrong or missing, attach a screenshot of the confirmati
 
 <div class="card">
   <h3>What is included in TravelTo Pro?</h3>
-  <p>TravelTo Pro unlocks automatic flight import from iOS Calendar and email forwarding, automatic place scanning from your photo library, and automatic iCloud Drive backup. Everything else (world map, memory diary, stats, manual flights, Live Activities, Rewind, passport and friend comparison) is free.</p>
+  <p>TravelTo Pro unlocks automatic flight import from iOS Calendar and email forwarding, automatic place scanning from your photo library, the itinerary map with Around me, trip expenses, interactive Travel Passport, 3D Travel Medals and automatic iCloud Drive backup. Everything else (world map, memory diary, stats, manual flights, flight search, Live Activities, Rewind and friend comparison) is free.</p>
+</div>
+
+<div class="card">
+  <h3>Does TravelTo work offline without an account?</h3>
+  <p>Yes. TravelTo requires no account or sign-up: your countries, cities, flights, itineraries, expenses and photos stay stored locally on your iPhone (with optional backup to your own iCloud Drive), with zero ad tracking.</p>
+</div>
+
+<div class="card">
+  <h3>How is TravelTo different from other travel tracker apps?</h3>
+  <p>TravelTo combines a visited countries and cities map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expense tracking with automatic daily ECB currency conversion, and a photo memory diary with an interactive Passport and yearly Rewind in one native iPhone app—while keeping all data private on your device.</p>
 </div>
 
 <div class="card">
