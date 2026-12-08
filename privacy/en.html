@@ -96,10 +96,10 @@
 <p>If you open the "Invite 3 friends" event or enter a friend's invite code:</p>
 <ul>
   <li><strong>Invite code:</strong> our server track.traveltoapp.app (Cloudflare Workers) links an invite code (for example "TRV-ABC123") to the app's random, anonymous identifier stored in the iOS Keychain. You share the invite message yourself, with the app you choose.</li>
-  <li><strong>Download check:</strong> to count only real new downloads, the app sends Apple's signed proof of download (StoreKit 2 AppTransaction) and an Apple DeviceCheck token. The server verifies the signature with Apple and keeps only an encrypted fingerprint (SHA-256 hash), which stops the same Apple Account or device from being used twice. Apple DeviceCheck also keeps, at Apple, two bits tied to the device to remember that it has already used an invite, without telling us who you are.</li>
+  <li><strong>Download check:</strong> to count only real new downloads, the app sends Apple's signed proof of download (StoreKit 2 AppTransaction) and an Apple DeviceCheck token. The server verifies the signature with Apple and keeps only a fingerprint (SHA-256 hash), which stops the same Apple Account or device from being used twice. Apple DeviceCheck also keeps, at Apple, two bits tied to the device to remember that it has already used an invite, without telling us who you are.</li>
   <li><strong>Activation:</strong> an invite counts only once the friend has marked at least one visited country. The app sends only how many countries are marked, never which ones.</li>
   <li><strong>Reward:</strong> whoever completes the invites gets an Apple offer code in the app for one year of TravelTo Pro, redeemed in the App Store.</li>
-  <li><strong>What we keep:</strong> the invite code, the anonymous identifiers, the encrypted fingerprints, the date of the first download and the date the invite was confirmed. We never receive your or your friends' name, email, phone number, contacts or trips. To limit repeated attempts, the server keeps an encrypted fingerprint of the IP address for one hour.</li>
+  <li><strong>What we keep:</strong> the invite code, the anonymous identifiers, the fingerprints (hashes), the date of the first download and the date the invite was confirmed. We never receive your or your friends' name, email, phone number, contacts or trips. To limit repeated attempts, the server keeps a hash of the IP address for one hour.</li>
 </ul>
 <p>You can ask us to delete this data by writing to the address at the bottom of this page.</p>
 
