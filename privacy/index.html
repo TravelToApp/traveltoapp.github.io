@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TravelTo – Privacy Policy</title>
+<title>TravelTo – Informativa sulla privacy</title>
+<meta name="description" content="Come TravelTo tratta i tuoi dati: i viaggi restano sul tuo iPhone, nessun account, nessun tracciamento pubblicitario.">
+<link rel="canonical" href="https://traveltoapp.app/privacy/">
+<link rel="alternate" hreflang="it" href="https://traveltoapp.app/privacy/">
+<link rel="alternate" hreflang="en" href="https://traveltoapp.app/privacy/en.html">
 <style>
   :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; }
   @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --line: #2c2c2e; } }
@@ -22,7 +26,7 @@
 
 <section id="it">
 <h1>Privacy Policy di TravelTo</h1>
-<p class="muted">Ultimo aggiornamento: 2 dicembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 8 dicembre 2026</p>
 
 <p>TravelTo è un'app per iPhone che ti aiuta a tenere traccia dei paesi che hai visitato e dei voli che hai preso. Questa pagina spiega quali dati usa l'app, dove restano e con chi vengono condivisi.</p>
 
@@ -30,6 +34,7 @@
 <ul>
   <li>I tuoi dati di viaggio restano <strong>sul tuo iPhone</strong> (e nel tuo iCloud Drive personale se attivi il backup automatico con TravelTo Pro).</li>
   <li>La scansione delle foto e del Calendario iOS avviene <strong>interamente sul dispositivo</strong>.</li>
+  <li>L'assistente di viaggio e la dettatura vocale funzionano <strong>sul tuo iPhone</strong>: le domande e la voce non arrivano ai nostri server.</li>
   <li>Se usi l'inoltro email (TravelTo Pro), le email inoltrate transitano solo temporaneamente sul nostro relay cifrato fino a quando il tuo iPhone le scarica e le analizza sul dispositivo, dopodiché vengono eliminate immediatamente.</li>
   <li>La tua posizione viene usata solo sul tuo iPhone, mentre è aperta la mappa dell'itinerario, e non arriva mai ai nostri server.</li>
   <li>La ricerca voli e i servizi di viaggio inviano solo ciò che cerchi (aeroporti, date, un paese o una città), mai il tuo nome, la tua email, la tua posizione o i tuoi viaggi.</li>
@@ -65,6 +70,10 @@
 <h2>Calendario iOS (TravelTo Pro, facoltativo)</h2>
 <p>Se avvii l'importazione dal Calendario iOS, TravelTo richiede l'accesso in sola lettura agli eventi del calendario sul dispositivo (inclusi gli eventi sincronizzati da Google Calendar o Apple Mail) per individuare eventuali voli. L'analisi avviene interamente sul tuo iPhone, anche quando usa Apple Intelligence sul dispositivo. TravelTo non modifica né elimina eventi del calendario e non invia mai il contenuto del calendario ai nostri server.</p>
 
+<h2>Assistente di viaggio e voce (facoltativo)</h2>
+<p>L'assistente di viaggio risponde alle domande sui tuoi viaggi e prepara itinerari usando Apple Intelligence <strong>sul tuo iPhone</strong>: le domande, le risposte e i dati di viaggio che legge non vengono inviati ai nostri server né a servizi di intelligenza artificiale esterni. Per preparare un itinerario (TravelTo Pro) l'app cerca su Apple Mappe i luoghi suggeriti e alcuni tipi di posto (ad esempio musei o ristoranti) nella città che scegli.</p>
+<p>Se tocchi il tasto del microfono per fare una domanda a voce, TravelTo chiede l'accesso al microfono e al riconoscimento vocale. La voce viene trasformata in testo <strong>solo sul dispositivo</strong>, con il riconoscimento vocale di Apple in modalità sul dispositivo: l'audio non viene salvato né inviato a nessuno. La dettatura viene offerta solo se il tuo iPhone sa riconoscere la tua lingua da solo. Puoi revocare i permessi in Impostazioni › Privacy › Microfono e Riconoscimento vocale.</p>
+
 <h2>Inoltro email dei voli (TravelTo Pro, facoltativo)</h2>
 <p>Se attivi l'inoltro email per importare le conferme di volo:</p>
 <ul>
@@ -83,16 +92,27 @@
 <h2>Feedback e segnalazioni (facoltativo)</h2>
 <p>Se invii un feedback, il messaggio parte dalla tua app di posta (o dall'app che scegli) verso traveltoapp1@gmail.com e contiene il testo che scrivi, le immagini che alleghi, la versione dell'app, il modello di iPhone, la versione di iOS e la lingua. Lo usiamo solo per risponderti e correggere i problemi; puoi chiederci di cancellarlo in qualsiasi momento.</p>
 
+<h2>Inviti agli amici (facoltativo)</h2>
+<p>Se apri l'evento «Invita 3 amici» o inserisci il codice invito di un amico:</p>
+<ul>
+  <li><strong>Codice invito:</strong> il nostro server track.traveltoapp.app (Cloudflare Workers) associa un codice invito (ad esempio «TRV-ABC123») all'identificativo casuale e anonimo dell'app salvato nel Portachiavi iOS. Il messaggio di invito lo condividi tu, con l'app che scegli.</li>
+  <li><strong>Verifica del download:</strong> per contare solo i nuovi download reali, l'app invia la prova di download firmata da Apple (AppTransaction di StoreKit 2) e un token Apple DeviceCheck. Il server ne verifica la firma con Apple e conserva solo un'impronta cifrata (hash SHA-256), che impedisce di usare due volte lo stesso account Apple o lo stesso dispositivo. Apple DeviceCheck conserva inoltre, presso Apple, due bit legati al dispositivo per ricordare che ha già usato un invito, senza dirci chi sei.</li>
+  <li><strong>Attivazione:</strong> l'invito conta solo quando l'amico ha segnato almeno un paese visitato. L'app invia solo il numero dei paesi segnati, mai quali.</li>
+  <li><strong>Premio:</strong> chi completa gli inviti riceve nell'app un codice offerta Apple per un anno di TravelTo Pro, da riscattare nell'App Store.</li>
+  <li><strong>Cosa conserviamo:</strong> il codice invito, gli identificativi anonimi, le impronte cifrate, la data del primo download e quella di conferma dell'invito. Non riceviamo mai nome, email, numero di telefono, contatti o viaggi tuoi o dei tuoi amici. Per limitare i tentativi ripetuti, il server tiene per un'ora un'impronta cifrata dell'indirizzo IP.</li>
+</ul>
+<p>Puoi chiederci di cancellare questi dati scrivendo all'indirizzo in fondo alla pagina.</p>
+
 <h2>Servizi di terze parti</h2>
 <ul>
-  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro, e il nostro server per la ricerca voli.</li>
+  <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro, il nostro server per la ricerca voli e quello dell'evento inviti.</li>
   <li><strong>Travelpayouts</strong> e i suoi partner (ad esempio Aviasales, Tiqets, Airalo, Saily, Kiwitaxi, Welcome Pickups, Economy Bookings, Radical Storage, AirHelp): tariffe, suggerimenti di aeroporti e città e link affiliati; ricevono solo i dati della ricerca e il partner, il paese o la città del link.</li>
   <li><strong>Frankfurter:</strong> cambi pubblici per le spese di viaggio; riceve solo i codici di valuta.</li>
   <li><strong>OSRM, signal.eu.org e Transitous:</strong> tragitti tra città; ricevono solo le coordinate delle due città.</li>
   <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
   <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
   <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
-  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence sul dispositivo. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
+  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
 </ul>
 
 <h2>Acquisti</h2>
