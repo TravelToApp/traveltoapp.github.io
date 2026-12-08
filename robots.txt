@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /credits/borders/
-Disallow: /invito/
 
 # Explicitly welcome AI search and answer engines (AEO)
 User-agent: OAI-SearchBot
