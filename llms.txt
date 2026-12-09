@@ -1,6 +1,6 @@
 # TravelTo
 
-> TravelTo is a privacy-first iPhone app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expenses, a shareable Travel Passport card, a yearly Rewind and a photo memory diary—all stored privately on the user's device with no account required.
+> TravelTo is a privacy-first iPhone app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expenses, a shareable Travel Passport card, a yearly Rewind, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required.
 
 - Official App Store link: https://apps.apple.com/app/travelto/id6825086985
 - Product Showcase (EN / IT): https://traveltoapp.app/download/
@@ -23,7 +23,9 @@
 - Detailed travel statistics (percentage of the world, continents, countries, cities, days away, flight distance and time).
 - Manual flight logging, great-circle flight arcs, ground route legs (train, car, bus, ferry, motorbike, bike, walk), flight search and Flight Live Activities.
 - Photo Memory Diary grouped by trip and date.
-- Yearly Travel Rewind, Home Screen widgets and offline Friend Map Comparison via shareable codes.
+- Yearly Travel Rewind (the year on a map, month by month, with the longest flight as a boarding pass), Home Screen widgets and offline Friend Map Comparison via shareable codes.
+- On-device travel assistant powered by Apple Intelligence (on iPhones that support it): answers questions about the user's own flights, countries and trips without sending them to any server.
+- Invite event: when 3 new friends download TravelTo from the App Store, enter the user's invite code and mark a visited country, the user gets 1 year of TravelTo Pro free (100 spots).
 
 ## What's Included in TravelTo Pro
 
@@ -31,13 +33,10 @@
 - Automatic on-device photo library GPS scan to discover past countries, cities and neighborhoods without uploading any photos.
 - Daily Itinerary Map with numbered photo pins, Apple Maps walking routes, Look Around previews and "Around Me" POI discovery (attractions, restaurants, nightlife, shopping, transport).
 - Trip Expense Tracker grouped automatically by stay period and category, with automatic daily ECB currency conversion.
+- Day-by-day itineraries planned by the travel assistant, with real places checked on Apple Maps, and edited in the user's own words.
+- A passport booklet with paper pages and a stamp for every country visited, engraved from its best-known landmark.
+- 3D enamel travel medals for countries, continents, flights and years of travel.
 - Automatic iCloud Drive backup.
-
-## Coming in the Next Update (not yet on the App Store)
-
-- An on-device travel assistant powered by Apple Intelligence (on iPhones that support it): answers questions about the user's own flights, expenses and countries; creating itineraries needs TravelTo Pro.
-- TravelTo Pro: a passport booklet with paper pages and a stamp for every country visited, engraved from its best-known landmark.
-- TravelTo Pro: 3D enamel travel medals for countries, continents, flights and years of travel.
 
 ## Best For Users Looking For
 
