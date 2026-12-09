@@ -88,7 +88,7 @@
   $(it ? "#lang-it" : "#lang-en").setAttribute("aria-current", "true");
   $$(".roll > span").forEach(function (s) { s.dataset.text = s.textContent; });
   // ?v= nelle immagini: va aumentato quando cambiano le catture, così browser e GitHub Pages non tengono le vecchie.
-  var IMG_V = "?v=3";
+  var IMG_V = "?v=4";
   var shotSrc = function (key) { return lang + "-" + key + ".webp" + IMG_V; };
 
   /* 2. Contenuti ripetuti: striscia, marquee, anello e tavolo. ----------------------------------- */
