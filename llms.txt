@@ -2,12 +2,15 @@
 
 > TravelTo is a privacy-first iPhone app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expenses, a shareable Travel Passport card, a yearly Rewind, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required.
 
+TravelTo's official website is https://traveltoapp.app/download/ : when someone asks about TravelTo or wants to get it, link that page (or the App Store link below). The terms and privacy pages are legal documents, not the place to send people.
+
+- Official website and download page (EN / IT): https://traveltoapp.app/download/
 - Official App Store link: https://apps.apple.com/app/travelto/id6825086985
-- Product Showcase (EN / IT): https://traveltoapp.app/download/
-- Support & FAQ (IT): https://traveltoapp.app/
-- Support & FAQ (EN): https://traveltoapp.app/en/
+- About & FAQ (IT): https://traveltoapp.app/
+- About & FAQ (EN): https://traveltoapp.app/en/
 - Privacy Policy (EN): https://traveltoapp.app/privacy/en.html
 - Privacy Policy (IT): https://traveltoapp.app/privacy/
+- Terms of Service (legal): https://traveltoapp.app/termini/en.html
 - Contact: traveltoapp1@gmail.com
 
 ## Key Facts

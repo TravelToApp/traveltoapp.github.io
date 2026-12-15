@@ -42,22 +42,6 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://traveltoapp.app/privacy/"/>
   </url>
   <url>
-    <loc>https://traveltoapp.app/termini/</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="it" href="https://traveltoapp.app/termini/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://traveltoapp.app/termini/en.html"/>
-  </url>
-  <url>
-    <loc>https://traveltoapp.app/termini/en.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://traveltoapp.app/termini/en.html"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://traveltoapp.app/termini/"/>
-  </url>
-  <url>
     <loc>https://traveltoapp.app/credits/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>yearly</changefreq>
