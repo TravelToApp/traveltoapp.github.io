@@ -26,7 +26,7 @@
 
 <section id="it">
 <h1>Privacy Policy di TravelTo</h1>
-<p class="muted">Ultimo aggiornamento: 10 dicembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 16 dicembre 2026</p>
 
 <p>TravelTo è un'app per iPhone che ti aiuta a tenere traccia dei paesi che hai visitato e dei voli che hai preso. Questa pagina spiega quali dati usa l'app, dove restano e con chi vengono condivisi.</p>
 
@@ -54,7 +54,7 @@
 <p>Se lo consenti, TravelTo usa la tua posizione solo mentre è aperta la mappa dell'itinerario, per centrarla su di te e mostrarti attrazioni, ristoranti e locali vicini («Intorno a me», TravelTo Pro). La posizione viene usata sul tuo iPhone con Apple Mappe: TravelTo non la salva e non la invia mai ai nostri server. Puoi disattivarla quando vuoi in Impostazioni › Privacy › Localizzazione.</p>
 
 <h2>Itinerario e spese</h2>
-<p>Le tappe dell'itinerario, i dati delle prenotazioni che incolli e le spese di viaggio restano solo sul tuo iPhone, come il resto dei tuoi dati di viaggio. Le conferme incollate vengono lette sul dispositivo. Per mostrare le spese in un'altra valuta, l'app scarica i cambi pubblici da Frankfurter inviando solo i due codici di valuta (ad esempio «EUR, USD»).</p>
+<p>Le tappe dell'itinerario, i dati delle prenotazioni che incolli e le spese di viaggio restano solo sul tuo iPhone, come il resto dei tuoi dati di viaggio. Le conferme incollate vengono lette sul dispositivo. Per mostrare le spese in un'altra valuta e per il convertitore nella pagina Info di un paese, l'app scarica i cambi pubblici da Frankfurter inviando solo i due codici di valuta (ad esempio «EUR, USD»); per le valute che Frankfurter non pubblica usa i cambi del progetto open source currency-api, inviando solo il codice della valuta.</p>
 
 <h2>Ricerca voli e servizi di viaggio</h2>
 <ul>
@@ -107,12 +107,13 @@
 <ul>
   <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro, il nostro server per la ricerca voli e quello dell'evento inviti.</li>
   <li><strong>Travelpayouts</strong> e i suoi partner (ad esempio Aviasales, Tiqets, Airalo, Saily, Kiwitaxi, Welcome Pickups, Economy Bookings, Radical Storage, AirHelp): tariffe, suggerimenti di aeroporti e città e link affiliati; ricevono solo i dati della ricerca e il partner, il paese o la città del link.</li>
-  <li><strong>Frankfurter:</strong> cambi pubblici per le spese di viaggio; riceve solo i codici di valuta.</li>
+  <li><strong>Frankfurter:</strong> cambi pubblici per le spese di viaggio e il convertitore; riceve solo i codici di valuta.</li>
+  <li><strong>currency-api</strong> (progetto open source, servito tramite jsDelivr e Cloudflare Pages): cambi di mercato per le valute che Frankfurter non pubblica; riceve solo il codice della valuta.</li>
   <li><strong>OSRM, signal.eu.org e Transitous:</strong> tragitti tra città; ricevono solo le coordinate delle due città.</li>
   <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
   <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
   <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
-  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
+  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, Meteo (WeatherKit) per le previsioni nella pagina Info di un paese, che riceve solo le coordinate della città, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
 </ul>
 
 <h2>Acquisti</h2>
