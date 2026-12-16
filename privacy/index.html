@@ -103,6 +103,9 @@
 </ul>
 <p>Puoi chiederci di cancellare questi dati scrivendo all'indirizzo in fondo alla pagina.</p>
 
+<h2>Viaggi di gruppo (TravelTo Pro)</h2>
+<p>Se crei un viaggio di gruppo, il suo itinerario, le cose utili e l'attività vengono salvati cifrati nel tuo iCloud con CloudKit di Apple e non passano dai nostri server. Quando inviti qualcuno, iCloud crea un link: chi lo riceve può unirsi al viaggio finché non chiudi il link o togli le persone da «Persone». Chi partecipa vede il viaggio e i nomi degli altri partecipanti, come li fornisce iCloud. L'organizzatore può eliminare il viaggio per tutti; chi partecipa può lasciarlo e sul suo dispositivo non ne resta niente. Per i viaggi di gruppo serve un account iCloud.</p>
+
 <h2>Servizi di terze parti</h2>
 <ul>
   <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing e KV): gestisce il relay temporaneo e cifrato per l'inoltro email dei voli, solo se attivi questa funzione con TravelTo Pro, il nostro server per la ricerca voli e quello dell'evento inviti.</li>
@@ -113,7 +116,7 @@
   <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
   <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
   <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
-  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, Meteo (WeatherKit) per le previsioni nella pagina Info di un paese, che riceve solo le coordinate della città, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
+  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, Meteo (WeatherKit) per le previsioni nella pagina Info di un paese, che riceve solo le coordinate della città, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, CloudKit per i viaggi di gruppo condivisi tramite iCloud, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
 </ul>
 
 <h2>Acquisti</h2>

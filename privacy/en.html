@@ -103,6 +103,9 @@
 </ul>
 <p>You can ask us to delete this data by writing to the address at the bottom of this page.</p>
 
+<h2>Group trips (TravelTo Pro)</h2>
+<p>If you create a group trip, its itinerary, useful info and activity are stored encrypted in your iCloud with Apple's CloudKit and never pass through our servers. When you invite someone, iCloud makes a link: whoever receives it can join the trip until you close the link or remove people in "People". Participants see the trip and the other participants' names, as iCloud provides them. The organizer can delete the trip for everyone; a participant can leave it, and nothing of it stays on their device. Group trips need an iCloud account.</p>
+
 <h2>Third-party services</h2>
 <ul>
   <li><strong>Cloudflare</strong> (Cloudflare Workers, Email Routing and KV): operates the temporary encrypted relay for flight email forwarding, only if you enable this feature with TravelTo Pro, our flight search server and the invite event server.</li>
@@ -113,7 +116,7 @@
   <li><strong>Resend:</strong> delivers only the one-time verification code email when you register a sender address for flight forwarding.</li>
   <li><strong>adsbdb.com:</strong> to complete a flight's route or stops, the app may send only a <em>flight number</em> (for example "AZ610"). No names, emails or other personal data are sent.</li>
   <li><strong>AeroDataBox</strong> (through RapidAPI): for recent flights, the app may send only a <em>flight number and date</em> (for example "AZ610, 19/03/2026") to look up airports and schedules. No names, emails or other personal data are sent.</li>
-  <li><strong>Apple:</strong> Maps for the map and place lookups, Weather (WeatherKit) for the forecast on a country's Info page, which receives only the city's coordinates, App Store and StoreKit 2 for in-app purchases, iCloud Drive for backup in your account, on-device Apple Intelligence and speech recognition, AppTransaction and DeviceCheck to verify invites, and AdServices to learn whether a download came from an Apple Ads ad. These services are covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+  <li><strong>Apple:</strong> Maps for the map and place lookups, Weather (WeatherKit) for the forecast on a country's Info page, which receives only the city's coordinates, App Store and StoreKit 2 for in-app purchases, iCloud Drive for backup in your account, CloudKit for group trips shared through iCloud, on-device Apple Intelligence and speech recognition, AppTransaction and DeviceCheck to verify invites, and AdServices to learn whether a download came from an Apple Ads ad. These services are covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
 </ul>
 
 <h2>Purchases</h2>
