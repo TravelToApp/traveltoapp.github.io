@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TravelTo – All your trips, on one map</title>
-<meta name="description" content="TravelTo for iPhone: your countries, cities and flights on one world map, with itinerary, trip expenses, flight search, Live Activities and a travel diary. Free on the App Store.">
+<meta name="description" content="TravelTo for iPhone and iPad: your countries, cities and flights on one world map, with itinerary, group trips with friends, luggage lists, trip expenses, flight search, Live Activities and a travel diary. Free on the App Store.">
 <meta property="og:title" content="TravelTo – Travel Map, Flight Tracker & Diary for iPhone">
-<meta property="og:description" content="Track visited countries, cities, flights, itineraries, trip expenses and memories on one private world map for iPhone. Free on the App Store.">
+<meta property="og:description" content="Track visited countries, cities, flights, itineraries, trip expenses and memories on one private world map for iPhone and iPad. Free on the App Store.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://traveltoapp.app/download/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -45,7 +45,7 @@
         "https://traveltoapp.app/download/en-passport.webp?v=4",
         "https://traveltoapp.app/download/en-stats.webp?v=4"
       ],
-      "description": "Privacy-first iPhone app to track visited countries, US states, cities, flights, daily itineraries, trip expenses, photo memories, Travel Passport, Live Activities and yearly Rewind on one world map. Works offline with no account required.",
+      "description": "Privacy-first iPhone and iPad app to track visited countries, US states, cities, flights, daily itineraries, group trips with friends, luggage lists, trip expenses, photo memories, Travel Passport, Live Activities and yearly Rewind on one world map. Works offline with no account required.",
       "inLanguage": ["en", "it", "es", "fr", "de", "pt-BR"],
       "offers": {
         "@type": "Offer",
@@ -84,7 +84,7 @@
 </script>
 <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script>
   // Prima del primo disegno: JS attivo e, una volta per sessione, il loader.
   (function (d) {
@@ -99,7 +99,7 @@
     setTimeout(function () { if (!d.classList.contains("ready")) d.classList.remove("motion", "loading"); }, 2500);
   })(document.documentElement);
 </script>
-<script src="js/main.js?v=5" defer></script>
+<script src="js/main.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-it="Vai al contenuto">Skip to content</a>
@@ -141,14 +141,14 @@
         <path class="sticker-plane" d="M70 108l26-7 15-26c3-5 9-6 11-4s0 8-4 11l-22 19 8 27-7 4-16-22-15 9 2 9-5 3-6-14-14-6 3-5 9 2z"/>
       </svg>
     </div>
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="App per iPhone · Novità 1.5">iPhone app · New in 1.5</span></p>
+    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="App per iPhone e iPad · Novità 1.7">iPhone &amp; iPad app · New in 1.7</span></p>
     <h1 class="display fit-box hero-title" id="hero-title" data-cap="272" data-cap-vh=".2">
       <span class="ln"><span class="fit" data-it="Tutti i tuoi">All your</span></span>
       <span class="ln"><span class="fit grad" data-it="viaggi, su">trips, on</span></span>
       <span class="ln"><span class="fit" data-it="una mappa.">one map.</span></span>
     </h1>
     <div class="hero-foot">
-      <p class="lead hero-lead" data-reveal="up" data-it="Paesi, città, voli, itinerari e spese: tutti i tuoi viaggi su una mappa del mondo. Gratis per iPhone, con TravelTo Pro opzionale.">Countries, cities, flights, itineraries and expenses: all your travels on one world map. Free for iPhone, with optional TravelTo Pro.</p>
+      <p class="lead hero-lead" data-reveal="up" data-it="Paesi, città, voli, itinerari e spese: tutti i tuoi viaggi su una mappa del mondo. Gratis per iPhone e iPad, con TravelTo Pro opzionale.">Countries, cities, flights, itineraries and expenses: all your travels on one world map. Free for iPhone and iPad, with optional TravelTo Pro.</p>
       <div class="hero-cta" data-reveal="up" style="--d:.1s">
         <a class="badge magnetic" href="https://apps.apple.com/app/travelto/id6825086985" data-cursor="Get" data-cursor-it="Scarica"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="168" height="56" alt="Download on the App Store"></a>
         <p class="mono" data-it="Richiede iOS 27 · 6 lingue">Requires iOS 27 · 6 languages</p>
@@ -179,7 +179,7 @@
     <p class="lead section-lead" data-reveal="up" data-it="Dal primo volo che cerchi all’ultimo ricordo: TravelTo ti accompagna in ogni momento del viaggio.">From the first flight you search to the last memory: TravelTo comes along at every step of the trip.</p>
   </div>
 
-  <div class="journey-pin" style="--stages:6">
+  <div class="journey-pin" style="--stages:8">
     <div class="journey-stage" data-stage="0">
       <div class="jglow" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="jframe" aria-hidden="true"></div>
@@ -190,26 +190,35 @@
         <div class="fcard" data-s="0" data-depth="1.2" style="--x:66%;--y:27%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Lun 11 agosto">Mon, August 11</b><small data-it="5 tappe · 3,9 km">5 stops · 3.9 km</small></span></div>
         <div class="fcard" data-s="0" data-depth="0.7" style="--x:72%;--y:55%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span><b data-it="09:30 · Colosseo">09:30 · Colosseum</b><small data-it="Prenotato">Booked</small></span></div>
         <div class="fcard" data-s="0" data-depth="1.5" style="--x:39%;--y:74%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4 0 4-6 8-6s4-6 6-8"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/></svg></span><span><b data-it="10 min a piedi">10 min walk</b><small>690 m</small></span></div>
+        <!-- Viaggio di gruppo demo «Giappone con gli amici» (Alex, Mia, Leo, Sara). -->
+        <div class="fcard" data-s="1" data-depth="1.2" style="--x:66%;--y:27%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2c2.9.2 5.5 2.6 5.5 5.8"/></svg></span><span><b data-it="Alex, Mia, Leo e Sara">Alex, Mia, Leo &amp; Sara</b><small data-it="4 amici · Giappone">4 friends · Japan</small></span></div>
+        <div class="fcard" data-s="1" data-depth="0.7" style="--x:72%;--y:56%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span><span><b data-it="Mia ha aggiunto JR Pass">Mia added JR Pass</b><small data-it="In tempo reale">Live for everyone</small></span></div>
+        <div class="fcard" data-s="1" data-depth="1.5" style="--x:39%;--y:73%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Sab 3 aprile">Sat, April 3</b><small data-it="5 tappe · Tokyo">5 stops · Tokyo</small></span></div>
 
-        <div class="fcard" data-s="1" data-depth="1.1" style="--x:67%;--y:29%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO → MAD</b><small data-it="A/R · 15–20 dic">Round trip · Dec 15–20</small></span></div>
-        <div class="fcard" data-s="1" data-depth="0.6" style="--x:72%;--y:58%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b data-it="da €81">from €81</b><small data-it="Il giorno più economico">Cheapest day this month</small></span></div>
-        <div class="fcard" data-s="1" data-depth="1.4" style="--x:38%;--y:25%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Date flessibili">Flexible dates</b><small data-it="Prezzi del mese">The month’s prices</small></span></div>
+        <div class="fcard" data-s="2" data-depth="1.1" style="--x:67%;--y:29%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO → MAD</b><small data-it="A/R · 15–20 dic">Round trip · Dec 15–20</small></span></div>
+        <div class="fcard" data-s="2" data-depth="0.6" style="--x:72%;--y:58%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b data-it="da €81">from €81</b><small data-it="Il giorno più economico">Cheapest day this month</small></span></div>
+        <div class="fcard" data-s="2" data-depth="1.4" style="--x:38%;--y:25%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Date flessibili">Flexible dates</b><small data-it="Prezzi del mese">The month’s prices</small></span></div>
 
-        <div class="fcard" data-s="2" data-depth="1.2" style="--x:65%;--y:25%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO ✈ JFK</b><small data-it="In orario">On time</small></span></div>
-        <div class="fcard" data-s="2" data-depth="0.7" style="--x:72%;--y:52%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3"/></svg></span><span><b>Dynamic Island</b><small data-it="In tempo reale">Live</small></span></div>
-        <div class="fcard" data-s="2" data-depth="1.5" style="--x:39%;--y:71%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6V3h6v3M9 18v3h6v-3"/></svg></span><span><b>Apple Watch</b><small data-it="Anche senza rete">Even offline</small></span></div>
+        <!-- Oggetti CC0 ritagliati con Vision, come nell'app (videos/…/site-recapture/luggage). -->
+        <div class="fcard" data-s="3" data-depth="1.2" style="--x:66%;--y:26%;--mx:76%;--my:18%"><span class="fcard-ico fcard-pic"><img src="cut-headphones.webp" alt="" width="223" height="240" loading="lazy"></span><span><b data-it="Cuffie">Headphones</b><small data-it="Ritagliate dalla foto">Cut out from the photo</small></span></div>
+        <div class="fcard" data-s="3" data-depth="0.7" style="--x:72%;--y:56%;--mx:24%;--my:52%"><span class="fcard-ico fcard-pic"><img src="cut-tshirt.webp" alt="" width="194" height="240" loading="lazy"></span><span><b data-it="Magliette × 4">T-shirts × 4</b><small data-it="In valigia">Packed</small></span></div>
+        <div class="fcard" data-s="3" data-depth="1.5" style="--x:38%;--y:72%"><span class="fcard-ico fcard-pic"><img src="cut-camera.webp" alt="" width="240" height="149" loading="lazy"></span><span><b data-it="Macchina fotografica">Camera</b><small data-it="Zaino">Backpack</small></span></div>
 
-        <div class="fcard" data-s="3" data-depth="1.1" style="--x:67%;--y:28%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><b data-it="Obelisco Agonale">Agonalis Obelisk</b><small data-it="Attrazioni · 30 m">Attractions · 30 m</small></span></div>
-        <div class="fcard" data-s="3" data-depth="0.6" style="--x:71%;--y:60%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Cibo e bevande">Food &amp; drink</b><small data-it="Qui vicino">Nearby</small></span></div>
-        <div class="fcard" data-s="3" data-depth="1.4" style="--x:38%;--y:31%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span><b data-it="Aggiungi">Add to itinerary</b><small data-it="All’itinerario, con un tocco">In one tap</small></span></div>
+        <div class="fcard" data-s="4" data-depth="1.2" style="--x:65%;--y:25%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO ✈ JFK</b><small data-it="In orario">On time</small></span></div>
+        <div class="fcard" data-s="4" data-depth="0.7" style="--x:72%;--y:52%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3"/></svg></span><span><b>Dynamic Island</b><small data-it="In tempo reale">Live</small></span></div>
+        <div class="fcard" data-s="4" data-depth="1.5" style="--x:39%;--y:71%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6V3h6v3M9 18v3h6v-3"/></svg></span><span><b>Apple Watch</b><small data-it="Anche senza rete">Even offline</small></span></div>
 
-        <div class="fcard" data-s="4" data-depth="1.2" style="--x:66%;--y:26%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg></span><span><b>€673</b><small data-it="€44,87 al giorno">€44.87 a day</small></span></div>
-        <div class="fcard" data-s="4" data-depth="0.7" style="--x:72%;--y:55%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Gelato e caffè">Gelato and coffee</b><small data-it="Cibo e bevande · €14">Food &amp; drink · €14</small></span></div>
-        <div class="fcard" data-s="4" data-depth="1.5" style="--x:39%;--y:74%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-6 9 6v11z"/><path d="M9 20v-6h6v6"/></svg></span><span><b data-it="Alloggio">Stay</b><small>€420</small></span></div>
+        <div class="fcard" data-s="5" data-depth="1.1" style="--x:67%;--y:28%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><b data-it="Obelisco Agonale">Agonalis Obelisk</b><small data-it="Attrazioni · 30 m">Attractions · 30 m</small></span></div>
+        <div class="fcard" data-s="5" data-depth="0.6" style="--x:71%;--y:60%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Cibo e bevande">Food &amp; drink</b><small data-it="Qui vicino">Nearby</small></span></div>
+        <div class="fcard" data-s="5" data-depth="1.4" style="--x:38%;--y:31%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span><b data-it="Aggiungi">Add to itinerary</b><small data-it="All’itinerario, con un tocco">In one tap</small></span></div>
 
-        <div class="fcard" data-s="5" data-depth="1.1" style="--x:67%;--y:30%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg></span><span><b data-it="Foto e note">Photos &amp; notes</b><small data-it="Per ogni paese">For every country</small></span></div>
-        <div class="fcard" data-s="5" data-depth="0.6" style="--x:71%;--y:57%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></span><span><b>Rewind</b><small data-it="Il tuo anno in viaggio">Your year in travel</small></span></div>
-        <div class="fcard" data-s="5" data-depth="1.4" style="--x:38%;--y:27%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><span><b data-it="Italia · 5 città">Italy · 5 cities</b><small data-it="2 viaggi">2 trips</small></span></div>
+        <div class="fcard" data-s="6" data-depth="1.2" style="--x:66%;--y:26%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg></span><span><b>€673</b><small data-it="€44,87 al giorno">€44.87 a day</small></span></div>
+        <div class="fcard" data-s="6" data-depth="0.7" style="--x:72%;--y:55%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Gelato e caffè">Gelato and coffee</b><small data-it="Cibo e bevande · €14">Food &amp; drink · €14</small></span></div>
+        <div class="fcard" data-s="6" data-depth="1.5" style="--x:39%;--y:74%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-6 9 6v11z"/><path d="M9 20v-6h6v6"/></svg></span><span><b data-it="Alloggio">Stay</b><small>€420</small></span></div>
+
+        <div class="fcard" data-s="7" data-depth="1.1" style="--x:67%;--y:30%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg></span><span><b data-it="Foto e note">Photos &amp; notes</b><small data-it="Per ogni paese">For every country</small></span></div>
+        <div class="fcard" data-s="7" data-depth="0.6" style="--x:71%;--y:57%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></span><span><b>Rewind</b><small data-it="Il tuo anno in viaggio">Your year in travel</small></span></div>
+        <div class="fcard" data-s="7" data-depth="1.4" style="--x:38%;--y:27%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><span><b data-it="Italia · 5 città">Italy · 5 cities</b><small data-it="2 viaggi">2 trips</small></span></div>
       </div>
 
       <article class="stage" data-tr="frame">
@@ -221,19 +230,37 @@
         </div>
       </article>
 
+      <article class="stage" data-tr="wipe">
+        <div class="stage-shot phone" data-shot="group-trip"><img class="shot" src="en-group-trip.webp?v=4" width="720" height="1565" loading="lazy" alt="A group trip to Japan with four friends and the day’s itinerary" data-it="Un viaggio di gruppo in Giappone con quattro amici e l’itinerario del giorno"></div>
+        <div class="stage-copy">
+          <p class="stage-kicker mono"><span><span data-it="02 · Insieme">02 · Together</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
+          <h3 class="h3"><span data-it="Il viaggio, organizzato insieme.">Plan the trip together.</span></h3>
+          <p class="dim"><span data-it="Invita gli amici: itinerario, cose utili e attività si aggiornano per tutti in tempo reale, con iCloud.">Invite your friends: the itinerary, useful info and activity update for everyone in real time, through iCloud.</span></p>
+        </div>
+      </article>
+
       <article class="stage" data-tr="aperture">
         <div class="stage-shot phone" data-shot="flight-search"><img class="shot" src="en-flight-search.webp?v=4" width="720" height="1565" loading="lazy" alt="Flight search from Rome to Madrid with the month’s prices" data-it="La ricerca voli da Roma a Madrid con i prezzi del mese"></div>
         <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="02 · Prenota">02 · Book</span> <span class="tag tag-new" data-it="Novità">New</span></span></p>
+          <p class="stage-kicker mono"><span><span data-it="03 · Prenota">03 · Book</span> <span class="tag tag-new" data-it="Novità">New</span></span></p>
           <h3 class="h3"><span data-it="Il volo giusto, al prezzo giusto.">The right flight, at the right fare.</span></h3>
           <p class="dim"><span data-it="Confronta le tariffe con i prezzi del mese, solo andata o andata e ritorno, e prenota con i nostri partner.">Compare fares with the month’s prices, one way or round trip, and book with our partners.</span></p>
+        </div>
+      </article>
+
+      <article class="stage" data-tr="mask">
+        <div class="stage-shot phone" data-shot="luggage"><img class="shot" src="en-luggage.webp?v=4" width="720" height="1565" loading="lazy" alt="The luggage for Japan, with each item cut out from its photo" data-it="Il bagaglio per il Giappone, con ogni oggetto ritagliato dalla sua foto"></div>
+        <div class="stage-copy">
+          <p class="stage-kicker mono"><span><span data-it="04 · Prepara">04 · Pack</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
+          <h3 class="h3"><span data-it="La valigia, senza dimenticare niente.">Pack without forgetting a thing.</span></h3>
+          <p class="dim"><span data-it="Valigia, bagaglio a mano e zaino: scatti una foto e l’oggetto viene ritagliato dallo sfondo, sul tuo iPhone.">Suitcase, carry-on and backpack: snap a photo and the item is cut out from its background, right on your iPhone.</span></p>
         </div>
       </article>
 
       <article class="stage" data-tr="curtain">
         <div class="stage-shot phone no-island" data-shot="live-activity"><img class="shot" src="en-live-activity.webp?v=4" width="720" height="1565" loading="lazy" alt="Flight Live Activity on the Lock Screen and Dynamic Island" data-it="Live Activity del volo sulla schermata di blocco e nella Dynamic Island"></div>
         <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="03 · Vola">03 · Fly</span></span></p>
+          <p class="stage-kicker mono"><span><span data-it="05 · Vola">05 · Fly</span></span></p>
           <h3 class="h3"><span data-it="Il tuo volo, in tempo reale.">Your flight, in real time.</span></h3>
           <p class="dim"><span data-it="Sulla schermata di blocco, nella Dynamic Island e su Apple Watch, anche senza rete.">On the Lock Screen, in the Dynamic Island and on Apple Watch, even offline.</span></p>
         </div>
@@ -242,7 +269,7 @@
       <article class="stage" data-tr="shutter">
         <div class="stage-shot phone" data-shot="around"><img class="shot" src="en-around.webp?v=4" width="720" height="1565" loading="lazy" alt="Around me: places near you on the map of Rome" data-it="Intorno a me: i posti vicini sulla mappa di Roma"></div>
         <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="04 · Esplora">04 · Explore</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
+          <p class="stage-kicker mono"><span><span data-it="06 · Esplora">06 · Explore</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
           <h3 class="h3"><span data-it="Cosa c’è qui vicino?">What’s nearby?</span></h3>
           <p class="dim"><span data-it="Attrazioni, ristoranti, locali e trasporti intorno a te, da aggiungere all’itinerario con un tocco.">Sights, restaurants, bars and transport around you, added to your itinerary in one tap.</span></p>
         </div>
@@ -251,7 +278,7 @@
       <article class="stage" data-tr="wipe">
         <div class="stage-shot phone" data-shot="expenses"><img class="shot" src="en-expenses.webp?v=4" width="720" height="1565" loading="lazy" alt="Trip expenses with totals by category" data-it="Le spese del viaggio con i totali per categoria"></div>
         <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="05 · Spendi">05 · Spend</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
+          <p class="stage-kicker mono"><span><span data-it="07 · Spendi">07 · Spend</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
           <h3 class="h3"><span data-it="Ogni euro, sotto controllo.">Every expense, under control.</span></h3>
           <p class="dim"><span data-it="Segna le spese di ogni viaggio, anche in valuta locale, con i totali per categoria e al giorno.">Log what you spend on every trip, in the local currency too, with totals by category and by day.</span></p>
         </div>
@@ -260,18 +287,18 @@
       <article class="stage" data-tr="mask">
         <div class="stage-shot phone" data-shot="diary"><img class="shot" src="en-diary.webp?v=4" width="720" height="1565" loading="lazy" alt="The memory diary with country cards and photos" data-it="Il diario dei ricordi con le schede dei paesi e le foto"></div>
         <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="06 · Ricorda">06 · Remember</span></span></p>
+          <p class="stage-kicker mono"><span><span data-it="08 · Ricorda">08 · Remember</span></span></p>
           <h3 class="h3"><span data-it="Ogni viaggio, nel tuo diario.">Every trip, in your diary.</span></h3>
           <p class="dim"><span data-it="Foto, città e la sagoma di ogni paese in schede a tutto schermo o a griglia.">Photos, cities and the outline of every country in full-screen cards or a grid.</span></p>
         </div>
       </article>
 
-      <div class="jindex" aria-hidden="true"><span class="jindex-n"><span>01</span></span><div class="jindex-bar"><i></i></div><span class="mono">/ 06</span></div>
+      <div class="jindex" aria-hidden="true"><span class="jindex-n"><span>01</span></span><div class="jindex-bar"><i></i></div><span class="mono">/ 08</span></div>
       <div class="phases" role="group" aria-label="Trip phases" data-it-aria="Fasi del viaggio">
         <span class="phases-pill" aria-hidden="true"></span>
         <button class="phase is-on" type="button" data-to="0" data-it="Prima">Before</button>
-        <button class="phase" type="button" data-to="2" data-it="Durante">During</button>
-        <button class="phase" type="button" data-to="5" data-it="Dopo">After</button>
+        <button class="phase" type="button" data-to="4" data-it="Durante">During</button>
+        <button class="phase" type="button" data-to="7" data-it="Dopo">After</button>
       </div>
     </div>
   </div>
@@ -471,6 +498,10 @@
       <li data-reveal="up"><button class="row" type="button" data-shot="assistant" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">14</span><span class="row-t"><span data-it="Assistente di viaggio">Travel assistant</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Chiedi dei tuoi voli, delle spese e dei paesi: risposte calcolate sul tuo iPhone con Apple Intelligence, sugli iPhone che lo supportano.">Ask about your flights, expenses and countries: answers worked out on your iPhone with Apple Intelligence, on the iPhones that support it.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
       <li data-reveal="up"><button class="row" type="button" data-shot="passport-book" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">15</span><span class="row-t"><span data-it="Passaporto da sfogliare">Passport booklet</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Un vero libretto con pagine di carta: ogni paese visitato lascia un timbro con il suo monumento più famoso.">A real booklet with paper pages: every country you visit leaves a stamp with its most famous landmark.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
       <li data-reveal="up"><button class="row" type="button" data-shot="medals" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">16</span><span class="row-t"><span data-it="Medaglie 3D">3D medals</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Medaglie smaltate per paesi, continenti, voli e anni in viaggio, che girano e prendono la luce quando inclini l’iPhone.">Enamel medals for countries, continents, flights and years on the road, that turn and catch the light as you tilt your iPhone.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
+      <li data-reveal="up"><button class="row" type="button" data-shot="group-trip" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">17</span><span class="row-t"><span data-it="Viaggi di gruppo">Group trips</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Un itinerario condiviso con gli amici, con cose utili e attività, aggiornato in tempo reale con iCloud. Serve TravelTo Pro a ogni partecipante.">One itinerary shared with your friends, with useful info and activity, updated in real time through iCloud. Every member needs TravelTo Pro.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
+      <li data-reveal="up"><button class="row" type="button" data-shot="luggage" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">18</span><span class="row-t"><span data-it="Valigia">Luggage</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Liste per valigia, bagaglio a mano e zaino, con la data di partenza e gli oggetti ritagliati dalle foto sul tuo iPhone.">Lists for your suitcase, carry-on and backpack, with the departure date and items cut out from your photos on your iPhone.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
+      <li data-reveal="up"><div class="row" data-ph="Info"><span class="row-n mono">19</span><span class="row-t"><span data-it="Info sul paese">Country info</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Ora locale, meteo, convertitore di valuta e cose da sapere: mance, prese, guida e numeri di emergenza.">Local time, weather, a currency converter and things to know: tipping, plugs, driving side and emergency numbers.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
+      <li data-reveal="up"><div class="row" data-ph="iPad"><span class="row-n mono">20</span><span class="row-t"><span data-it="Anche su iPad">On iPad too</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="TravelTo funziona anche su iPad. Con lo stesso Apple ID, TravelTo Pro vale su iPhone e iPad.">TravelTo runs on iPad too. With the same Apple ID, TravelTo Pro works on both iPhone and iPad.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
     </ul>
   </div>
 </section>
@@ -478,7 +509,7 @@
 <!-- 06 Fatta per iPhone -------------------------------------------------------- -->
 <section class="section with" id="iphone" aria-labelledby="iphone-title">
   <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="06 — Fatta per iPhone">06 — Made for iPhone</span></p>
+    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="06 — Fatta per iPhone e iPad">06 — Made for iPhone &amp; iPad</span></p>
     <h2 class="display fit-box" id="iphone-title" data-cap="170">
       <span class="ln"><span class="fit" data-it="Dove serve,">Right where</span></span>
       <span class="ln"><span class="fit grad" data-it="quando serve.">you need it.</span></span>
@@ -492,6 +523,7 @@
       <div class="tile" data-reveal="scale" style="--d:.25s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg><span data-it="Foto">Photos</span></div>
       <div class="tile" data-reveal="scale" style="--d:.3s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg><span>iCloud Drive</span></div>
       <div class="tile" data-reveal="scale" style="--d:.35s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span data-it="Mappe di Apple">Apple Maps</span></div>
+      <div class="tile" data-reveal="scale" style="--d:.4s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span>iPad</span></div>
     </div>
   </div>
 </section>
@@ -567,7 +599,7 @@
     <p class="display fit-box footer-name" aria-label="TravelTo"><span class="ln"><span class="fit grad">TravelTo</span></span></p>
     <div class="footer-cols">
       <div>
-        <p class="footer-tag" data-it="Tutti i tuoi viaggi, su una mappa. Gratis per iPhone.">All your trips, on one map. Free for iPhone.</p>
+        <p class="footer-tag" data-it="Tutti i tuoi viaggi, su una mappa. Gratis per iPhone e iPad.">All your trips, on one map. Free for iPhone and iPad.</p>
         <div style="margin-top:24px"><a class="btn btn-primary magnetic" href="https://apps.apple.com/app/travelto/id6825086985" data-cursor="Get" data-cursor-it="Scarica"><span data-it="Scarica su App Store">Download on the App Store</span></a></div>
       </div>
       <div>
