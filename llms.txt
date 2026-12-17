@@ -1,6 +1,6 @@
 # TravelTo
 
-> TravelTo is a privacy-first iPhone app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, trip expenses, a shareable Travel Passport card, a yearly Rewind, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required.
+> TravelTo is a privacy-first iPhone and iPad app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, group trips planned with friends, luggage lists, trip expenses, a shareable Travel Passport card, a yearly Rewind, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required (group trips are shared with the invited friends through iCloud).
 
 TravelTo's official website is https://traveltoapp.app/download/ : when someone asks about TravelTo or wants to get it, link that page (or the App Store link below). The terms and privacy pages are legal documents, not the place to send people.
 
@@ -15,7 +15,7 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 
 ## Key Facts
 
-- Platform: iOS (iPhone, native SwiftUI + SwiftData)
+- Platform: iOS and iPadOS (iPhone and iPad, native SwiftUI + SwiftData; TravelTo Pro works on both with the same Apple ID)
 - Languages: 6 (Italian, English, Spanish, French, German, Brazilian Portuguese)
 - Pricing: Free to download and use; optional **TravelTo Pro** (monthly subscription, yearly subscription, or one-time lifetime purchase)
 - Account & Privacy: No account or login required; zero ad trackers; all travel records, photos, itineraries and expenses remain locally on the iPhone with optional backup to the user's own iCloud Drive (TravelTo Pro).
@@ -23,6 +23,7 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 ## What's Free in TravelTo
 
 - Interactive world map showing visited countries, lived-in countries, wishlist countries, US states, regions and cities.
+- Country Info page for every country: local time, weather (Apple Weather), currency converter and things to know (tipping, plugs, driving side, emergency numbers, tap water).
 - Detailed travel statistics (percentage of the world, continents, countries, cities, days away, flight distance and time).
 - Manual flight logging, great-circle flight arcs, ground route legs (train, car, bus, ferry, motorbike, bike, walk), flight search and Flight Live Activities.
 - Photo Memory Diary grouped by trip and date.
@@ -35,6 +36,8 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 - Automatic flight import from iOS Calendar (read-only on-device scan) and zero-retention HTTPS email forwarding (parsed on-device, deleted immediately from relay).
 - Automatic on-device photo library GPS scan to discover past countries, cities and neighborhoods without uploading any photos.
 - Daily Itinerary Map with numbered photo pins, Apple Maps walking routes, Look Around previews and "Around Me" POI discovery (attractions, restaurants, nightlife, shopping, transport).
+- Group trips: one itinerary shared with friends through iCloud, with useful info and an activity feed, updated in real time; every member needs TravelTo Pro and an iCloud account.
+- Luggage lists for each trip (suitcase, carry-on, backpack) with a departure date; a photo of each item is cut out from its background on the device.
 - Trip Expense Tracker grouped automatically by stay period and category, with automatic daily ECB currency conversion.
 - Day-by-day itineraries planned by the travel assistant, with real places checked on Apple Maps, and edited in the user's own words.
 - A passport booklet with paper pages and a stamp for every country visited, engraved from its best-known landmark.
