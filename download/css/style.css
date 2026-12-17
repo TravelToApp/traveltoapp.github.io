@@ -975,6 +975,9 @@ p { margin: 0; }
   font: 700 .95rem/1 var(--f-body);
 }
 .fcard-ico svg { width: 20px; height: 20px; }
+/* Oggetti della valigia ritagliati: niente tessera colorata, solo l'oggetto con la sua ombra. */
+.fcard-ico.fcard-pic { width: 58px; height: 58px; background: none; }
+.fcard-pic img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .45)); }
 .fcard b { display: block; font: 600 .95rem/1.25 var(--f-body); color: var(--fg); }
 .fcard small { display: block; margin-top: 3px; font: 500 .66rem/1.3 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--fg-dim); }
 
@@ -1648,6 +1651,7 @@ div.row { cursor: default; }
   .fcard:nth-child(3n) { display: none; }
   .fcard-ico { width: 28px; height: 28px; border-radius: 9px; font-size: .8rem; }
   .fcard-ico svg { width: 15px; height: 15px; }
+  .fcard-ico.fcard-pic { width: 40px; height: 40px; }
   .fcard b { font-size: .78rem; }
   .fcard small { font-size: .56rem; }
   .phase { height: 44px; padding: 0 14px; }
