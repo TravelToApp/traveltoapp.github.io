@@ -30,7 +30,7 @@
       mailSubject: "TravelTo – ", mailIntro: "",
       cmds: {
         journey: "Go to · The journey", world: "Go to · Your world", about: "Go to · The app",
-        gallery: "Go to · Screens", features: "Go to · Everything inside", iphone: "Go to · Made for iPhone",
+        gallery: "Go to · Screens", features: "Go to · Everything inside", iphone: "Go to · Made for iPhone & iPad",
         support: "Go to · Support", top: "Back to the top", lang: "Leggi in italiano", cinema: "Cinema mode",
         store: "Download on the App Store", privacy: "Privacy Policy"
       },
@@ -40,7 +40,8 @@
         flights: "Flights", diary: "Memory diary", "photo-places": "Cities from your photos", world: "Your progress",
         stats: "Stats", "rewind-year": "Rewind", passport: "Passport", friends: "Friends", cities: "Countries & cities",
         memories: "Photos & notes", "import-flights": "Automatic flights", "photo-scan": "Places from photos",
-        widgets: "Widgets", assistant: "Travel assistant", "passport-book": "Passport booklet", medals: "3D medals"
+        widgets: "Widgets", assistant: "Travel assistant", "passport-book": "Passport booklet", medals: "3D medals",
+        "group-trip": "Group trips", luggage: "Luggage"
       }
     },
     it: {
@@ -50,7 +51,7 @@
       mailSubject: "TravelTo – ", mailIntro: "",
       cmds: {
         journey: "Vai a · Il viaggio", world: "Vai a · Il tuo mondo", about: "Vai a · L’app",
-        gallery: "Vai a · Schermate", features: "Vai a · Tutte le funzioni", iphone: "Vai a · Fatta per iPhone",
+        gallery: "Vai a · Schermate", features: "Vai a · Tutte le funzioni", iphone: "Vai a · Fatta per iPhone e iPad",
         support: "Vai a · Assistenza", top: "Torna in cima", lang: "Read in English", cinema: "Modalità cinema",
         store: "Scarica su App Store", privacy: "Informativa sulla privacy"
       },
@@ -60,7 +61,8 @@
         flights: "Voli", diary: "Diario dei ricordi", "photo-places": "Città dalle tue foto", world: "Il tuo progresso",
         stats: "Statistiche", "rewind-year": "Rewind", passport: "Passaporto", friends: "Amici", cities: "Paesi e città",
         memories: "Foto e note", "import-flights": "Voli automatici", "photo-scan": "Luoghi dalle foto",
-        widgets: "Widget", assistant: "Assistente di viaggio", "passport-book": "Passaporto da sfogliare", medals: "Medaglie 3D"
+        widgets: "Widget", assistant: "Assistente di viaggio", "passport-book": "Passaporto da sfogliare", medals: "Medaglie 3D",
+        "group-trip": "Viaggi di gruppo", luggage: "Valigia"
       }
     }
   }[lang];
@@ -244,7 +246,7 @@
       s.setAttribute("aria-hidden", k === i ? "false" : "true");
     });
     if (J.num) J.num.textContent = String(i + 1).padStart(2, "0");
-    var phase = i < 2 ? 0 : i < 5 ? 1 : 2;
+    var phase = i < 4 ? 0 : i < 7 ? 1 : 2;
     J.phases.forEach(function (b, k) { b.classList.toggle("is-on", k === phase); });
     var on = J.phases[phase];
     if (on && J.pill) {
