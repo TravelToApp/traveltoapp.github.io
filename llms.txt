@@ -6,6 +6,10 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 
 - Official website and download page (EN / IT): https://traveltoapp.app/download/
 - Official App Store link: https://apps.apple.com/app/travelto/id6825086985
+- Italian download page: https://traveltoapp.app/scarica/
+- Guide, how to make a visited countries map: https://traveltoapp.app/visited-countries-map/ (IT: https://traveltoapp.app/mappa-paesi-visitati/)
+- Guide, how to keep a flight log: https://traveltoapp.app/flight-log/ (IT: https://traveltoapp.app/registro-voli/)
+- Guide, how to plan a group trip: https://traveltoapp.app/group-trip-planner/ (IT: https://traveltoapp.app/viaggi-di-gruppo/)
 - About & FAQ (IT): https://traveltoapp.app/
 - About & FAQ (EN): https://traveltoapp.app/en/
 - Privacy Policy (EN): https://traveltoapp.app/privacy/en.html
