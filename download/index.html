@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TravelTo – All your trips, on one map</title>
+<title>TravelTo – Visited Countries Map, Flight Tracker &amp; Travel Diary App</title>
 <meta name="description" content="TravelTo for iPhone and iPad: your countries, cities and flights on one world map, with itinerary, group trips with friends, luggage lists, trip expenses, flight search, Live Activities and a travel diary. Free on the App Store.">
 <meta property="og:title" content="TravelTo – Travel Map, Flight Tracker & Diary for iPhone and iPad">
 <meta property="og:description" content="Track visited countries, cities, flights, itineraries, trip expenses and memories on one private world map for iPhone and iPad. Free on the App Store.">
@@ -20,6 +20,9 @@
 <meta name="apple-itunes-app" content="app-id=6825086985">
 <meta name="theme-color" content="#04060d">
 <link rel="canonical" href="https://traveltoapp.app/download/">
+<link rel="alternate" hreflang="en" href="https://traveltoapp.app/download/">
+<link rel="alternate" hreflang="it" href="https://traveltoapp.app/scarica/">
+<link rel="alternate" hreflang="x-default" href="https://traveltoapp.app/download/">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <script type="application/ld+json">
@@ -31,7 +34,7 @@
       "@id": "https://traveltoapp.app/#app",
       "name": "TravelTo",
       "alternateName": "TravelTo – Travel Map & Flight Tracker",
-      "operatingSystem": "iOS",
+      "operatingSystem": "iOS 27, iPadOS 27",
       "applicationCategory": "TravelApplication",
       "url": "https://traveltoapp.app/download/",
       "downloadUrl": "https://apps.apple.com/app/travelto/id6825086985",
@@ -67,7 +70,13 @@
         "name": "TravelTo",
         "url": "https://traveltoapp.app/",
         "email": "traveltoapp1@gmail.com",
-        "logo": "https://traveltoapp.app/download/icon.png"
+        "logo": "https://traveltoapp.app/download/icon.png",
+        "sameAs": [
+          "https://apps.apple.com/app/travelto/id6825086985",
+          "https://www.instagram.com/traveltoapp_/",
+          "https://www.threads.com/@traveltoapp_",
+          "https://www.tiktok.com/@traveltoapp"
+        ]
       }
     },
     {
@@ -95,7 +104,7 @@
 <a class="skip" href="#app" data-it="Vai al contenuto">Skip to content</a>
 <header class="bar">
   <a class="name" href="#top"><img src="icon.png" width="28" height="28" alt=""><span>TravelTo</span></a>
-  <nav aria-label="Language" data-it-aria="Lingua"><a id="lang-en" href="./" hreflang="en">EN</a><a id="lang-it" href="?lang=it" hreflang="it">IT</a></nav>
+  <nav aria-label="Language" data-it-aria="Lingua"><a id="lang-en" href="./" hreflang="en">EN</a><a id="lang-it" href="/scarica/" hreflang="it">IT</a></nav>
   <a class="get" href="https://apps.apple.com/app/travelto/id6825086985" data-it="Scarica">Get</a>
 </header>
 
@@ -264,6 +273,9 @@
 
 <footer>
   <ul>
+    <li><a href="/visited-countries-map/" data-it-href="/mappa-paesi-visitati/" data-it="Mappa dei paesi visitati">Visited countries map</a></li>
+    <li><a href="/flight-log/" data-it-href="/registro-voli/" data-it="Registro voli">Flight log</a></li>
+    <li><a href="/group-trip-planner/" data-it-href="/viaggi-di-gruppo/" data-it="Viaggi di gruppo">Group trip planner</a></li>
     <li><a href="/en/" data-it-href="/" data-it="Assistenza">Support</a></li>
     <li><a href="/privacy/en.html" data-it-href="/privacy/">Privacy</a></li>
     <li><a href="/termini/en.html" data-it-href="/termini/" data-it="Termini">Terms</a></li>
@@ -283,7 +295,7 @@
     var it = d.documentElement.lang === "it", all = function (q, f) { d.querySelectorAll(q).forEach(f); };
     d.getElementById(it ? "lang-it" : "lang-en").setAttribute("aria-current", "true");
     if (!it) return;
-    d.title = "TravelTo – Tutti i tuoi viaggi, su una mappa";
+    d.title = "TravelTo – App per la mappa dei paesi visitati, i voli e il diario di viaggio";
     all("[data-it]", function (e) { if (e.tagName === "IMG") e.alt = e.dataset.it; else e.textContent = e.dataset.it; });
     all("[data-it-src]", function (e) { e.src = e.dataset.itSrc; });
     all("[data-it-href]", function (e) { e.href = e.dataset.itHref; });
