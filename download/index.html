@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -8,7 +8,7 @@
 <meta property="og:title" content="TravelTo – Travel Map, Flight Tracker & Diary for iPhone and iPad">
 <meta property="og:description" content="Track visited countries, cities, flights, itineraries, trip expenses and memories on one private world map for iPhone and iPad. Free on the App Store.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://traveltoapp.app/download/og-en.jpg">
+<meta property="og:image" content="https://traveltoapp.app/v2/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="TravelTo: all your trips on one map, on iPhone">
@@ -16,7 +16,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TravelTo – All your trips, on one map">
 <meta name="twitter:description" content="Countries, cities, flights, itineraries, group trips, luggage, expenses and travel diary on one private map for iPhone and iPad.">
-<meta name="twitter:image" content="https://traveltoapp.app/download/og-en.jpg">
+<meta name="twitter:image" content="https://traveltoapp.app/v2/og-en.jpg">
 <meta name="apple-itunes-app" content="app-id=6825086985">
 <meta name="theme-color" content="#04060d">
 <link rel="canonical" href="https://traveltoapp.app/download/">
@@ -38,12 +38,10 @@
       "installUrl": "https://apps.apple.com/app/travelto/id6825086985",
       "image": "https://traveltoapp.app/download/icon.png",
       "screenshot": [
-        "https://traveltoapp.app/download/en-map.webp?v=4",
-        "https://traveltoapp.app/download/en-flights.webp?v=4",
-        "https://traveltoapp.app/download/en-itinerary.webp?v=4",
-        "https://traveltoapp.app/download/en-expenses.webp?v=4",
-        "https://traveltoapp.app/download/en-passport.webp?v=4",
-        "https://traveltoapp.app/download/en-stats.webp?v=4"
+        "https://traveltoapp.app/v2/en-map.webp",
+        "https://traveltoapp.app/v2/en-flights.webp",
+        "https://traveltoapp.app/v2/en-itinerary.webp",
+        "https://traveltoapp.app/v2/en-group.webp"
       ],
       "description": "Privacy-first iPhone and iPad app to track visited countries, US states, cities, flights, daily itineraries, group trips with friends, luggage lists, trip expenses, photo memories, Travel Passport, Live Activities and yearly Rewind on one world map. Works offline with no account required.",
       "inLanguage": ["en", "it", "es", "fr", "de", "pt-BR"],
@@ -82,572 +80,217 @@
   ]
 }
 </script>
-<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=3">
+<link rel="preload" href="../v2/globe.bin" as="fetch" crossorigin>
+<link rel="stylesheet" href="../v2/style.css?v=2">
 <script>
-  // Prima del primo disegno: JS attivo e, una volta per sessione, il loader.
+  // Before the first paint: scripts are on, motion is welcome, Italian only when asked for.
   (function (d) {
     d.classList.add("js");
-    try {
-      if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        d.classList.add("motion");
-        if (!sessionStorage.getItem("tt-intro")) d.classList.add("loading");
-      }
-    } catch (e) {}
-    // Se main.js non parte entro 2,5 s, la pagina torna statica e tutto resta leggibile.
-    setTimeout(function () { if (!d.classList.contains("ready")) d.classList.remove("motion", "loading"); }, 2500);
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) d.classList.add("move");
+    if (new URLSearchParams(location.search).get("lang") === "it") d.lang = "it";
   })(document.documentElement);
 </script>
-<script src="js/main.js?v=6" defer></script>
 </head>
 <body>
-<a class="skip" href="#main" data-it="Vai al contenuto">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="cinema-veil" aria-hidden="true"></div>
-<div class="loader" aria-hidden="true"><div class="loader-word">TRAVELTO</div><div class="loader-count mono">000</div></div>
-<div class="cursor" aria-hidden="true"><div class="cursor-trail"><i></i><i></i><i></i><i></i><i></i></div><div class="cursor-ring"><span class="cursor-label"></span></div><div class="cursor-dot"></div></div>
-
-<header class="nav">
-  <a class="brand" href="#top" aria-label="TravelTo"><img src="icon.png" width="38" height="38" alt=""><span>TravelTo</span></a>
-  <nav class="nav-links" aria-label="Sections" data-it-aria="Sezioni">
-    <a class="roll" href="#journey"><span data-it="Il viaggio">Journey</span></a>
-    <a class="roll" href="#world"><span data-it="Il tuo mondo">Your world</span></a>
-    <a class="roll" href="#features"><span data-it="Funzioni">Features</span></a>
-    <a class="roll" href="#support"><span data-it="Assistenza">Support</span></a>
-  </nav>
-  <div class="nav-tools">
-    <div class="lang" role="group" aria-label="Language"><a id="lang-en" href="./" hreflang="en">EN</a><a id="lang-it" href="?lang=it" hreflang="it">IT</a></div>
-    <button class="chip kbd" type="button" data-palette aria-label="Open the command menu" data-it-aria="Apri il menu dei comandi"><span class="kbd-key">⌘K</span><span class="kbd-menu">Menu</span></button>
-    <a class="btn btn-primary btn-sm magnetic" href="https://apps.apple.com/app/travelto/id6825086985" data-cursor="Get" data-cursor-it="Scarica"><span data-it="Scarica">Get the app</span></a>
-  </div>
+<a class="skip" href="#app" data-it="Vai al contenuto">Skip to content</a>
+<header class="bar">
+  <a class="name" href="#top"><img src="icon.png" width="28" height="28" alt=""><span>TravelTo</span></a>
+  <nav aria-label="Language" data-it-aria="Lingua"><a id="lang-en" href="./" hreflang="en">EN</a><a id="lang-it" href="?lang=it" hreflang="it">IT</a></nav>
+  <a class="get" href="https://apps.apple.com/app/travelto/id6825086985" data-it="Scarica">Get</a>
 </header>
 
-<main id="main">
-
-<!-- Hero --------------------------------------------------------------- -->
-<section class="hero" id="top" aria-labelledby="hero-title">
-  <canvas class="sky-canvas" aria-hidden="true"></canvas>
-  <div class="hero-light" aria-hidden="true"></div>
-  <div class="strip" aria-hidden="true"><div class="strip-track"></div></div>
-  <div class="hero-inner wrap">
-    <div class="hero-phone-wrap">
-      <div class="phone tilt hero-phone" data-cursor="Open" data-cursor-it="Apri" data-shot="map"><img class="shot" src="en-map.webp?v=4" width="720" height="1565" alt="The world map with the countries visited and the flight routes" data-it="La mappa del mondo con i paesi visitati e le rotte dei voli"></div>
-      <svg class="sticker" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="sticker-circle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
-        <circle class="sticker-bg" cx="100" cy="100" r="99"/>
-        <text><textPath href="#sticker-circle" textLength="462" lengthAdjust="spacing" data-it="GRATIS SU APP STORE · NOVITÀ 1.5 · ">FREE ON THE APP STORE · NEW IN 1.5 · </textPath></text>
-        <path class="sticker-plane" d="M70 108l26-7 15-26c3-5 9-6 11-4s0 8-4 11l-22 19 8 27-7 4-16-22-15 9 2 9-5 3-6-14-14-6 3-5 9 2z"/>
-      </svg>
+<main>
+<section class="world" id="top">
+  <div class="stage">
+    <div class="halo" aria-hidden="true"></div>
+    <canvas aria-hidden="true"></canvas>
+    <div class="hero">
+      <h1><span data-it="Tutti i tuoi viaggi,">All your trips,</span> <span class="grad" data-it="su una mappa.">on one map.</span></h1>
+      <p data-it="Paesi, voli, foto e programmi su iPhone e iPad. Gratis e senza account.">Countries, flights, photos and plans on iPhone and iPad. Free, no account.</p>
+      <a class="badge" href="https://apps.apple.com/app/travelto/id6825086985"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" data-it-src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/it-it" width="168" height="56" alt="Download on the App Store" data-it="Scarica su App Store"></a>
     </div>
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="App per iPhone e iPad · Novità 1.7">iPhone &amp; iPad app · New in 1.7</span></p>
-    <h1 class="display fit-box hero-title" id="hero-title" data-cap="272" data-cap-vh=".2">
-      <span class="ln"><span class="fit" data-it="Tutti i tuoi">All your</span></span>
-      <span class="ln"><span class="fit grad" data-it="viaggi, su">trips, on</span></span>
-      <span class="ln"><span class="fit" data-it="una mappa.">one map.</span></span>
-    </h1>
-    <div class="hero-foot">
-      <p class="lead hero-lead" data-reveal="up" data-it="Paesi, città, voli, itinerari e spese: tutti i tuoi viaggi su una mappa del mondo. Gratis per iPhone e iPad, con TravelTo Pro opzionale.">Countries, cities, flights, itineraries and expenses: all your travels on one world map. Free for iPhone and iPad, with optional TravelTo Pro.</p>
-      <div class="hero-cta" data-reveal="up" style="--d:.1s">
-        <a class="badge magnetic" href="https://apps.apple.com/app/travelto/id6825086985" data-cursor="Get" data-cursor-it="Scarica"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" width="168" height="56" alt="Download on the App Store"></a>
-        <p class="mono" data-it="Richiede iOS 27 · 6 lingue">Requires iOS 27 · 6 languages</p>
+    <div class="count" aria-hidden="true">
+      <p class="year">2026</p>
+      <p class="number">87</p>
+      <p data-it="paesi">countries</p>
+      <div class="line"><i></i></div>
+    </div>
+    <p class="say one" data-it="Ogni paese si accende il giorno in cui arrivi.">Every country lights up the day you land.</p>
+    <div class="say then">
+      <p class="tags"><span class="tag soon-only" data-it="In arrivo con la 1.8">Coming in 1.8</span><span class="tag pro">Pro</span></p>
+      <p data-it="Timelapse ne fa un video in 3D, un volo dopo l'altro.">Timelapse turns it into a 3D film, one flight after another.</p>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="app" data-stack="cover">
+  <ol class="stage">
+    <li>
+      <div class="copy">
+        
+        <h2 data-it="Guarda fin dove sei arrivato.">See how far you've been.</h2>
+        <p data-it="Segna i paesi visitati, vissuti e sognati. I tuoi voli e i tragitti li collegano.">Mark the countries you've visited, lived in and dream of. Your flights and routes connect them.</p>
       </div>
-    </div>
-  </div>
-  <a class="scroll-cue mono" href="#journey" data-it="Scorri">Scroll</a>
-</section>
-
-<!-- Marquee ------------------------------------------------------------- -->
-<section class="marquee" aria-hidden="true">
-  <div class="mq-row" data-mq>
-    <span class="f">FCO</span><span class="sep">✈</span><span class="o">JFK</span><span class="sep">✈</span><span class="g">HND</span><span class="sep">✈</span><span class="o">CDG</span><span class="sep">✈</span><span class="f">LIS</span><span class="sep">✈</span><span class="o">CAI</span><span class="sep">✈</span><span class="g">SYD</span><span class="sep">✈</span><span class="o">GRU</span><span class="sep">✈</span><span class="f">MAD</span><span class="sep">✈</span><span class="o">OSL</span><span class="sep">✈</span>
-  </div>
-  <div class="mq-row rev" data-mq>
-    <span class="o" data-it="Visitati">Visited</span><span class="sep">✦</span><span class="f" data-it="Vissuti">Lived</span><span class="sep">✦</span><span class="g" data-it="Sognati">Dreamed of</span><span class="sep">✦</span><span class="o" data-it="Pianificati">Planned</span><span class="sep">✦</span><span class="f" data-it="Volati">Flown</span><span class="sep">✦</span><span class="g" data-it="Ricordati">Remembered</span><span class="sep">✦</span>
-  </div>
-</section>
-
-<!-- 01 Il viaggio -------------------------------------------------------- -->
-<section class="journey" id="journey" aria-labelledby="journey-title">
-  <div class="wrap section-head">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="01 — Il viaggio">01 — The journey</span></p>
-    <h2 class="display fit-box" id="journey-title" data-cap="190">
-      <span class="ln"><span class="fit" data-it="Prima, durante">Before, during</span></span>
-      <span class="ln"><span class="fit grad" data-it="e dopo.">and after.</span></span>
-    </h2>
-    <p class="lead section-lead" data-reveal="up" data-it="Dal primo volo che cerchi all’ultimo ricordo: TravelTo ti accompagna in ogni momento del viaggio.">From the first flight you search to the last memory: TravelTo comes along at every step of the trip.</p>
-  </div>
-
-  <div class="journey-pin" style="--stages:8">
-    <div class="journey-stage" data-stage="0">
-      <div class="jglow" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="jframe" aria-hidden="true"></div>
-      <div class="jisland" aria-hidden="true"></div>
-
-      <div class="fcards" aria-hidden="true">
-        <!-- Solo dati del profilo demo "Alex": il viaggio a Roma dell'agosto 2025. -->
-        <div class="fcard" data-s="0" data-depth="1.2" style="--x:66%;--y:27%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Lun 11 agosto">Mon, August 11</b><small data-it="5 tappe · 3,9 km">5 stops · 3.9 km</small></span></div>
-        <div class="fcard" data-s="0" data-depth="0.7" style="--x:72%;--y:55%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span><b data-it="09:30 · Colosseo">09:30 · Colosseum</b><small data-it="Prenotato">Booked</small></span></div>
-        <div class="fcard" data-s="0" data-depth="1.5" style="--x:39%;--y:74%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4 0 4-6 8-6s4-6 6-8"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/></svg></span><span><b data-it="10 min a piedi">10 min walk</b><small>690 m</small></span></div>
-        <!-- Viaggio di gruppo demo «Giappone con gli amici» (Alex, Mia, Leo, Sara). -->
-        <div class="fcard" data-s="1" data-depth="1.2" style="--x:66%;--y:27%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M15.5 14.2c2.9.2 5.5 2.6 5.5 5.8"/></svg></span><span><b data-it="Alex, Mia, Leo e Sara">Alex, Mia, Leo &amp; Sara</b><small data-it="4 amici · Giappone">4 friends · Japan</small></span></div>
-        <div class="fcard" data-s="1" data-depth="0.7" style="--x:72%;--y:56%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span><span><b data-it="Mia ha aggiunto JR Pass">Mia added JR Pass</b><small data-it="In tempo reale">Live for everyone</small></span></div>
-        <div class="fcard" data-s="1" data-depth="1.5" style="--x:39%;--y:73%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Sab 3 aprile">Sat, April 3</b><small data-it="5 tappe · Tokyo">5 stops · Tokyo</small></span></div>
-
-        <div class="fcard" data-s="2" data-depth="1.1" style="--x:67%;--y:29%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO → MAD</b><small data-it="A/R · 15–20 dic">Round trip · Dec 15–20</small></span></div>
-        <div class="fcard" data-s="2" data-depth="0.6" style="--x:72%;--y:58%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b data-it="da €81">from €81</b><small data-it="Il giorno più economico">Cheapest day this month</small></span></div>
-        <div class="fcard" data-s="2" data-depth="1.4" style="--x:38%;--y:25%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><b data-it="Date flessibili">Flexible dates</b><small data-it="Prezzi del mese">The month’s prices</small></span></div>
-
-        <!-- Oggetti CC0 ritagliati con Vision, come nell'app (videos/…/site-recapture/luggage). -->
-        <div class="fcard" data-s="3" data-depth="1.2" style="--x:66%;--y:26%;--mx:76%;--my:18%"><span class="fcard-ico fcard-pic"><img src="cut-headphones.webp" alt="" width="223" height="240" loading="lazy"></span><span><b data-it="Cuffie">Headphones</b><small data-it="Ritagliate dalla foto">Cut out from the photo</small></span></div>
-        <div class="fcard" data-s="3" data-depth="0.7" style="--x:72%;--y:56%;--mx:24%;--my:52%"><span class="fcard-ico fcard-pic"><img src="cut-tshirt.webp" alt="" width="194" height="240" loading="lazy"></span><span><b data-it="Magliette × 4">T-shirts × 4</b><small data-it="In valigia">Packed</small></span></div>
-        <div class="fcard" data-s="3" data-depth="1.5" style="--x:38%;--y:72%"><span class="fcard-ico fcard-pic"><img src="cut-camera.webp" alt="" width="240" height="149" loading="lazy"></span><span><b data-it="Macchina fotografica">Camera</b><small data-it="Zaino">Backpack</small></span></div>
-
-        <div class="fcard" data-s="4" data-depth="1.2" style="--x:65%;--y:25%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg></span><span><b>FCO ✈ JFK</b><small data-it="In orario">On time</small></span></div>
-        <div class="fcard" data-s="4" data-depth="0.7" style="--x:72%;--y:52%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="6" rx="3"/></svg></span><span><b>Dynamic Island</b><small data-it="In tempo reale">Live</small></span></div>
-        <div class="fcard" data-s="4" data-depth="1.5" style="--x:39%;--y:71%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6V3h6v3M9 18v3h6v-3"/></svg></span><span><b>Apple Watch</b><small data-it="Anche senza rete">Even offline</small></span></div>
-
-        <div class="fcard" data-s="5" data-depth="1.1" style="--x:67%;--y:28%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><b data-it="Obelisco Agonale">Agonalis Obelisk</b><small data-it="Attrazioni · 30 m">Attractions · 30 m</small></span></div>
-        <div class="fcard" data-s="5" data-depth="0.6" style="--x:71%;--y:60%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Cibo e bevande">Food &amp; drink</b><small data-it="Qui vicino">Nearby</small></span></div>
-        <div class="fcard" data-s="5" data-depth="1.4" style="--x:38%;--y:31%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span><b data-it="Aggiungi">Add to itinerary</b><small data-it="All’itinerario, con un tocco">In one tap</small></span></div>
-
-        <div class="fcard" data-s="6" data-depth="1.2" style="--x:66%;--y:26%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 14.5h2"/></svg></span><span><b>€673</b><small data-it="€44,87 al giorno">€44.87 a day</small></span></div>
-        <div class="fcard" data-s="6" data-depth="0.7" style="--x:72%;--y:55%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2.5 2-2.5 7 0 8v10"/></svg></span><span><b data-it="Gelato e caffè">Gelato and coffee</b><small data-it="Cibo e bevande · €14">Food &amp; drink · €14</small></span></div>
-        <div class="fcard" data-s="6" data-depth="1.5" style="--x:39%;--y:74%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-6 9 6v11z"/><path d="M9 20v-6h6v6"/></svg></span><span><b data-it="Alloggio">Stay</b><small>€420</small></span></div>
-
-        <div class="fcard" data-s="7" data-depth="1.1" style="--x:67%;--y:30%;--mx:76%;--my:18%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg></span><span><b data-it="Foto e note">Photos &amp; notes</b><small data-it="Per ogni paese">For every country</small></span></div>
-        <div class="fcard" data-s="7" data-depth="0.6" style="--x:71%;--y:57%;--mx:24%;--my:52%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg></span><span><b>Rewind</b><small data-it="Il tuo anno in viaggio">Your year in travel</small></span></div>
-        <div class="fcard" data-s="7" data-depth="1.4" style="--x:38%;--y:27%"><span class="fcard-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><span><b data-it="Italia · 5 città">Italy · 5 cities</b><small data-it="2 viaggi">2 trips</small></span></div>
+      <figure class="phone"><div class="screen"><img data-shot="map" src="../v2/en-map.webp" width="640" height="1391" loading="lazy" decoding="async" alt="The night map with the countries visited, the flight routes and the next trip" data-it="La mappa di notte con i paesi visitati, le rotte dei voli e il prossimo viaggio"><i></i></div></figure>
+    </li>
+    <li>
+      <div class="copy">
+        <p class="tags"><span class="tag soon-only" data-it="In arrivo con la 1.8">Coming in 1.8</span></p>
+        <h2 data-it="Ogni volo conta.">Every flight adds up.</h2>
+        <p data-it="Chilometri, aeroporti e ore in volo, su un globo con tutte le tue rotte.">Kilometres, airports and hours in the air, on a globe that shows every route.</p>
       </div>
-
-      <article class="stage" data-tr="frame">
-        <div class="stage-shot phone" data-cursor="Open" data-cursor-it="Apri" data-shot="itinerary"><img class="shot" src="en-itinerary.webp?v=4" width="720" height="1565" loading="lazy" alt="The itinerary of a day in Rome, with its stops on the map" data-it="L’itinerario di un giorno a Roma, con le tappe sulla mappa"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="01 · Pianifica">01 · Plan</span> <span class="tag tag-new" data-it="Novità">New</span></span></p>
-          <h3 class="h3"><span data-it="Ogni giorno, tappa per tappa.">Every day, stop by stop.</span></h3>
-          <p class="dim"><span data-it="Organizza il viaggio giorno per giorno, con le tappe e i percorsi a piedi sulla mappa.">Plan your trip day by day, with your stops and walking routes on the map.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="wipe">
-        <div class="stage-shot phone" data-shot="group-trip"><img class="shot" src="en-group-trip.webp?v=4" width="720" height="1565" loading="lazy" alt="A group trip to Japan with four friends and the day’s itinerary" data-it="Un viaggio di gruppo in Giappone con quattro amici e l’itinerario del giorno"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="02 · Insieme">02 · Together</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
-          <h3 class="h3"><span data-it="Il viaggio, organizzato insieme.">Plan the trip together.</span></h3>
-          <p class="dim"><span data-it="Invita gli amici: itinerario, cose utili e attività si aggiornano per tutti in tempo reale, con iCloud.">Invite your friends: the itinerary, useful info and activity update for everyone in real time, through iCloud.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="aperture">
-        <div class="stage-shot phone" data-shot="flight-search"><img class="shot" src="en-flight-search.webp?v=4" width="720" height="1565" loading="lazy" alt="Flight search from Rome to Madrid with the month’s prices" data-it="La ricerca voli da Roma a Madrid con i prezzi del mese"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="03 · Prenota">03 · Book</span> <span class="tag tag-new" data-it="Novità">New</span></span></p>
-          <h3 class="h3"><span data-it="Il volo giusto, al prezzo giusto.">The right flight, at the right fare.</span></h3>
-          <p class="dim"><span data-it="Confronta le tariffe con i prezzi del mese, solo andata o andata e ritorno, e prenota con i nostri partner.">Compare fares with the month’s prices, one way or round trip, and book with our partners.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="mask">
-        <div class="stage-shot phone" data-shot="luggage"><img class="shot" src="en-luggage.webp?v=4" width="720" height="1565" loading="lazy" alt="The luggage for Japan, with each item cut out from its photo" data-it="Il bagaglio per il Giappone, con ogni oggetto ritagliato dalla sua foto"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="04 · Prepara">04 · Pack</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
-          <h3 class="h3"><span data-it="La valigia, senza dimenticare niente.">Pack without forgetting a thing.</span></h3>
-          <p class="dim"><span data-it="Valigia, bagaglio a mano e zaino: scatti una foto e l’oggetto viene ritagliato dallo sfondo, sul tuo iPhone.">Suitcase, carry-on and backpack: snap a photo and the item is cut out from its background, right on your iPhone.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="curtain">
-        <div class="stage-shot phone no-island" data-shot="live-activity"><img class="shot" src="en-live-activity.webp?v=4" width="720" height="1565" loading="lazy" alt="Flight Live Activity on the Lock Screen and Dynamic Island" data-it="Live Activity del volo sulla schermata di blocco e nella Dynamic Island"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="05 · Vola">05 · Fly</span></span></p>
-          <h3 class="h3"><span data-it="Il tuo volo, in tempo reale.">Your flight, in real time.</span></h3>
-          <p class="dim"><span data-it="Sulla schermata di blocco, nella Dynamic Island e su Apple Watch, anche senza rete.">On the Lock Screen, in the Dynamic Island and on Apple Watch, even offline.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="shutter">
-        <div class="stage-shot phone" data-shot="around"><img class="shot" src="en-around.webp?v=4" width="720" height="1565" loading="lazy" alt="Around me: places near you on the map of Rome" data-it="Intorno a me: i posti vicini sulla mappa di Roma"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="06 · Esplora">06 · Explore</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
-          <h3 class="h3"><span data-it="Cosa c’è qui vicino?">What’s nearby?</span></h3>
-          <p class="dim"><span data-it="Attrazioni, ristoranti, locali e trasporti intorno a te, da aggiungere all’itinerario con un tocco.">Sights, restaurants, bars and transport around you, added to your itinerary in one tap.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="wipe">
-        <div class="stage-shot phone" data-shot="expenses"><img class="shot" src="en-expenses.webp?v=4" width="720" height="1565" loading="lazy" alt="Trip expenses with totals by category" data-it="Le spese del viaggio con i totali per categoria"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="07 · Spendi">07 · Spend</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></span></p>
-          <h3 class="h3"><span data-it="Ogni euro, sotto controllo.">Every expense, under control.</span></h3>
-          <p class="dim"><span data-it="Segna le spese di ogni viaggio, anche in valuta locale, con i totali per categoria e al giorno.">Log what you spend on every trip, in the local currency too, with totals by category and by day.</span></p>
-        </div>
-      </article>
-
-      <article class="stage" data-tr="mask">
-        <div class="stage-shot phone" data-shot="diary"><img class="shot" src="en-diary.webp?v=4" width="720" height="1565" loading="lazy" alt="The memory diary with country cards and photos" data-it="Il diario dei ricordi con le schede dei paesi e le foto"></div>
-        <div class="stage-copy">
-          <p class="stage-kicker mono"><span><span data-it="08 · Ricorda">08 · Remember</span></span></p>
-          <h3 class="h3"><span data-it="Ogni viaggio, nel tuo diario.">Every trip, in your diary.</span></h3>
-          <p class="dim"><span data-it="Foto, città e la sagoma di ogni paese in schede a tutto schermo o a griglia.">Photos, cities and the outline of every country in full-screen cards or a grid.</span></p>
-        </div>
-      </article>
-
-      <div class="jindex" aria-hidden="true"><span class="jindex-n"><span>01</span></span><div class="jindex-bar"><i></i></div><span class="mono">/ 08</span></div>
-      <div class="phases" role="group" aria-label="Trip phases" data-it-aria="Fasi del viaggio">
-        <span class="phases-pill" aria-hidden="true"></span>
-        <button class="phase is-on" type="button" data-to="0" data-it="Prima">Before</button>
-        <button class="phase" type="button" data-to="4" data-it="Durante">During</button>
-        <button class="phase" type="button" data-to="7" data-it="Dopo">After</button>
+      <figure class="phone"><div class="screen"><img data-shot="flights" src="../v2/en-flights.webp" width="640" height="1391" loading="lazy" decoding="async" alt="The Flights page: a globe with every route and the total distance" data-it="La pagina Voli: un globo con tutte le rotte e la distanza totale"></div></figure>
+    </li>
+    <li>
+      <div class="copy">
+        
+        <h2 data-it="Organizza giorno per giorno.">Plan it day by day.</h2>
+        <p data-it="Tappe, orari e prenotazioni in ordine. Con Pro, la mappa mostra il percorso a piedi.">Stops, times and bookings in order. With Pro, the map shows the walk between them.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- 02 Il tuo mondo -------------------------------------------------------- -->
-<section class="works" id="world" aria-labelledby="world-title">
-  <div class="works-pin">
-    <div class="works-sticky">
-      <div class="works-track">
-        <article class="work work-intro">
-          <p class="eyebrow"><span class="dash"></span><span data-it="02 — Il tuo mondo">02 — Your world</span></p>
-          <h2 class="display fit-box" id="world-title" data-cap="170">
-            <span class="ln"><span class="fit" data-it="Il tuo mondo,">Your world,</span></span>
-            <span class="ln"><span class="fit grad" data-it="a colpo d’occhio.">at a glance.</span></span>
-          </h2>
-          <p class="lead" data-it="Paesi, città, voli e numeri: tutto quello che hai visto, in una mappa che cresce con te.">Countries, cities, flights and numbers: everything you’ve seen, on a map that grows with you.</p>
-          <p class="mono" data-it="Scorri →">Keep scrolling →</p>
-        </article>
-        <article class="work" style="--off:0px">
-          <span class="work-n" aria-hidden="true">01</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="map"><img class="shot" src="en-map.webp?v=4" width="720" height="1565" loading="lazy" alt="The world map with the countries visited and the flight routes" data-it="La mappa del mondo con i paesi visitati e le rotte dei voli"></div>
-          <p class="mono" data-it="La tua mappa">Your map</p>
-          <h3 class="h3" data-it="Ogni posto dove sei stato.">Every place you’ve been.</h3>
-          <p class="dim" data-it="Paesi, città e voli: tutti i tuoi viaggi in un colpo d’occhio.">Countries, cities and flights: all your trips at a glance.</p>
-        </article>
-        <article class="work" style="--off:30px">
-          <span class="work-n" aria-hidden="true">02</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="assistant"><img class="shot" src="en-assistant.webp?v=4" width="720" height="1565" loading="lazy" alt="The travel assistant answering questions on flights and expenses" data-it="L’assistente di viaggio che risponde su voli e spese"></div>
-          <p class="mono"><span data-it="Assistente di viaggio">Travel assistant</span> <span class="tag tag-new" data-it="Novità">New</span></p>
-          <h3 class="h3" data-it="Chiedi tutto sui tuoi viaggi.">Ask anything about your trips.</h3>
-          <p class="dim" data-it="Voli, spese e paesi: risposte calcolate sul tuo iPhone, sugli iPhone con Apple Intelligence.">Flights, expenses and countries: answers worked out on your iPhone, on iPhones with Apple Intelligence.</p>
-        </article>
-        <article class="work" style="--off:-20px">
-          <span class="work-n" aria-hidden="true">03</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="passport-book"><img class="shot" src="en-passport-book.webp?v=4" width="720" height="1565" loading="lazy" alt="A page of the passport booklet with country stamps" data-it="Una pagina del passaporto con i timbri dei paesi"></div>
-          <p class="mono"><span data-it="Passaporto da sfogliare">Passport booklet</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></p>
-          <h3 class="h3" data-it="Un timbro per ogni paese.">A stamp for every country.</h3>
-          <p class="dim" data-it="Sfoglia il tuo passaporto: ogni paese visitato lascia il suo timbro, con il monumento più famoso.">Flip through your passport: every country you visit leaves its stamp, with its most famous landmark.</p>
-        </article>
-        <article class="work" style="--off:30px">
-          <span class="work-n" aria-hidden="true">04</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="medals"><img class="shot" src="en-medals.webp?v=4" width="720" height="1565" loading="lazy" alt="A 3D travel medal" data-it="Una medaglia di viaggio in 3D"></div>
-          <p class="mono"><span data-it="Medaglie 3D">3D medals</span> <span class="tag tag-new" data-it="Novità">New</span> <span class="tag">Pro</span></p>
-          <h3 class="h3" data-it="Ogni traguardo, una medaglia.">Every milestone, a medal.</h3>
-          <p class="dim" data-it="Paesi, continenti, voli e anni in viaggio: medaglie smaltate in 3D che si muovono con l’iPhone.">Countries, continents, flights and years on the road: 3D enamel medals that move with your iPhone.</p>
-        </article>
-        <article class="work" style="--off:0px">
-          <span class="work-n" aria-hidden="true">05</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="country"><img class="shot" src="en-country.webp?v=4" width="720" height="1565" loading="lazy" alt="Italy’s page with its cover photo, trips and flights" data-it="La scheda dell’Italia con la foto di copertina, i viaggi e i voli"></div>
-          <p class="mono"><span data-it="Scheda del paese">Country page</span> <span class="tag tag-new" data-it="Novità">New</span></p>
-          <h3 class="h3" data-it="Ogni paese, la sua copertina.">Every country, its own cover.</h3>
-          <p class="dim" data-it="Una foto per ogni paese, con i tuoi viaggi, i tuoi voli e i servizi per il viaggio: biglietti, eSIM, taxi e noleggio auto.">A photo for every country, with your trips, your flights and travel services: tickets, eSIMs, taxis and car rental.</p>
-        </article>
-        <article class="work" style="--off:30px">
-          <span class="work-n" aria-hidden="true">06</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="world"><img class="shot" src="en-world.webp?v=4" width="720" height="1565" loading="lazy" alt="The globe with the share of the world explored" data-it="Il globo con la percentuale di mondo visitata"></div>
-          <p class="mono" data-it="Il tuo progresso">Your progress</p>
-          <h3 class="h3" data-it="Quanto mondo hai visto?">How far have you been?</h3>
-          <p class="dim" data-it="Tocca un numero sulla mappa e scopri la tua percentuale di mondo.">Tap a number on the map and see how much of the world you’ve explored.</p>
-        </article>
-        <article class="work" style="--off:-14px">
-          <span class="work-n" aria-hidden="true">07</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="cities"><img class="shot" src="en-cities.webp?v=4" width="720" height="1565" loading="lazy" alt="A country with its cities, regions and photos" data-it="Un paese con le sue città, regioni e foto"></div>
-          <p class="mono" data-it="Paesi e città">Countries &amp; cities</p>
-          <h3 class="h3" data-it="Ogni città, ogni viaggio.">Every city, every trip.</h3>
-          <p class="dim" data-it="Aggiungi una città e la sua regione si segna da sola. Con le date di ogni viaggio.">Add a city and its region is ticked for you. With the dates of every trip.</p>
-        </article>
-        <article class="work" style="--off:30px">
-          <span class="work-n" aria-hidden="true">08</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="flights"><img class="shot" src="en-flights.webp?v=4" width="720" height="1565" loading="lazy" alt="The flights list with totals and routes" data-it="L’elenco dei voli con totali e tratte"></div>
-          <p class="mono" data-it="Voli">Flights</p>
-          <h3 class="h3" data-it="Ogni tuo volo, sempre con te.">Every flight, at a glance.</h3>
-          <p class="dim" data-it="Distanze, ore in volo e rotte sulla mappa. E i voli arrivano da soli, dalle email o dal Calendario.">Distances, hours in the air and routes on your map. And flights arrive on their own, from your emails or Calendar.</p>
-        </article>
-        <article class="work" style="--off:6px">
-          <span class="work-n" aria-hidden="true">09</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="stats"><img class="shot" src="en-stats.webp?v=4" width="720" height="1565" loading="lazy" alt="The travel stats" data-it="Le statistiche dei viaggi"></div>
-          <p class="mono" data-it="Statistiche">Stats</p>
-          <h3 class="h3" data-it="I numeri dei tuoi viaggi.">Your trips in numbers.</h3>
-          <p class="dim" data-it="Continenti, stati USA, giorni fuori casa, chilometri e ore in volo.">Continents, US states, days away, kilometres and hours in the air.</p>
-        </article>
-        <article class="work" style="--off:-20px">
-          <span class="work-n" aria-hidden="true">10</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="rewind-year"><img class="shot" src="en-rewind-year.webp?v=4" width="720" height="1565" loading="lazy" alt="Rewind: your year in travel" data-it="Rewind: il tuo anno in viaggio"></div>
-          <p class="mono">Rewind</p>
-          <h3 class="h3" data-it="Rivivi il tuo anno in viaggio.">Relive your year in travel.</h3>
-          <p class="dim" data-it="Paesi, chilometri in volo e ricordi di ogni anno, in una storia da condividere.">Countries, kilometres flown and memories of every year, in a story to share.</p>
-        </article>
-        <article class="work" style="--off:30px">
-          <span class="work-n" aria-hidden="true">11</span>
-          <div class="phone tilt" data-cursor="Open" data-cursor-it="Apri" data-shot="passport"><img class="shot" src="en-passport.webp?v=4" width="720" height="1565" loading="lazy" alt="The travel passport" data-it="Il passaporto di viaggio"></div>
-          <p class="mono" data-it="Passaporto">Passport</p>
-          <h3 class="h3" data-it="Il tuo passaporto di viaggio.">Your travel passport.</h3>
-          <p class="dim" data-it="Mappa, bandiere e numeri in una tessera pronta da condividere.">Map, flags and numbers on one card, ready to share.</p>
-        </article>
-        <article class="work" style="--off:0px">
-          <span class="work-n" aria-hidden="true">12</span>
-          <div class="phone tilt violet" data-cursor="Open" data-cursor-it="Apri" data-shot="friends"><img class="shot" src="en-friends.webp?v=4" width="720" height="1565" loading="lazy" alt="The comparison with a friend" data-it="Il confronto con un amico"></div>
-          <p class="mono" data-it="Amici">Friends</p>
-          <h3 class="h3" data-it="Sfida i tuoi amici.">Challenge your friends.</h3>
-          <p class="dim" data-it="Scambiatevi un codice e scoprite dove siete stati entrambi.">Swap a code and find out where you’ve both been.</p>
-        </article>
-        <article class="work work-end">
-          <p class="lead" data-it="E c’è molto altro.">And there’s much more.</p>
-          <a class="btn magnetic" href="#features" data-cursor="Go" data-cursor-it="Vai"><span data-it="Tutte le funzioni">All the features</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-        </article>
+      <figure class="phone"><div class="screen"><img data-shot="itinerary" src="../v2/en-itinerary.webp" width="640" height="1391" loading="lazy" decoding="async" alt="A day in Rome: the walking route on the map and the stops in order" data-it="Una giornata a Roma: il percorso a piedi sulla mappa e le tappe in ordine"><i></i></div></figure>
+    </li>
+    <li>
+      <div class="copy">
+        <p class="tags"><span class="tag pro">Pro</span></p>
+        <h2 data-it="Partite insieme.">Go together.</h2>
+        <p data-it="Un solo itinerario con i tuoi amici, aggiornato per tutti.">One itinerary shared with your friends, up to date for everyone.</p>
       </div>
-      <div class="wrap works-bar" aria-hidden="true"><span></span></div>
+      <figure class="phone"><div class="screen"><img data-shot="group" src="../v2/en-group.webp" width="640" height="1391" loading="lazy" decoding="async" alt="A group trip to Japan with four friends and the shared itinerary" data-it="Un viaggio di gruppo in Giappone con quattro amici e l'itinerario condiviso"><i></i></div></figure>
+    </li>
+  </ol>
+</section>
+
+<section class="rewind" id="rewind">
+  <div class="stage">
+    <div class="copy">
+      <p class="tags"><span class="tag soon-only" data-it="In arrivo con la 1.8">Coming in 1.8</span></p>
+      <h2 data-it="Il tuo anno, in Rewind.">Your year, in Rewind.</h2>
+      <p data-it="Paesi, città, distanza e il volo più lungo, una scheda alla volta. Condividi quelle che ti piacciono.">Countries, cities, distance and your longest flight, one card at a time. Share the ones you like.</p>
     </div>
+    <div class="cards"><img data-shot="rewind-1" src="../v2/en-rewind-1.webp" width="560" height="1218" loading="lazy" decoding="async" alt="Your year in travel" data-it="Il tuo anno in viaggio"><img data-shot="rewind-2" src="../v2/en-rewind-2.webp" width="560" height="1218" loading="lazy" decoding="async" alt="How much of the world you saw" data-it="Quanto mondo hai visto"><img data-shot="rewind-3" src="../v2/en-rewind-3.webp" width="560" height="1218" loading="lazy" decoding="async" alt="The country with the most days" data-it="Il paese dove sei stato di più"><img data-shot="rewind-4" src="../v2/en-rewind-4.webp" width="560" height="1218" loading="lazy" decoding="async" alt="Your year on the map" data-it="Il tuo anno sulla mappa"><img data-shot="rewind-5" src="../v2/en-rewind-5.webp" width="560" height="1218" loading="lazy" decoding="async" alt="Your cities" data-it="Le tue città"><img data-shot="rewind-6" src="../v2/en-rewind-6.webp" width="560" height="1218" loading="lazy" decoding="async" alt="How far you went" data-it="Quanta strada hai fatto"><img data-shot="rewind-7" src="../v2/en-rewind-7.webp" width="560" height="1218" loading="lazy" decoding="async" alt="Your flights" data-it="I tuoi voli"></div>
   </div>
 </section>
 
-<!-- 03 L'app ---------------------------------------------------------------- -->
-<section class="section about" id="about" aria-labelledby="about-title">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="03 — L’app">03 — The app</span></p>
-    <h2 class="display fit-box" id="about-title" data-cap="170">
-      <span class="ln"><span class="fit" data-it="Fatta per chi">Made for</span></span>
-      <span class="ln"><span class="fit grad" data-it="viaggia.">travelers.</span></span>
-    </h2>
-    <div class="about-grid" style="margin-top:clamp(40px,6vw,96px)">
-      <div data-reveal="scale">
-        <div class="portrait tilt" data-cursor="TravelTo"><img src="icon-large.webp" width="840" height="840" loading="lazy" alt="The TravelTo app icon" data-it="L’icona dell’app TravelTo"></div>
-        <p class="mono portrait-cap" data-it="TravelTo · iPhone · iOS 27">TravelTo · iPhone · iOS 27</p>
+<section class="steps flip" id="keep">
+  <ol class="stage">
+    <li>
+      <div class="copy">
+        <h2 data-it="I ricordi, paese per paese.">Your memories, country by country.</h2>
+        <p data-it="Il Diario dei ricordi mette insieme le tue foto, le città e le date di ogni viaggio.">Memory Diary brings together the photos, cities and dates of every trip.</p>
       </div>
-      <div>
-        <p class="lead about-text" data-reveal="up" data-it-html="Un diario per chi <em>colleziona posti</em>, non punti. Ogni paese, città e volo su una mappa che sai leggere davvero.">A diary for people who <em>collect places</em>, not points. Every country, city and flight on one map you can actually read.</p>
-        <div class="stats">
-          <div class="stat" data-reveal="up"><span class="stat-n" data-count="6">6</span><span class="stat-l mono" data-it="Lingue">Languages</span></div>
-          <div class="stat" data-reveal="up" style="--d:.08s"><span class="stat-n" data-count="50">50</span><span class="stat-l mono" data-it="Stati USA">US states</span></div>
-          <div class="stat" data-reveal="up" style="--d:.16s"><span class="stat-n" data-count="100" data-suffix="%">100%</span><span class="stat-l mono" data-it="Voli analizzati sul tuo iPhone">Flight analysis on your iPhone</span></div>
-          <div class="stat" data-reveal="up" style="--d:.24s"><span class="stat-n">0</span><span class="stat-l mono" data-it="Account e pubblicità">Accounts and ads</span></div>
-        </div>
+      <figure class="object diary"><img data-shot="diary-1" src="../v2/en-diary-1.webp" width="720" height="1090" loading="lazy" decoding="async" alt="The page of Japan in the Memory Diary, with its photo, cities and days" data-it="La pagina del Giappone nel Diario dei ricordi, con foto, città e giorni"><img data-shot="diary-2" src="../v2/en-diary-2.webp" width="720" height="1090" loading="lazy" decoding="async" alt="" data-it=""><img data-shot="diary-3" src="../v2/en-diary-3.webp" width="720" height="1090" loading="lazy" decoding="async" alt="" data-it=""><img data-shot="diary-4" src="../v2/en-diary-4.webp" width="720" height="1090" loading="lazy" decoding="async" alt="" data-it=""></figure>
+    </li>
+    <li>
+      <div class="copy">
+        <p class="tags"><span class="tag pro">Pro</span></p>
+        <h2 data-it="Un timbro per ogni paese.">A stamp for every country.</h2>
+        <p data-it="Sfoglia un passaporto tutto tuo. Ogni timbro mostra il monumento più famoso del paese.">Leaf through a passport of your own. Each stamp shows the country's most famous landmark.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- 04 Schermate ------------------------------------------------------------- -->
-<section class="section gallery" id="gallery" aria-labelledby="gallery-title">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="04 — Schermate">04 — Screens</span></p>
-    <h2 class="display fit-box" id="gallery-title" data-cap="170">
-      <span class="ln"><span class="fit" data-it="Guarda">Take a</span></span>
-      <span class="ln"><span class="fit grad" data-it="dentro.">look inside.</span></span>
-    </h2>
-    <div class="gallery-bar" style="margin-top:clamp(28px,4vw,56px)">
-      <div class="gallery-tabs" role="tablist" aria-label="Gallery view" data-it-aria="Vista della galleria">
-        <button class="chip" type="button" role="tab" aria-selected="true" aria-controls="ring-view" id="tab-ring" data-it="Anello">Ring</button>
-        <button class="chip" type="button" role="tab" aria-selected="false" aria-controls="table-view" id="tab-table" data-it="Tavolo">Light table</button>
+      <figure class="object passport"><canvas data-sheet="passport" data-count="40" data-cols="8" width="420" height="604" role="img" aria-label="A passport that opens and turns its pages, with a stamp for every country" data-it-aria="Un passaporto che si apre e gira le pagine, con un timbro per ogni paese"></canvas></figure>
+    </li>
+    <li>
+      <div class="copy">
+        <p class="tags"><span class="tag pro">Pro</span></p>
+        <h2 data-it="Vai lontano, vinci una medaglia.">Go far, win a medal.</h2>
+        <p data-it="Paesi, continenti, voli, anni in viaggio. Ogni traguardo ha la sua medaglia in 3D.">Countries, continents, flights, years on the road. Each milestone has a medal in 3D.</p>
       </div>
-      <p class="mono" data-it="Trascina · Tocca per aprire">Drag · Tap to open</p>
-    </div>
-    <div id="ring-view" role="tabpanel" aria-labelledby="tab-ring">
-      <div class="ring-stage" data-cursor="Drag" data-cursor-it="Trascina"><div class="ring"></div></div>
-    </div>
-    <div id="table-view" role="tabpanel" aria-labelledby="tab-table" hidden>
-      <div class="lighttable"></div>
-    </div>
-  </div>
-</section>
-
-<!-- Banda citazione ----------------------------------------------------------- -->
-<section class="quote" aria-label="Privacy">
-  <div class="wrap">
-    <p class="display fit-box quote-text" data-cap="200">
-      <span class="ln"><span class="fit" data-it="I tuoi viaggi">Your trips</span></span>
-      <span class="ln"><span class="fit" data-it-html="restano <em>sul tuo iPhone.</em>">stay <em>on your iPhone.</em></span></span>
-    </p>
-    <p class="mono quote-sub" data-it="Niente account · Niente pubblicità · Esporti quando vuoi">No account · No ads · Export anytime</p>
-  </div>
-</section>
-
-<!-- 05 Tutte le funzioni ----------------------------------------------------- -->
-<section class="section services" id="features" aria-labelledby="features-title">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="05 — Tutte le funzioni">05 — Everything inside</span></p>
-    <h2 class="display fit-box" id="features-title" data-cap="170">
-      <span class="ln"><span class="fit" data-it="Tutto quello">Everything</span></span>
-      <span class="ln"><span class="fit grad" data-it="che c’è dentro.">inside.</span></span>
-    </h2>
-    <ul class="rows">
-      <li data-reveal="up"><button class="row" type="button" data-shot="import-flights" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">01</span><span class="row-t"><span data-it="Voli automatici">Automatic flights</span><span class="tag">Pro</span></span><span class="row-d" data-it="Dal Calendario iOS o inoltrando le email di conferma, analizzati sul tuo iPhone.">From iOS Calendar or by forwarding confirmation emails, analyzed on your iPhone.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="photo-scan" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">02</span><span class="row-t"><span data-it="Luoghi dalle foto">Places from photos</span><span class="tag">Pro</span></span><span class="row-d" data-it="TravelTo legge dove hai scattato le foto, sul tuo iPhone, e trova paesi, città e quartieri.">TravelTo reads where your photos were taken, on your iPhone, and finds countries, cities and neighborhoods.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="photo-places" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">03</span><span class="row-t"><span data-it="Città e quartieri">Cities &amp; neighborhoods</span><span class="tag">Pro</span></span><span class="row-d" data-it="Controlli la lista con le foto e aggiungi alla mappa solo i posti dove sei stato.">Check the list with its photos and add only the places you’ve been to.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="itinerary" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">04</span><span class="row-t"><span data-it="Itinerario">Itinerary</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Giorno per giorno, con tappe, orari e percorsi a piedi. La mappa dell’itinerario è inclusa in Pro.">Day by day, with stops, times and walking routes. The itinerary map comes with Pro.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="around" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">05</span><span class="row-t"><span data-it="Intorno a me">Around me</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Attrazioni, ristoranti, locali e trasporti intorno a te, da aggiungere all’itinerario con un tocco.">Sights, restaurants, bars and transport around you, added to your itinerary in one tap.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="expenses" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">06</span><span class="row-t"><span data-it="Spese di viaggio">Trip expenses</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Totali per categoria, media al giorno e cambio valuta automatico.">Totals by category, a daily average and automatic currency conversion.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="flight-search" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">07</span><span class="row-t"><span data-it="Cerca voli">Flight search</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Confronta le tariffe con i prezzi del mese e prenota con i nostri partner.">Compare fares with the month’s prices and book with our partners.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="live-activity" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">08</span><span class="row-t"><span>Live Activity</span></span><span class="row-d" data-it="Schermata di blocco, Dynamic Island e Apple Watch, anche senza rete.">Lock Screen, Dynamic Island and Apple Watch, even offline.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="memories" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">09</span><span class="row-t"><span data-it="Foto e note">Photos &amp; notes</span></span><span class="row-d" data-it="Le tue foto e i tuoi appunti per ogni paese, sempre a portata di mano.">Your photos and notes for every country, always at hand.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="widgets" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">10</span><span class="row-t"><span data-it="Widget">Widgets</span></span><span class="row-d" data-it="Il conto alla rovescia del prossimo volo, la tua mappa e quanto mondo hai visto, nella Home e nella schermata di blocco.">Your next flight’s countdown, your map and your share of the world, on the Home Screen and the Lock Screen.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><div class="row" data-ph="iCloud Drive"><span class="row-n mono">11</span><span class="row-t"><span data-it="Backup su iCloud">iCloud backup</span><span class="tag">Pro</span></span><span class="row-d" data-it="Ogni profilo si salva da solo su iCloud Drive. Su un nuovo iPhone lo apri da Profilo › Importa da un backup.">Every profile is saved to iCloud Drive on its own. On a new iPhone, open it from Profile › Import from a backup.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="map" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">12</span><span class="row-t"><span data-it="Visitati, vissuti, sognati">Visited, lived, dreamed of</span></span><span class="row-d" data-it="I paesi visitati, quelli dove hai vissuto e quelli che sogni, ognuno col suo colore. Più i 50 stati USA.">Countries you’ve visited, lived in and dream of, each in its own color. Plus all 50 US states.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><div class="row" data-ph="6 lingue · 6 languages"><span class="row-n mono">13</span><span class="row-t"><span data-it="Profili e 6 lingue">Profiles &amp; 6 languages</span></span><span class="row-d" data-it="Più profili sullo stesso iPhone, in italiano, inglese, francese, spagnolo, tedesco e portoghese.">Multiple profiles on one iPhone, in English, Italian, French, Spanish, German and Portuguese.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="assistant" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">14</span><span class="row-t"><span data-it="Assistente di viaggio">Travel assistant</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Chiedi dei tuoi voli, delle spese e dei paesi: risposte calcolate sul tuo iPhone con Apple Intelligence, sugli iPhone che lo supportano.">Ask about your flights, expenses and countries: answers worked out on your iPhone with Apple Intelligence, on the iPhones that support it.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="passport-book" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">15</span><span class="row-t"><span data-it="Passaporto da sfogliare">Passport booklet</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Un vero libretto con pagine di carta: ogni paese visitato lascia un timbro con il suo monumento più famoso.">A real booklet with paper pages: every country you visit leaves a stamp with its most famous landmark.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="medals" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">16</span><span class="row-t"><span data-it="Medaglie 3D">3D medals</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Medaglie smaltate per paesi, continenti, voli e anni in viaggio, che girano e prendono la luce quando inclini l’iPhone.">Enamel medals for countries, continents, flights and years on the road, that turn and catch the light as you tilt your iPhone.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="group-trip" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">17</span><span class="row-t"><span data-it="Viaggi di gruppo">Group trips</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Un itinerario condiviso con gli amici, con cose utili e attività, aggiornato in tempo reale con iCloud. Serve TravelTo Pro a ogni partecipante.">One itinerary shared with your friends, with useful info and activity, updated in real time through iCloud. Every member needs TravelTo Pro.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><button class="row" type="button" data-shot="luggage" data-cursor="Open" data-cursor-it="Apri"><span class="row-n mono">18</span><span class="row-t"><span data-it="Valigia">Luggage</span><span class="tag tag-new" data-it="Novità">New</span><span class="tag">Pro</span></span><span class="row-d" data-it="Liste per valigia, bagaglio a mano e zaino, con la data di partenza e gli oggetti ritagliati dalle foto sul tuo iPhone.">Lists for your suitcase, carry-on and backpack, with the departure date and items cut out from your photos on your iPhone.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></li>
-      <li data-reveal="up"><div class="row" data-ph="Info"><span class="row-n mono">19</span><span class="row-t"><span data-it="Info sul paese">Country info</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="Ora locale, meteo, convertitore di valuta e cose da sapere: mance, prese, guida e numeri di emergenza.">Local time, weather, a currency converter and things to know: tipping, plugs, driving side and emergency numbers.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
-      <li data-reveal="up"><div class="row" data-ph="iPad"><span class="row-n mono">20</span><span class="row-t"><span data-it="Anche su iPad">On iPad too</span><span class="tag tag-new" data-it="Novità">New</span></span><span class="row-d" data-it="TravelTo funziona anche su iPad. Con lo stesso Apple ID, TravelTo Pro vale su iPhone e iPad.">TravelTo runs on iPad too. With the same Apple ID, TravelTo Pro works on both iPhone and iPad.</span><span class="row-a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></li>
-    </ul>
-  </div>
-</section>
-
-<!-- 06 Fatta per iPhone -------------------------------------------------------- -->
-<section class="section with" id="iphone" aria-labelledby="iphone-title">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="06 — Fatta per iPhone e iPad">06 — Made for iPhone &amp; iPad</span></p>
-    <h2 class="display fit-box" id="iphone-title" data-cap="170">
-      <span class="ln"><span class="fit" data-it="Dove serve,">Right where</span></span>
-      <span class="ln"><span class="fit grad" data-it="quando serve.">you need it.</span></span>
-    </h2>
-    <div class="with-grid">
-      <div class="tile" data-reveal="scale"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="6" rx="3"/></svg><span>Dynamic Island</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.05s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-it="Schermata di blocco">Lock Screen</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.1s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3.5"/><path d="M9 6V3h6v3M9 18v3h6v-3"/></svg><span>Apple Watch</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.15s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/></svg><span data-it="Widget">Widgets</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.2s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-it="Calendario iOS">iOS Calendar</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.25s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg><span data-it="Foto">Photos</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.3s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg><span>iCloud Drive</span></div>
-      <div class="tile" data-reveal="scale" style="--d:.35s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span data-it="Mappe di Apple">Apple Maps</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 07 Assistenza -------------------------------------------------------------- -->
-<section class="section contact" id="support" aria-labelledby="support-title">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal="up"><span class="dash"></span><span data-it="07 — Assistenza">07 — Support</span></p>
-    <h2 class="display fit-box" id="support-title" data-cap="200">
-      <span class="ln"><span class="fit" data-it="Scrivici,">Write to us,</span></span>
-      <span class="ln"><span class="fit grad" data-it="ti rispondiamo.">we answer.</span></span>
-    </h2>
-    <div class="contact-grid">
-      <form class="form" id="contact-form" novalidate data-reveal="up">
-        <div>
-          <span class="form-label mono" id="topic-label" data-it="Argomento">Topic</span>
-          <div class="topics" role="group" aria-labelledby="topic-label">
-            <button class="chip" type="button" aria-pressed="true" data-topic="Question" data-topic-it="Domanda" data-it="Domanda">Question</button>
-            <button class="chip" type="button" aria-pressed="false" data-topic="Problem" data-topic-it="Problema" data-it="Problema">Problem</button>
-            <button class="chip" type="button" aria-pressed="false" data-topic="Flight import" data-topic-it="Importazione voli" data-it="Importazione voli">Flight import</button>
-            <button class="chip" type="button" aria-pressed="false" data-topic="Idea" data-topic-it="Idea">Idea</button>
-          </div>
-        </div>
-        <div>
-          <label class="form-label mono" for="message" data-it="Messaggio">Message</label>
-          <textarea class="field" id="message" name="message" rows="5" placeholder="Tell us what happened…" data-it-ph="Raccontaci cosa è successo…"></textarea>
-          <p class="form-error" id="form-error" role="alert" hidden data-it="Scrivi qualche parola prima di inviare.">Write a few words before sending.</p>
-        </div>
-        <div style="display:grid;gap:16px;justify-items:start">
-          <button class="btn btn-primary btn-lg magnetic" type="submit" data-cursor="Send" data-cursor-it="Invia"><span data-it="Invia email">Send email</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="form-note" data-it-html="Si apre la tua app di posta, verso <a href=&quot;mailto:traveltoapp1@gmail.com&quot;>traveltoapp1@gmail.com</a>. Se un volo importato è sbagliato o manca, allega uno screenshot della conferma (puoi coprire nome e codici di prenotazione).">Opens your email app, addressed to <a href="mailto:traveltoapp1@gmail.com">traveltoapp1@gmail.com</a>. If an imported flight is wrong or missing, attach a screenshot of the confirmation (you can cover your name and booking codes).</p>
-        </div>
-      </form>
-
-      <div data-reveal="up" style="--d:.1s">
-        <div class="faq">
-          <details>
-            <summary data-it="Cosa include TravelTo Pro?">What is included in TravelTo Pro?</summary>
-            <p data-it="TravelTo Pro sblocca i voli automatici (dal Calendario iOS e inoltrando le email), i luoghi dalle foto, la mappa dell’itinerario con Intorno a me, le spese di viaggio e il backup automatico su iCloud Drive. Tutto il resto è gratis: mappa del mondo, diario dei ricordi, statistiche, voli, ricerca voli, Live Activity, Rewind, passaporto e confronto con gli amici. Puoi abbonarti al mese o all’anno, oppure acquistarlo a vita.">TravelTo Pro unlocks automatic flights (from iOS Calendar and by forwarding emails), places from your photos, the itinerary map with Around me, trip expenses and automatic iCloud Drive backup. Everything else is free: world map, memory diary, stats, flights, flight search, Live Activities, Rewind, passport and friend comparison. Subscribe monthly or yearly, or buy it once for life.</p>
-          </details>
-          <details>
-            <summary data-it="Le mie foto escono dall’iPhone?">Do my photos leave my iPhone?</summary>
-            <p data-it="No. TravelTo legge solo la posizione GPS delle foto, direttamente sul tuo iPhone, per riconoscere paesi, città e quartieri. Controlli la lista prima di aggiungere qualcosa alla mappa.">No. TravelTo reads only the GPS location of your photos, right on your iPhone, to recognize countries, cities and neighborhoods. You review the list before anything is added to your map.</p>
-          </details>
-          <details>
-            <summary data-it="Da dove arrivano i prezzi dei voli?">Where do flight prices come from?</summary>
-            <p data-it="Da Travelpayouts e dai suoi partner. TravelTo invia solo aeroporti, date e tipo di viaggio; la prenotazione avviene sul sito del partner e TravelTo può ricevere una commissione.">From Travelpayouts and its partners. TravelTo sends only the airports, dates and trip type; you book on the partner’s site, and TravelTo may earn a commission.</p>
-          </details>
-          <details>
-            <summary data-it="Come ripristino TravelTo Pro su un altro iPhone?">How do I restore TravelTo Pro on another iPhone?</summary>
-            <p data-it="Apri Profilo › Passa a TravelTo Pro e tocca Ripristina acquisti con lo stesso ID Apple.">Open Profile › Get TravelTo Pro and tap Restore purchases with the same Apple ID.</p>
-          </details>
-          <details>
-            <summary data-it="Come gestisco o disdico l’abbonamento?">How do I manage or cancel a subscription?</summary>
-            <p data-it="Gli abbonamenti li gestisce Apple: apri Impostazioni › il tuo nome › Abbonamenti › TravelTo.">Subscriptions are managed by Apple: open Settings › your name › Subscriptions › TravelTo.</p>
-          </details>
-          <details>
-            <summary data-it="Come cancello i miei dati?">How do I delete my data?</summary>
-            <p data-it="I tuoi dati restano sul tuo iPhone (e nel tuo iCloud Drive se attivi il backup). Puoi eliminare i voli dall’elenco dei voli, togliere un paese dalla sua scheda o eliminare l’app per cancellare tutto.">Your data stays on your iPhone (and in your own iCloud Drive if backup is on). You can delete flights from the Flights list, remove a country from its card, or delete the app to erase everything.</p>
-          </details>
-        </div>
-        <p class="privacy-line" data-it-html="Tutti i dettagli su dati e sicurezza sono nell’<a href=&quot;/privacy/&quot;>Informativa sulla privacy</a>.">Full details on data and security are in the <a href="/privacy/en.html">Privacy Policy</a>.</p>
+      <figure class="object medal"><canvas data-sheet="medal" data-count="24" data-cols="6" width="420" height="560" role="img" aria-label="A gold enamel medal, Around the world, turning on its ribbon" data-it-aria="Una medaglia d'oro smaltata, Giro del mondo, che ruota sul nastro"></canvas></figure>
+    </li>
+    <li>
+      <div class="copy">
+        <p class="tags"><span class="tag soon-only" data-it="In arrivo con la 1.8">Coming in 1.8</span></p>
+        <h2 data-it="Il tuo mondo, su una tua foto.">Your world, on your photo.</h2>
+        <p data-it="Scegli una foto, mettici sopra la tua mappa e condividila. Le prime tre sono gratis.">Pick a photo, lay your map over it and share it. The first three are free.</p>
+        <p class="styles" aria-hidden="true"><span data-it="Classica">Classic</span><span data-it="Finestra">Window</span><span data-it="Neon">Neon</span><span data-it="Globo">Globe</span><span data-it="Bandiere">Flags</span></p>
       </div>
+      <figure class="object photos"><img data-shot="photo-1" src="../v2/en-photo-1.webp" width="640" height="852" loading="lazy" decoding="async" alt="The countries visited, laid over a photo of a fjord" data-it="I paesi visitati, sopra la foto di un fiordo"><img data-shot="photo-2" src="../v2/en-photo-2.webp" width="640" height="852" loading="lazy" decoding="async" alt=""><img data-shot="photo-3" src="../v2/en-photo-3.webp" width="640" height="852" loading="lazy" decoding="async" alt=""><img data-shot="photo-4" src="../v2/en-photo-4.webp" width="640" height="852" loading="lazy" decoding="async" alt=""><img data-shot="photo-5" src="../v2/en-photo-5.webp" width="640" height="852" loading="lazy" decoding="async" alt=""></figure>
+    </li>
+  </ol>
+</section>
+
+<section class="plain" id="more">
+  <h2 data-it="E il resto del viaggio.">And the rest of the trip.</h2>
+  <ul class="list">
+    <li><h3><span data-it="Live Activity">Live Activities</span></h3><p data-it="Il volo in tempo reale sulla schermata di blocco, nella Dynamic Island e su Apple Watch.">Your flight in real time on the Lock Screen, in the Dynamic Island and on Apple Watch.</p></li>
+    <li><h3><span data-it="Importazione automatica">Automatic import</span> <span class="tag pro">Pro</span></h3><p data-it="Trova i viaggi passati nelle tue foto, nel calendario e nelle email che inoltri.">Finds past trips in your photos, your calendar and the emails you forward.</p></li>
+    <li><h3><span data-it="Info sul paese">Country info</span></h3><p data-it="Ora locale, meteo, valuta, prese, mance e numeri di emergenza.">Local time, weather, currency, plugs, tipping and emergency numbers.</p></li>
+    <li><h3><span data-it="Valigia">Suitcase</span> <span class="tag pro">Pro</span></h3><p data-it="La lista delle cose da portare per ogni itinerario, borsa per borsa.">A packing list for every itinerary, bag by bag.</p></li>
+    <li><h3><span data-it="Widget">Widgets</span></h3><p data-it="I tuoi paesi e il prossimo volo sulla schermata Home.">Your countries and your next flight on the Home Screen.</p></li>
+    <li><h3><span data-it="Spese di viaggio">Trip expenses</span> <span class="tag pro">Pro</span></h3><p data-it="Divise per categoria e convertite da sole.">Sorted by category and converted for you.</p></li>
+    <li><h3><span data-it="Assistente di viaggio">Travel assistant</span></h3><p data-it="Chiedi dei tuoi viaggi. Le risposte sono calcolate sul tuo iPhone con Apple Intelligence.">Ask about your own trips. The answers are worked out on your iPhone with Apple Intelligence.</p></li>
+    <li><h3><span data-it="Intorno a me">Around me</span> <span class="tag pro">Pro</span></h3><p data-it="Attrazioni, locali e trasporti vicino a ogni tappa.">Sights, food and transport near each stop.</p></li>
+    <li><h3><span data-it="Ricerca voli">Flight search</span></h3><p data-it="Confronta le tariffe con i prezzi del mese.">Compare fares with the month's prices.</p></li>
+    <li><h3><span data-it="Amici">Friends</span></h3><p data-it="Scambiatevi un codice e confrontate le mappe.">Swap a code and compare your maps.</p></li>
+  </ul>
+</section>
+
+<section class="plain quiet" id="privacy">
+  <h2 data-it="I tuoi viaggi restano tuoi.">Your trips stay with you.</h2>
+  <p class="big" data-it="Nessun account, nessuna pubblicità, nessun tracciamento. Quello che scrivi resta sul tuo iPhone.">No account, no ads, no tracking. What you write stays on your iPhone.</p>
+  <p><a class="more" href="/privacy/en.html" data-it-href="/privacy/" data-it="Leggi la Privacy Policy">Read the Privacy Policy</a></p>
+</section>
+
+<section class="plain" id="pro">
+  <h2 data-it="Gratis. Pro se vuoi di più.">Free to use. Pro if you want more.</h2>
+  <div class="two">
+    <div>
+      <h3 data-it="Gratis">Free</h3>
+      <p data-it="Mappa del mondo, voli e Live Activity, itinerari, diario, info sui paesi, statistiche, Rewind, domande all'assistente, card passaporto, amici, widget.">World map, flights and Live Activities, itineraries, diary, country info, stats, Rewind, questions to the assistant, passport card, friends, widgets.</p>
+    </div>
+    <div>
+      <h3 class="grad">Pro</h3>
+      <p data-it="Importazione automatica, viaggi di gruppo, valigia, mappa dell'itinerario e Intorno a me, spese, itinerari fatti per te, Timelapse, passaporto da sfogliare, medaglie 3D, backup automatico su iCloud.">Automatic import, group trips, suitcase, the itinerary map and Around me, expenses, itineraries planned for you, Timelapse, passport booklet, 3D medals, automatic iCloud backup.</p>
+      <p class="note" data-it="Mensile, annuale o una volta per sempre.">Monthly, yearly or once for life.</p>
+      <p class="soon-only" data-it="Timelapse arriva con la versione 1.8.">Timelapse arrives with version 1.8.</p>
     </div>
   </div>
 </section>
 
+<section class="plain" id="faq">
+  <h2 data-it="Domande">Questions</h2>
+    <details><summary data-it="TravelTo è gratis?">Is TravelTo free?</summary><p data-it="Sì. Mappa, voli, itinerari, diario, statistiche e Rewind sono gratis. TravelTo Pro è facoltativo: mensile, annuale o pagato una volta sola.">Yes. The map, flights, itineraries, diary, stats and Rewind are free. TravelTo Pro is optional: monthly, yearly or paid once.</p></details>
+    <details><summary data-it="Serve un account?">Do I need an account?</summary><p data-it="No. Apri l'app e inizi. Solo i viaggi di gruppo passano da iCloud, per condividere il viaggio con gli amici.">No. You open the app and start. Only group trips go through iCloud, to share the trip with your friends.</p></details>
+    <details><summary data-it="Funziona senza Internet?">Does it work offline?</summary><p data-it="I tuoi viaggi sono sull'iPhone, quindi li apri ovunque. Meteo, tariffe e Mappe di Apple hanno bisogno della rete.">Your trips are on your iPhone, so you can open them anywhere. Weather, fares and Apple Maps need a connection.</p></details>
+    <details><summary data-it="Come trova i viaggi passati?">How does it find my past trips?</summary><p data-it="Con Pro legge dove hai scattato le foto e i voli nel calendario, sul tuo iPhone. Controlli tu l'elenco prima che venga aggiunto qualcosa.">With Pro, it reads where your photos were taken and the flights in your calendar, on your iPhone. You check the list before anything is added.</p></details>
+    <details><summary data-it="Quali dispositivi servono?">Which devices does it need?</summary><p data-it="Un iPhone o iPad con iOS 27 o iPadOS 27. L'assistente di viaggio richiede anche Apple Intelligence.">An iPhone or iPad with iOS 27 or iPadOS 27. The travel assistant also needs Apple Intelligence.</p></details>
+</section>
+
+<section class="end">
+  <img src="icon-large.webp" width="112" height="112" loading="lazy" alt="">
+  <h2 data-it="Prossima meta?">Where to next?</h2>
+  <a class="badge" href="https://apps.apple.com/app/travelto/id6825086985"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" data-it-src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/it-it" width="168" height="56" alt="Download on the App Store" data-it="Scarica su App Store"></a>
+</section>
 </main>
 
-<!-- Footer ---------------------------------------------------------------------- -->
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <p class="display fit-box footer-name" aria-label="TravelTo"><span class="ln"><span class="fit grad">TravelTo</span></span></p>
-    <div class="footer-cols">
-      <div>
-        <p class="footer-tag" data-it="Tutti i tuoi viaggi, su una mappa. Gratis per iPhone e iPad.">All your trips, on one map. Free for iPhone and iPad.</p>
-        <div style="margin-top:24px"><a class="btn btn-primary magnetic" href="https://apps.apple.com/app/travelto/id6825086985" data-cursor="Get" data-cursor-it="Scarica"><span data-it="Scarica su App Store">Download on the App Store</span></a></div>
-      </div>
-      <div>
-        <h3 class="mono">App</h3>
-        <ul>
-          <li><a class="roll" href="/en/" data-it-href="/"><span data-it="Assistenza">Support</span></a></li>
-          <li><a class="roll" href="/privacy/en.html" data-it-href="/privacy/"><span>Privacy Policy</span></a></li>
-          <li><a class="roll" href="/termini/en.html" data-it-href="/termini/"><span data-it="Termini">Terms</span></a></li>
-          <li><a class="roll" href="/credits/"><span data-it="Crediti foto">Photo credits</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="mono">Social</h3>
-        <ul>
-          <li><a class="roll" href="https://www.instagram.com/traveltoapp_/"><span>Instagram</span></a></li>
-          <li><a class="roll" href="https://www.threads.com/@traveltoapp_"><span>Threads</span></a></li>
-          <li><a class="roll" href="https://www.tiktok.com/@traveltoapp"><span>TikTok</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="mono" data-it="Contatti">Contact</h3>
-        <ul><li><a class="roll" href="mailto:traveltoapp1@gmail.com"><span>traveltoapp1@gmail.com</span></a></li></ul>
-      </div>
-    </div>
-    <div class="footer-small">
-      <p data-it="Foto di esempio nelle schermate: Wikimedia Commons, CC BY — G. Vellut, T. Matsuyama, Ben &amp; Gab, J.-P. Dalbéra, A. Schaffer, J. Douglas, G. Baviere, acediscovery, G. Galeotti, G. Milo, N. Barbieri, G. Piolle, …trialsanderrors. Foto di copertina: Diliff (Colosseo), CC BY-SA 2.5; Txllxt TxllxT (Sagrada Família), CC BY-SA 4.0.">Sample photos in the screenshots: Wikimedia Commons, CC BY — G. Vellut, T. Matsuyama, Ben &amp; Gab, J.-P. Dalbéra, A. Schaffer, J. Douglas, G. Baviere, acediscovery, G. Galeotti, G. Milo, N. Barbieri, G. Piolle, …trialsanderrors. Cover photos: Diliff (Colosseum), CC BY-SA 2.5; Txllxt TxllxT (Sagrada Família), CC BY-SA 4.0.</p>
-      <p data-it="Apple, il logo Apple, iPhone e Apple Watch sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi. App Store è un marchio di servizio di Apple Inc.">Apple, the Apple logo, iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
-      <p data-it="© 2026 TravelTo · Premi ⌘K per il menu · C per la modalità cinema">© 2026 TravelTo · Press ⌘K for the menu · C for cinema mode</p>
-    </div>
-  </div>
+<footer>
+  <ul>
+    <li><a href="/en/" data-it-href="/" data-it="Assistenza">Support</a></li>
+    <li><a href="/privacy/en.html" data-it-href="/privacy/">Privacy</a></li>
+    <li><a href="/termini/en.html" data-it-href="/termini/" data-it="Termini">Terms</a></li>
+    <li><a href="/credits/" data-it="Crediti">Credits</a></li>
+    <li><a href="https://www.instagram.com/traveltoapp_/">Instagram</a></li>
+    <li><a href="https://www.threads.com/@traveltoapp_">Threads</a></li>
+    <li><a href="https://www.tiktok.com/@traveltoapp">TikTok</a></li>
+    <li><a href="mailto:traveltoapp1@gmail.com">traveltoapp1@gmail.com</a></li>
+  </ul>
+  <p class="soon-only" data-it="Le schermate mostrano la versione 1.8, in arrivo, con viaggi di esempio.">The screens show version 1.8, coming soon, with sample trips.</p>
+  <p data-it="Apple, il logo Apple, iPhone, iPad e Apple Watch sono marchi di Apple Inc., registrati negli Stati Uniti e in altri paesi. App Store è un marchio di servizio di Apple Inc.">Apple, the Apple logo, iPhone, iPad and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+  <p>© 2026 TravelTo</p>
 </footer>
-
-<div class="row-preview" aria-hidden="true"></div>
-<div class="toast" role="status" aria-live="polite"></div>
-
-<dialog class="lightbox" aria-label="Screenshot" data-it-aria="Schermata">
-  <div class="lb-inner">
-    <img class="lb-img" alt="">
-    <p class="lb-cap mono"></p>
-  </div>
-  <button class="lb-btn lb-close" type="button" aria-label="Close" data-it-aria="Chiudi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <button class="lb-btn lb-prev" type="button" aria-label="Previous" data-it-aria="Precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
-  <button class="lb-btn lb-next" type="button" aria-label="Next" data-it-aria="Successiva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
-</dialog>
-
-<dialog class="palette" aria-label="Command menu" data-it-aria="Menu dei comandi">
-  <input class="palette-input" type="text" placeholder="Go to, switch language, cinema mode…" data-it-ph="Vai a, cambia lingua, modalità cinema…" aria-label="Search commands" data-it-aria="Cerca un comando" autocomplete="off" spellcheck="false">
-  <ul class="palette-list" role="listbox"></ul>
-  <p class="palette-foot mono" data-it="↑↓ per scegliere · Invio per aprire · Esc per chiudere">↑↓ to choose · Enter to open · Esc to close</p>
-</dialog>
+<script>
+  // The Italian words are already in the page: put them in place before anything is drawn.
+  (function (d) {
+    var it = d.documentElement.lang === "it", all = function (q, f) { d.querySelectorAll(q).forEach(f); };
+    d.getElementById(it ? "lang-it" : "lang-en").setAttribute("aria-current", "true");
+    if (!it) return;
+    d.title = "TravelTo – Tutti i tuoi viaggi, su una mappa";
+    all("[data-it]", function (e) { if (e.tagName === "IMG") e.alt = e.dataset.it; else e.textContent = e.dataset.it; });
+    all("[data-it-src]", function (e) { e.src = e.dataset.itSrc; });
+    all("[data-it-href]", function (e) { e.href = e.dataset.itHref; });
+    all("[data-it-aria]", function (e) { e.setAttribute("aria-label", e.dataset.itAria); });
+    all("[data-shot]", function (e) { e.src = "../v2/it-" + e.dataset.shot + ".webp"; });
+  })(document);
+</script>
+<script src="../v2/main.js?v=2" defer onerror="document.documentElement.classList.remove('move')"></script>
 </body>
 </html>
