@@ -104,6 +104,9 @@ html:not(.move) .world .stage { height: 100vh; height: 100svh; }
 
 .move .steps { height: calc(100vh + var(--n, 4) * 98vh); height: calc(100lvh + var(--n, 4) * 98svh); }
 .move .steps li { position: absolute; inset: 0; padding: 0 var(--edge); }
+/* The light around a phone spills into the next section, and phones lying on one another share a single light. */
+@media (min-width: 820px) { .steps .stage { overflow: visible; overflow-x: clip; } }
+.move [data-stack="cover"] li + li .phone { box-shadow: 0 0 0 1.5px #3b4058, 0 0 0 3px #12141f; }
 .move .styles { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 26px; font-weight: 600; color: #fff; }
 .move .styles span { opacity: .3; }
 
@@ -174,6 +177,8 @@ footer p { margin-top: 8px; font-size: 13px; }
   .copy .tags, .styles { justify-content: center; }
   .copy > p:not(.tags) { margin-inline: auto; }
   /* The words have a height of their own, so that the phones lie exactly on one another. */
+  /* The phone runs past the screen: it and its light fade out instead of ending on a line. */
+  .move .steps .stage::after { content: ""; position: absolute; inset: auto 0 0; height: 110px; background: linear-gradient(transparent, var(--night)); pointer-events: none; }
   .move .steps li { grid-template-rows: 186px auto; align-content: start; align-items: start; padding-top: clamp(76px, 12svh, 110px); gap: 18px; }
   .move .flip li { grid-template-rows: 236px auto; }
   .steps h2 { font-size: clamp(31px, 8.6vw, 60px); }
