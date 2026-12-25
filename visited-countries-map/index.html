@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visited countries map: how to track where you've been – TravelTo</title>
+<meta name="description" content="How many countries there are, what counts as visited, and how to build your own visited countries map for free on iPhone and iPad.">
+<meta property="og:title" content="How to make a map of the countries you've visited">
+<meta property="og:description" content="How many countries there are, what counts as visited, and how to build your own visited countries map for free on iPhone and iPad.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://traveltoapp.app/visited-countries-map/">
+<meta property="og:image" content="https://traveltoapp.app/v2/og-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6825086985">
+<meta name="theme-color" content="#04060d">
+<link rel="canonical" href="https://traveltoapp.app/visited-countries-map/">
+<link rel="alternate" hreflang="en" href="https://traveltoapp.app/visited-countries-map/">
+<link rel="alternate" hreflang="it" href="https://traveltoapp.app/mappa-paesi-visitati/">
+<link rel="alternate" hreflang="x-default" href="https://traveltoapp.app/visited-countries-map/">
+<link rel="icon" href="/download/icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "url": "https://traveltoapp.app/visited-countries-map/",
+   "name": "How to make a map of the countries you've visited",
+   "description": "How many countries there are, what counts as visited, and how to build your own visited countries map for free on iPhone and iPad.",
+   "inLanguage": "en",
+   "dateModified": "2026-12-25",
+   "about": {
+    "@id": "https://traveltoapp.app/#app"
+   },
+   "isPartOf": {
+    "@id": "https://traveltoapp.app/#website"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the map free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The map, US states, cities, stats and diary are free. TravelTo Pro is optional and adds automatic import from photos, calendar and email."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I compare my map with a friend's?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You swap a code and see both maps together, with the countries you share."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Your countries and trips are stored on your iPhone, so you can open them anywhere."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  @font-face { font-family: "Inter Tight"; src: url(/download/fonts/inter-tight.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+  :root { color-scheme: dark; --text: #fff; --muted: rgba(255, 255, 255, .64); --bg: #04060d; --line: rgba(255, 255, 255, .12); --glow: linear-gradient(100deg, #47d9d9, #6f9dff 48%, #ad5cff); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(900px 520px at 50% -160px, rgba(110, 110, 255, .22), transparent) no-repeat var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Inter Tight", "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px max(22px, env(safe-area-inset-left)) 64px; }
+  p, li { color: var(--muted); text-wrap: pretty; }
+  strong { color: var(--text); font-weight: 600; }
+  a { color: var(--text); text-underline-offset: 4px; text-decoration-color: #47d9d9; }
+  nav { font-size: 15px; color: var(--muted); margin-bottom: clamp(56px, 11vh, 110px); }
+  nav a { text-decoration: none; display: inline-block; padding: 8px 2px; }
+  h1 { font-size: clamp(56px, 11vw, 96px); font-weight: 700; margin: 0; letter-spacing: -.045em; line-height: 1; background: var(--glow); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; padding: 0 .06em .06em 0; }
+  .tagline { margin: 14px 0 0; font-size: clamp(20px, 2.6vw, 25px); line-height: 1.4; }
+  h2 { font-size: clamp(27px, 4vw, 38px); font-weight: 700; letter-spacing: -.035em; line-height: 1.1; margin: 72px 0 16px; }
+  .card { border-top: 1px solid var(--line); padding: 20px 0; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+  .card p { margin: 0; }
+  .muted { color: var(--muted); font-size: 14px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 16px; }
+  .tagline { color: var(--text); }
+  h1 { font-size: clamp(38px, 7vw, 64px); letter-spacing: -.04em; line-height: 1.04; text-wrap: balance; }
+  figure { margin: 48px 0 0; }
+  figure img { display: block; width: min(300px, 72vw); height: auto; border-radius: 40px; border: 1px solid var(--line); }
+  figcaption { margin-top: 12px; }
+  li { margin: 8px 0; }
+  .cta { margin: 56px 0 0; }
+  :focus-visible { outline: 2px solid #47d9d9; outline-offset: 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Navigation"><a href="/download/">TravelTo</a> · <a href="/mappa-paesi-visitati/" hreflang="it">Italiano</a></nav>
+<h1>How to make a map of the countries you've visited</h1>
+<p class="tagline">Use an app that lights up each country as you mark it. TravelTo does it for free on iPhone and iPad: tap a country, choose Visited, and it joins your map. You don't need an account.</p>
+<figure><img src="/v2/en-map.webp" width="640" height="1391" alt="World map in TravelTo with the visited countries lit up" fetchpriority="high"><figcaption class="muted">TravelTo on iPhone, version 1.8 (coming soon), with sample trips.</figcaption></figure>
+<h2>How many countries are there?</h2>
+<p>The United Nations has 193 member states. With its two observer states, the Holy See and Palestine, you get 195, the number most travellers use. TravelTo counts 199, because its map also has Kosovo, Taiwan, Greenland and Antarctica.</p>
+<h2>What counts as a visited country?</h2>
+<p>There is no official rule, so pick one and keep to it. These are the most common:</p>
+<ul>
+<li><strong>You left the airport.</strong> A layover on its own doesn't count.</li>
+<li><strong>You slept there.</strong> Stricter: at least one night in the country.</li>
+<li><strong>You did something there.</strong> A meal, a walk, a museum.</li>
+</ul>
+<p>Countries where you lived are a different story. TravelTo keeps them apart as Lived, next to Visited and Wishlist.</p>
+<h2>Paper, spreadsheet or app?</h2>
+<ul>
+<li><strong>A scratch map</strong> looks good on a wall. It has no dates, no cities, and small countries are hard to scratch.</li>
+<li><strong>A spreadsheet</strong> holds every detail you want, but you have to draw the map yourself.</li>
+<li><strong>An app</strong> does the counting: countries, continents and your share of the world, with the dates and photos of each trip.</li>
+</ul>
+<h2>How to build the map in TravelTo</h2>
+<ol>
+<li>Open the map and tap a country you've been to.</li>
+<li>Choose Visited, Lived or Wishlist.</li>
+<li>Add the dates of the trip and the cities, if you remember them.</li>
+<li>Do the same for US states: all 50 are on the map.</li>
+<li>Open Stats to see your countries, continents and share of the world.</li>
+</ol>
+<h2>How to find the trips you've forgotten</h2>
+<p>Your photos remember better than you do: most of them store the place where they were taken. Old calendars, flight confirmations and passport stamps help with the rest. TravelTo Pro can read the places from your photo library for you. It works on your iPhone, no photo is uploaded, and you check the list before anything is added.</p>
+<h2>Questions</h2>
+<div class="card">
+  <h3>Is the map free?</h3>
+  <p>Yes. The map, US states, cities, stats and diary are free. TravelTo Pro is optional and adds automatic import from photos, calendar and email.</p>
+</div>
+<div class="card">
+  <h3>Can I compare my map with a friend's?</h3>
+  <p>Yes. You swap a code and see both maps together, with the countries you share.</p>
+</div>
+<div class="card">
+  <h3>Does it work offline?</h3>
+  <p>Yes. Your countries and trips are stored on your iPhone, so you can open them anywhere.</p>
+</div>
+<p class="cta"><a href="https://apps.apple.com/app/travelto/id6825086985"><img src="/v2/badge-en.svg" width="168" height="56" alt="Download on the App Store"></a></p>
+<h2>More guides</h2>
+<ul><li><a href="/flight-log/">Keep a log of every flight you've taken</a></li><li><a href="/group-trip-planner/">Plan a trip with friends without losing the plan in the chat</a></li></ul>
+<footer>
+  <p class="muted"><a href="/download/">TravelTo</a> · <a href="/en/">Support</a> · <a href="/privacy/en.html">Privacy Policy</a> · <a href="mailto:traveltoapp1@gmail.com">traveltoapp1@gmail.com</a></p>
+</footer>
+</main>
+</body>
+</html>
