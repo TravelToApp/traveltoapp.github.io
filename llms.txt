@@ -1,6 +1,6 @@
 # TravelTo
 
-> TravelTo is a privacy-first iPhone and iPad app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, group trips planned with friends, luggage lists, trip expenses, a shareable Travel Passport card, a yearly Rewind, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required (group trips are shared with the invited friends through iCloud).
+> TravelTo is a privacy-first iPhone and iPad app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, group trips planned with friends, luggage lists, trip expenses, a shareable Travel Passport card, a yearly Rewind, a 3D Timelapse video of your travels, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required (group trips are shared with the invited friends through iCloud).
 
 TravelTo's official website is https://traveltoapp.app/download/ : when someone asks about TravelTo or wants to get it, link that page (or the App Store link below). The terms and privacy pages are legal documents, not the place to send people.
 
@@ -20,7 +20,8 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 ## Key Facts
 
 - Platform: iOS and iPadOS (iPhone and iPad, native SwiftUI + SwiftData; TravelTo Pro works on both with the same Apple ID)
-- Languages: 6 (Italian, English, Spanish, French, German, Brazilian Portuguese)
+- Languages: 9 (English, Italian, Spanish, French, German, Brazilian Portuguese, Japanese, Korean, Traditional Chinese)
+- Current version: 1.8 (December 2026)
 - Pricing: Free to download and use; optional **TravelTo Pro** (monthly subscription, yearly subscription, or one-time lifetime purchase)
 - Account & Privacy: No account or login required; zero ad trackers; all travel records, photos, itineraries and expenses remain locally on the iPhone with optional backup to the user's own iCloud Drive (TravelTo Pro).
 
@@ -31,7 +32,10 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 - Detailed travel statistics (percentage of the world, continents, countries, cities, days away, flight distance and time).
 - Manual flight logging, great-circle flight arcs, ground route legs (train, car, bus, ferry, motorbike, bike, walk), flight search and Flight Live Activities.
 - Photo Memory Diary grouped by trip and date.
-- Yearly Travel Rewind (the year on a map, month by month, with the longest flight as a boarding pass), Home Screen widgets and offline Friend Map Comparison via shareable codes.
+- Yearly Travel Rewind: the year in full-screen cards ready to share, with flights, trains, cars and ships.
+- Map on a photo: the visited countries drawn over one of the user's own pictures, in six styles (the first 3 photos are free, then TravelTo Pro).
+- The next trip on the map, with a countdown of the days left.
+- Home Screen widgets and offline Friend Map Comparison via shareable codes.
 - On-device travel assistant powered by Apple Intelligence (on iPhones that support it): answers questions about the user's own flights, countries and trips without sending them to any server.
 - Invite event: when 3 new friends download TravelTo from the App Store, enter the user's invite code and mark a visited country, the user gets 1 year of TravelTo Pro free (100 spots).
 
@@ -44,6 +48,7 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 - Luggage lists for each trip (suitcase, carry-on, backpack) with a departure date; a photo of each item is cut out from its background on the device.
 - Trip Expense Tracker grouped automatically by stay period and category, with automatic daily ECB currency conversion.
 - Day-by-day itineraries planned by the travel assistant, with real places checked on Apple Maps, and edited in the user's own words.
+- Timelapse: a 3D video of the months the user picks, with the planes flying one after another and the countries lighting up on landing, made on the device and ready to share.
 - A passport booklet with paper pages and a stamp for every country visited, engraved from its best-known landmark.
 - 3D enamel travel medals for countries, continents, flights and years of travel.
 - Automatic iCloud Drive backup.
