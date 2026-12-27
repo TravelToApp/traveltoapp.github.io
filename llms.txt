@@ -30,7 +30,7 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 - Interactive world map showing visited countries, lived-in countries, wishlist countries, US states, regions and cities.
 - Country Info page for every country: local time, weather (Apple Weather), currency converter and things to know (tipping, plugs, driving side, emergency numbers, tap water).
 - Detailed travel statistics (percentage of the world, continents, countries, cities, days away, flight distance and time).
-- Manual flight logging, great-circle flight arcs, ground route legs (train, car, bus, ferry, motorbike, bike, walk), flight search and Flight Live Activities.
+- Manual flight logging, great-circle flight arcs, ground route legs (car, train, coach, ship), flight search and Flight Live Activities.
 - Photo Memory Diary grouped by trip and date.
 - Yearly Travel Rewind: the year in full-screen cards ready to share, with flights, trains, cars and ships.
 - Map on a photo: the visited countries drawn over one of the user's own pictures, in six styles (the first 3 photos are free, then TravelTo Pro).
