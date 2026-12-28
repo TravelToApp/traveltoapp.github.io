@@ -9,14 +9,15 @@
 <link rel="alternate" hreflang="it" href="https://traveltoapp.app/privacy/">
 <link rel="alternate" hreflang="en" href="https://traveltoapp.app/privacy/en.html">
 <style>
-  :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; }
-  @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --line: #2c2c2e; } }
+  :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; --link: #0a6cff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --line: #2c2c2e; --link: #48d9d9; } }
   body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
   h1 { font-size: 30px; margin: 0 0 4px; }
   h2 { font-size: 20px; margin: 32px 0 8px; }
   p, li { color: var(--text); }
   .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--link); }
   nav a { color: var(--muted); margin-right: 16px; }
 </style>
 </head>
@@ -26,7 +27,7 @@
 
 <section id="en">
 <h1>TravelTo Privacy Policy</h1>
-<p class="muted">Last updated: December 16, 2026</p>
+<p class="muted">Last updated: December 28, 2026</p>
 
 <p>TravelTo is an iPhone app that helps you keep track of the countries you have visited and the flights you have taken. This page explains which data the app uses, where it stays and who it is shared with.</p>
 
@@ -34,7 +35,7 @@
 <ul>
   <li>Your travel data stays <strong>on your iPhone</strong> (and in your personal iCloud Drive if you enable automatic backup with TravelTo Pro).</li>
   <li>Photo library scanning and iOS Calendar flight scanning happen <strong>entirely on your device</strong>.</li>
-  <li>The travel assistant and voice dictation run <strong>on your iPhone</strong>: your questions and your voice never reach our servers.</li>
+  <li>The travel assistant reads your saved trips <strong>only on your iPhone</strong>. For some answers it may send the text of your question to Apple, never to us. Voice dictation runs entirely on your iPhone.</li>
   <li>If you use email forwarding (TravelTo Pro), forwarded emails pass temporarily through our encrypted relay only until your iPhone downloads and analyzes them on-device, after which they are deleted immediately.</li>
   <li>Your location is used only on your iPhone, while the itinerary map is open, and is never sent to our servers.</li>
   <li>Flight search and travel services send only what you search (airports, dates, a country or city), never your name, email, location or travel history.</li>
@@ -71,7 +72,16 @@
 <p>If you start an iOS Calendar import, TravelTo requests read-only access to calendar events on your device (including events synced from Google Calendar or Apple Mail) to detect flights. All analysis happens on your iPhone, including when using on-device Apple Intelligence. TravelTo never modifies or deletes calendar events and never sends calendar content to our servers.</p>
 
 <h2>Travel assistant and voice (optional)</h2>
-<p>The travel assistant answers questions about your trips and plans itineraries using Apple Intelligence <strong>on your iPhone</strong>: your questions, its answers and the travel data it reads are not sent to our servers or to any outside AI service. To plan an itinerary (TravelTo Pro), the app looks up the suggested places and a few kinds of place (for example museums or restaurants) in the city you choose on Apple Maps.</p>
+<p>The travel assistant answers questions and plans itineraries using Apple Intelligence. The trips, flights and expenses you have saved are read <strong>only on your iPhone</strong>. Questions and answers never reach our servers or any AI service other than Apple's.</p>
+<p>Up to version 1.8.1 of the app, everything happens on your iPhone. In later versions, when an answer can't be prepared well on your iPhone, the app may use Apple's larger model through <a href="https://security.apple.com/blog/private-cloud-compute/">Private Cloud Compute</a>, Apple's private servers. In that case it sends only:</p>
+<ul>
+  <li>the text of your question, including any details you write in it;</li>
+  <li>if you ask it to continue, also your previous question and the last answer written by that model;</li>
+  <li>for an itinerary, the cities, the number of days, the interests you choose and the names of the places to rank;</li>
+  <li>general information that isn't about you: the language of the answer, the current month and facts about the country from the app's guide.</li>
+</ul>
+<p>It never sends the data saved in the app (trips, flights, expenses, photos, notes), your location, your calendar or your emails. If you ask by voice, only the text may be sent, never the audio. Apple states that it uses this data only to prepare the answer, that it does not store it and that it cannot access it. Without internet, only the model on your iPhone answers.</p>
+<p>To plan an itinerary (TravelTo Pro), the app looks up the suggested places and a few kinds of place (for example museums or restaurants) in the city you choose on Apple Maps.</p>
 <p>If you tap the microphone button to ask a question by voice, TravelTo asks for access to the microphone and to speech recognition. Your voice is turned into text <strong>only on the device</strong>, using Apple's on-device speech recognition: the audio is never saved or sent to anyone. Dictation is offered only when your iPhone can recognise your language by itself. You can revoke these permissions in Settings › Privacy › Microphone and Speech Recognition.</p>
 
 <h2>Flight email forwarding (TravelTo Pro, optional)</h2>
@@ -116,7 +126,7 @@
   <li><strong>Resend:</strong> delivers only the one-time verification code email when you register a sender address for flight forwarding.</li>
   <li><strong>adsbdb.com:</strong> to complete a flight's route or stops, the app may send only a <em>flight number</em> (for example "AZ610"). No names, emails or other personal data are sent.</li>
   <li><strong>AeroDataBox</strong> (through RapidAPI): for recent flights, the app may send only a <em>flight number and date</em> (for example "AZ610, 19/03/2026") to look up airports and schedules. No names, emails or other personal data are sent.</li>
-  <li><strong>Apple:</strong> Maps for the map and place lookups, Weather (WeatherKit) for the forecast on a country's Info page, which receives only the city's coordinates, App Store and StoreKit 2 for in-app purchases, iCloud Drive for backup in your account, CloudKit for group trips shared through iCloud, on-device Apple Intelligence and speech recognition, AppTransaction and DeviceCheck to verify invites, and AdServices to learn whether a download came from an Apple Ads ad. These services are covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+  <li><strong>Apple:</strong> Maps for the map and place lookups, Weather (WeatherKit) for the forecast on a country's Info page, which receives only the city's coordinates, App Store and StoreKit 2 for in-app purchases, iCloud Drive for backup in your account, CloudKit for group trips shared through iCloud, Apple Intelligence on the device and, for some of the travel assistant's answers, through Private Cloud Compute, on-device speech recognition, AppTransaction and DeviceCheck to verify invites, and AdServices to learn whether a download came from an Apple Ads ad. These services are covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
 </ul>
 
 <h2>Purchases</h2>

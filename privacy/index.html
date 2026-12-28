@@ -9,14 +9,15 @@
 <link rel="alternate" hreflang="it" href="https://traveltoapp.app/privacy/">
 <link rel="alternate" hreflang="en" href="https://traveltoapp.app/privacy/en.html">
 <style>
-  :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; }
-  @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --line: #2c2c2e; } }
+  :root { --text: #1c1c1e; --muted: #6e6e73; --bg: #ffffff; --line: #e5e5ea; --link: #0a6cff; }
+  @media (prefers-color-scheme: dark) { :root { --text: #f2f2f7; --muted: #a1a1a6; --bg: #000000; --line: #2c2c2e; --link: #48d9d9; } }
   body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
   h1 { font-size: 30px; margin: 0 0 4px; }
   h2 { font-size: 20px; margin: 32px 0 8px; }
   p, li { color: var(--text); }
   .muted { color: var(--muted); font-size: 14px; }
+  a { color: var(--link); }
   nav a { color: var(--muted); margin-right: 16px; }
 </style>
 </head>
@@ -26,7 +27,7 @@
 
 <section id="it">
 <h1>Privacy Policy di TravelTo</h1>
-<p class="muted">Ultimo aggiornamento: 16 dicembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 28 dicembre 2026</p>
 
 <p>TravelTo è un'app per iPhone che ti aiuta a tenere traccia dei paesi che hai visitato e dei voli che hai preso. Questa pagina spiega quali dati usa l'app, dove restano e con chi vengono condivisi.</p>
 
@@ -34,7 +35,7 @@
 <ul>
   <li>I tuoi dati di viaggio restano <strong>sul tuo iPhone</strong> (e nel tuo iCloud Drive personale se attivi il backup automatico con TravelTo Pro).</li>
   <li>La scansione delle foto e del Calendario iOS avviene <strong>interamente sul dispositivo</strong>.</li>
-  <li>L'assistente di viaggio e la dettatura vocale funzionano <strong>sul tuo iPhone</strong>: le domande e la voce non arrivano ai nostri server.</li>
+  <li>L'assistente di viaggio legge i tuoi viaggi salvati <strong>solo sul tuo iPhone</strong>. Per alcune risposte può inviare ad Apple, mai a noi, il testo della tua domanda. La dettatura vocale funziona interamente sul tuo iPhone.</li>
   <li>Se usi l'inoltro email (TravelTo Pro), le email inoltrate transitano solo temporaneamente sul nostro relay cifrato fino a quando il tuo iPhone le scarica e le analizza sul dispositivo, dopodiché vengono eliminate immediatamente.</li>
   <li>La tua posizione viene usata solo sul tuo iPhone, mentre è aperta la mappa dell'itinerario, e non arriva mai ai nostri server.</li>
   <li>La ricerca voli e i servizi di viaggio inviano solo ciò che cerchi (aeroporti, date, un paese o una città), mai il tuo nome, la tua email, la tua posizione o i tuoi viaggi.</li>
@@ -71,7 +72,16 @@
 <p>Se avvii l'importazione dal Calendario iOS, TravelTo richiede l'accesso in sola lettura agli eventi del calendario sul dispositivo (inclusi gli eventi sincronizzati da Google Calendar o Apple Mail) per individuare eventuali voli. L'analisi avviene interamente sul tuo iPhone, anche quando usa Apple Intelligence sul dispositivo. TravelTo non modifica né elimina eventi del calendario e non invia mai il contenuto del calendario ai nostri server.</p>
 
 <h2>Assistente di viaggio e voce (facoltativo)</h2>
-<p>L'assistente di viaggio risponde alle domande sui tuoi viaggi e prepara itinerari usando Apple Intelligence <strong>sul tuo iPhone</strong>: le domande, le risposte e i dati di viaggio che legge non vengono inviati ai nostri server né a servizi di intelligenza artificiale esterni. Per preparare un itinerario (TravelTo Pro) l'app cerca su Apple Mappe i luoghi suggeriti e alcuni tipi di posto (ad esempio musei o ristoranti) nella città che scegli.</p>
+<p>L'assistente di viaggio risponde alle domande e prepara itinerari usando Apple Intelligence. I viaggi, i voli e le spese che hai salvato vengono letti <strong>solo sul tuo iPhone</strong>. Domande e risposte non arrivano mai ai nostri server né a servizi di intelligenza artificiale diversi da quelli di Apple.</p>
+<p>Fino alla versione 1.8.1 dell'app tutto avviene sul tuo iPhone. Nelle versioni successive, quando la risposta non può essere preparata bene sul tuo iPhone, l'app può usare il modello più grande di Apple tramite <a href="https://security.apple.com/blog/private-cloud-compute/">Private Cloud Compute</a>, i server privati di Apple. In quel caso invia solo:</p>
+<ul>
+  <li>il testo della domanda, compresi i dettagli che ci scrivi tu;</li>
+  <li>se chiedi di continuare un discorso, anche la tua domanda precedente e l'ultima risposta scritta da quel modello;</li>
+  <li>per un itinerario, le città, il numero di giorni, gli interessi che scegli e i nomi dei luoghi da valutare;</li>
+  <li>informazioni generali che non ti riguardano: la lingua della risposta, il mese in corso e le notizie sul paese dalla guida dell'app.</li>
+</ul>
+<p>Non invia mai i dati salvati nell'app (viaggi, voli, spese, foto, note), la tua posizione, il calendario o le email. Se fai la domanda a voce, può essere inviato solo il testo, mai l'audio. Apple dichiara di usare questi dati solo per preparare la risposta, di non conservarli e di non potervi accedere. Senza internet risponde solo il modello sul tuo iPhone.</p>
+<p>Per preparare un itinerario (TravelTo Pro) l'app cerca su Apple Mappe i luoghi suggeriti e alcuni tipi di posto (ad esempio musei o ristoranti) nella città che scegli.</p>
 <p>Se tocchi il tasto del microfono per fare una domanda a voce, TravelTo chiede l'accesso al microfono e al riconoscimento vocale. La voce viene trasformata in testo <strong>solo sul dispositivo</strong>, con il riconoscimento vocale di Apple in modalità sul dispositivo: l'audio non viene salvato né inviato a nessuno. La dettatura viene offerta solo se il tuo iPhone sa riconoscere la tua lingua da solo. Puoi revocare i permessi in Impostazioni › Privacy › Microfono e Riconoscimento vocale.</p>
 
 <h2>Inoltro email dei voli (TravelTo Pro, facoltativo)</h2>
@@ -116,7 +126,7 @@
   <li><strong>Resend:</strong> invia esclusivamente l'email con il codice OTP di verifica quando registri un indirizzo mittente per l'inoltro voli.</li>
   <li><strong>adsbdb.com:</strong> per completare gli scali o la rotta di un volo, l'app può inviare solo il <em>numero di volo</em> (ad esempio «AZ610»). Non vengono inviati nomi, email o altri dati personali.</li>
   <li><strong>AeroDataBox</strong> (tramite RapidAPI): per i voli recenti, l'app può inviare solo <em>numero di volo e data</em> (ad esempio «AZ610, 19/03/2026») per ottenere aeroporti e orari. Non vengono inviati nomi, email o altri dati personali.</li>
-  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, Meteo (WeatherKit) per le previsioni nella pagina Info di un paese, che riceve solo le coordinate della città, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, CloudKit per i viaggi di gruppo condivisi tramite iCloud, Apple Intelligence e il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
+  <li><strong>Apple:</strong> Mappe per la cartina e la verifica delle località, Meteo (WeatherKit) per le previsioni nella pagina Info di un paese, che riceve solo le coordinate della città, App Store e StoreKit 2 per gli acquisti in-app, iCloud Drive per il backup nel tuo account, CloudKit per i viaggi di gruppo condivisi tramite iCloud, Apple Intelligence sul dispositivo e, per alcune risposte dell'assistente di viaggio, tramite Private Cloud Compute, il riconoscimento vocale sul dispositivo, AppTransaction e DeviceCheck per verificare gli inviti, AdServices per sapere se il download viene da un annuncio Apple Ads. Questi servizi sono regolati dalla <a href="https://www.apple.com/legal/privacy/">privacy policy di Apple</a>.</li>
 </ul>
 
 <h2>Acquisti</h2>
