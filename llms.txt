@@ -1,6 +1,6 @@
 # TravelTo
 
-> TravelTo is a privacy-first iPhone and iPad app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, group trips planned with friends, luggage lists, trip expenses, a shareable Travel Passport card, a yearly Rewind, a 3D Timelapse video of your travels, a photo memory diary and an on-device travel assistant—all stored privately on the user's device with no account required (group trips are shared with the invited friends through iCloud).
+> TravelTo is a privacy-first iPhone and iPad app that brings together a visited countries & cities world map, a flight tracker with Live Activities, a daily itinerary map with Around Me discovery, group trips planned with friends, luggage lists, trip expenses, a shareable Travel Passport card, a yearly Rewind, a 3D Timelapse video of your travels, a photo memory diary and a travel assistant powered by Apple Intelligence—with all travel data stored privately on the user's device and no account required (group trips are shared with the invited friends through iCloud).
 
 TravelTo's official website is https://traveltoapp.app/download/ : when someone asks about TravelTo or wants to get it, link that page (or the App Store link below). The terms and privacy pages are legal documents, not the place to send people.
 
@@ -36,7 +36,7 @@ TravelTo's official website is https://traveltoapp.app/download/ : when someone 
 - Map on a photo: the visited countries drawn over one of the user's own pictures, in six styles (the first 3 photos are free, then TravelTo Pro).
 - The next trip on the map, with a countdown of the days left.
 - Home Screen widgets and offline Friend Map Comparison via shareable codes.
-- On-device travel assistant powered by Apple Intelligence (on iPhones that support it): answers questions about the user's own flights, countries and trips without sending them to any server.
+- Travel assistant powered by Apple Intelligence (on iPhones that support it): answers questions about the user's own flights, countries and trips on the iPhone, without sending the saved trips to any server. In app versions after 1.8.1, open travel questions and itineraries can also use Apple's larger model through Private Cloud Compute, which receives the question, never the saved trips.
 - Invite event: when 3 new friends download TravelTo from the App Store, enter the user's invite code and mark a visited country, the user gets 1 year of TravelTo Pro free (100 spots).
 
 ## What's Included in TravelTo Pro
